@@ -3652,5 +3652,50 @@
   },
   "mcq2|what is the best way to protect your digital finance accounts if your phone is stolen?|do nothing until it is found||immediately change your passwords and notify your bank||keep using the same pin||share your account details with the police": {
     "ans": "Immediately change your passwords and notify your bank"
+  },
+  "mcq2|what is a major risk of using weak or reused passwords for digital financial services?|account will be deactivated||it is easier for hackers to guess and break into accounts||it will require 2fa||password may expire faster": {
+    "ans": "It is easier for hackers to guess and break into accounts"
+  },
+  "mcq2|what is the best way to protect financial accounts from unauthorized access?|avoid installing antivirus software||share passwords with family||use strong passwords and enable 2fa||use the same password everywhere": {
+    "ans": "Use strong passwords and enable 2FA"
+  },
+  "mcq2|which of the following is a safe practice when accessing mobile banking apps?|keep the app always logged in||share otp with friends||use secure, private networks||use them over public wi-fi": {
+    "ans": "Use secure, private networks"
+  },
+  "mcq2|what should you do immediately after completing a digital financial transaction on a shared device?|close the browser tab only||log out from the financial app||switch to a different app||turn off the device": {
+    "ans": "Turn off the device"
+  },
+  "mcq2|what should you do if you receive a message asking for your banking pin or otp?|forward it to a friend for advice||ignore or report it as a phishing attempt||reply to confirm your identity||share the details only if it looks urgent": {
+    "ans": "Ignore or report it as a phishing attempt"
+  },
+  "mcq2|which of the following is a recommended strategy to reduce digital finance security risks?|disable antivirus protection||regularly update apps and devices||save login details on shared devices||use the same password for all accounts": {
+    "ans": "Disable antivirus protection"
+  },
+  "mcq2|how can you detect unauthorized activity in your financial accounts early?|avoid checking your balance often||disable transaction notifications||review transactions regularly and enable alerts||share your account with a trusted person": {
+    "ans": "Review transactions regularly and enable alerts"
+  },
+  "mcq2|why is it important to download financial apps only from official stores like google play or apple store?|they are more secure and verified||they load faster||they offer free bonuses||they use less mobile data": {
+    "ans": "They are more secure and verified"
+  },
+  "mcq2|in a digital portfolio, including work samples is important because:|it helps to fill empty space||it makes the portfolio longer||it provides evidence of your skills and achievements||it replaces the need for a cv": {
+    "ans": "It provides evidence of your skills and achievements"
+  },
+  "mcq2|the “contact information” section in a portfolio should include:|full address, including street and house number||nicknames and personal social media handles||only a phone number||professional email and linkedin profile": {
+    "ans": "Nicknames and personal social media handles"
+  },
+  "mcq2|which of the following best defines a professional portfolio?|a collection of random personal photos||a list of social media profiles||a private diary of learning experiences||a structured collection showcasing skills, experiences, and achievements": {
+    "ans": "A structured collection showcasing skills, experiences, and achievements"
+  },
+  "mcq2|which of the following is not typically a section of a professional portfolio?|education & certifications||hobbies unrelated to career goals||personal statement/introduction||work samples/projects": {
+    "ans": "Personal Statement/Introduction"
+  },
+  "mcq2|how can online tools assist in creating a cv or resume in today’s digital world?|by eliminating the need for any formatting||by guaranteeing a job offer||by providing ready-made templates and customization options||by writing the entire cv or resume for you without any input": {
+    "ans": "By providing ready-made templates and customization options"
+  },
+  "mcq2|what is a benefit of using canva for cvs?|complex interface||creative design||high cost||limited templates": {
+    "ans": "Creative design"
+  },
+  "mcq2|what is a key component of a digital portfolio?|about me section||cover letter||references||salary expectations": {
+    "ans": "About Me section"
   }
 }
