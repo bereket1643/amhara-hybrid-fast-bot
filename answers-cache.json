@@ -4177,5 +4177,59 @@
   },
   "mcq2|when exporting a resume as a pdf or sharing a link, what strategic step should you take to ensure the intended recipients can access your document?|double-check that sharing permissions are set to anyone with the link can view.||ignore sharing permissions and send the link immediately.||only print a hard copy and avoid digital sharing.||share the document without reviewing its content.": {
     "ans": "Double-check that sharing permissions are set to Anyone with the link can view."
+  },
+  "mcq2|a php script connects to mysql using new mysqli($host, $user, $pass, $dbname);. the connection fails and the script continues running, causing further errors. what should you add immediately after the connection attempt?|$conn->close();||if (!$conn) { echo \"ok\"; }||if ($conn->connect_error) { die(\"connection failed: \" . $conn->connect_error); }||mysql_error($conn);": {
+    "ans": "mysql_error($conn);"
+  },
+  "mcq2|you need to store a list of student names and their corresponding grades. which php data structure is most suitable?|associative array like $grades = [\"alice\" => 85, \"bob\" => 90];||boolean array||indexed array like $grades = [\"a\", \"b\", \"c\"];||string with comma-separated values": {
+    "ans": "Indexed array like $grades = [\"A\", \"B\", \"C\"];"
+  },
+  "mcq2|you want a confirmation box that asks \"delete this item?\" before actually deleting. if the user clicks \"ok\", the deletion proceeds; if \"cancel\", nothing happens. which javascript construct correctly implements this?|if (alert(\"delete this item?\") == true) { delete(); }||if (confirm(\"delete this item?\")) { delete(); }||if (prompt(\"delete this item?\")) { delete(); }||if (window.confirm == true) { delete(); }": {
+    "ans": "if (confirm(\"Delete this item?\")) { delete(); }"
+  },
+  "mcq2|you have an array let fruits = [\"apple\", \"banana\", \"mango\"];. you write a loop to display each fruit. the output is \"apple\", \"banana\", but \"mango\" is missing. the loop condition is i < fruits.length - 1. what is the problem?|the array has only two elements.||the array index starts at 1, not 0.||the condition should be i <= fruits.length.||using fruits.length - 1 stops before the last element.": {
+    "ans": "Using fruits.length - 1 stops before the last element."
+  },
+  "mcq2|you are using an external css file for a 10-page website. the client asks you to change the primary color from blue to green. what is the most efficient way to do this?|change the color value in the external css file once.||open each html file and change every inline style attribute.||use javascript to dynamically change the color on page load.||write a new internal <style> block on every page.": {
+    "ans": "Change the color value in the external CSS file once."
+  },
+  "mcq2|a developer uses the <img> tag with src=\"photo.jpg\" and alt=\"my photo\". the image does not load because the file name is actually photo.jpg (capital p). what happens on the webpage?|a broken image icon is shown, and the alt text \"my photo\" appears.||nothing the browser automatically corrects the case.||the alt text is ignored and nothing is shown.||the page crashes with an error message.": {
+    "ans": "The alt text is ignored and nothing is shown."
+  },
+  "mcq2|you install wordpress locally using xampp. after starting apache and mysql, you go to http://localhost/wordpress/wp-admin/install.php, but the page says \"error establishing database connection\". which is the most likely first step to fix this?|change the theme.||check that mysql is running in xampp and that the database name, username, and password in wp-config.php are correct.||disable all plugins via ftp.||re-download wordpress.": {
+    "ans": "Check that MySQL is running in XAMPP and that the database name, username, and password in wp-config.php are correct."
+  },
+  "mcq2|you are building a simple comment section. you want users to enter multiline feedback. which html element is most appropriate, and which attributes control its visible size?|<div contenteditable=\"true\">||<input type=\"text\"> with size and maxlength||<select> with multiple||<textarea> with rows and cols": {
+    "ans": "<div contenteditable=\"true\">"
+  },
+  "mcq2|a website has a button that toggles a hidden paragraph. the javascript uses element.style.display = \"none\" to hide it. which value should be used to show it again?|element.style.display = \"block\" (or an appropriate display value)||element.style.display = \"inline\"||element.style.display = \"show\"||element.style.display = \"visible\"": {
+    "ans": "element.style.display = \"block\" (or an appropriate display value)"
+  },
+  "mcq2|a webpage contains multiple <p> tags. you want to style only those <p> tags that are inside a <div class=\"content\">. which selector should you use?|.content + p||div.content > p||div.content p (descendant selector)||p .content": {
+    "ans": "div.content > p"
+  },
+  "mcq2|an organization studies its workflow before selecting a new system. what is the purpose of this step?|to buy expensive software||to identify gaps before choosing solutions||to reduce internet use||to remove employees": {
+    "ans": "To identify gaps before choosing solutions"
+  },
+  "mcq2|during an ict class, several computers freeze after a software update. what is the most likely cause of the problem?|broken monitors||incompatible or faulty software update||lack of electricity||students are overusing computers": {
+    "ans": "Incompatible or faulty software update"
+  },
+  "mcq2|employees in an office cannot access the internet, but one department is still connected. what is the most likely issue?|all computers are infected||full isp failure||misconfigured local network or router issue||power failure in the city": {
+    "ans": "Misconfigured local network or router issue"
+  },
+  "mcq2|a company selects a tool that must grow with future needs and integrate with existing systems. which factor is most important?|color of interface||file size||number of icons||scalability, interoperability, and security": {
+    "ans": "Scalability, interoperability, and security"
+  },
+  "mcq2|a school keeps losing student data despite re-entering it multiple times. what is the main problem category?|communication failure||data management gap (poor backup system)||display error||hardware failure": {
+    "ans": "Data management gap (poor backup system)"
+  },
+  "mcq2|import numpy as np; a = np.array([1,2,3]); print(a*2)|[1 2 3 2]||[2 4 6]||[3 4 5]||error": {
+    "ans": "[3 4 5]"
+  },
+  "mcq2|print(bool(0))|error||false||none||true": {
+    "ans": "False"
+  },
+  "mcq2|a program collects user input for age and performs calculations. what should be done first?|convert to integer||convert to list||ignore input||store as string": {
+    "ans": "Ignore input"
   }
 }
