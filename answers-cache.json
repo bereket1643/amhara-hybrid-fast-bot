@@ -716,5 +716,35 @@
   },
   "mcq2|you want to share photos and updates from a vacation with friends publicly. which platform is most suitable?|facebook or instagram||gmail||microsoft teams||whatsapp chat": {
     "ans": "Facebook or Instagram"
+  },
+  "mcq2|what is the first step in creating a gmail account?|download google drive||go to gmail sign-up||open youtube||send a message": {
+    "ans": "Open YouTube"
+  },
+  "mcq2|which tool is best for quick, short messages?|blogs||email||messaging apps||websites": {
+    "ans": "Email"
+  },
+  "mcq2|facebook and instagram are used mainly for ________.|coding websites||playing games||sending official reports||sharing photos and updates": {
+    "ans": "Sharing photos and updates"
+  },
+  "mcq2|which of the following is an example of a formal communication tool?|email||instagram||tiktok||whatsapp": {
+    "ans": "WhatsApp"
+  },
+  "mcq2|social media platforms are used for ________.|drawing maps||fixing computer viruses||sharing updates and media||writing long research papers": {
+    "ans": "Sharing updates and media"
+  },
+  "mcq2|in google drive, which permission lets a user add comments to a file without being able to make edits?|administrator||commenter||editor||viewer": {
+    "ans": "Viewer"
+  },
+  "mcq2|which file-sharing method is best for large files and real-time collaboration?|cloud storage||email attachments||screen sharing||usb drives": {
+    "ans": "Email attachments"
+  },
+  "mcq2|which method allows you to show a document live to participants during an online meeting?|cloud storage link||email attachment||printing and scanning||screen sharing": {
+    "ans": "Screen sharing"
+  },
+  "mcq2|which of the following is not a best practice when sharing your screen during an online meeting?|closing unrelated or private files||ensuring the file, you want is ready||keeping all open files visible to participants||sharing only the necessary window": {
+    "ans": "Closing unrelated or private files"
+  },
+  "mcq2|which of the following is the main advantage of digital file sharing?|enables instant access, collaboration, and secure sharing||files can only be shared offline||files cannot be tracked once shared||only one person can edit at a time": {
+    "ans": "Enables instant access, collaboration, and secure sharing"
   }
 }
