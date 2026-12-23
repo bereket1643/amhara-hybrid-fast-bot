@@ -946,5 +946,38 @@
   },
   "mcq2|what should you look for when searching for safe-to-use content online?|copyright © only||expensive images||images without titles||public domain or creative commons labels": {
     "ans": "Public Domain or Creative Commons labels"
+  },
+  "mcq2|a clearly named file makes sharing and finding your publication easier.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which wrapping style makes text flow closely around the shape of the image?|behind text||square||tight||top and bottom": {
+    "ans": "Tight"
+  },
+  "mcq2|what is the purpose of resizing an image using the corner handles?|add borders||change color||insert text||resize proportionally": {
+    "ans": "Resize proportionally"
+  },
+  "mcq2|which option allows you to insert an image saved on your computer?|online pictures||pictures||shapes||wordart": {
+    "ans": "Pictures"
+  },
+  "mcq2|in designing publications, which principle improves visual appeal?|avoid headings||balance text and visuals with enough white space||clutter the page with images||only use black and white": {
+    "ans": "Clutter the page with images"
+  },
+  "mcq2|when creating digital content, you should always:|avoid adding images||consider purpose, audience, format, and creativity||skip planning for faster results||use as many fonts as possible": {
+    "ans": "Skip planning for faster results"
+  },
+  "mcq2|adding columns to a newsletter:|converts it to audio||makes the layout more balanced||removes all images||restricts text editing": {
+    "ans": "Restricts text editing"
+  },
+  "mcq2|which of the following is an example of safe online image use?|copying image from social media||ignoring creator information||using cc0 licensed image without credit||using © image without permission": {
+    "ans": "Ignoring creator information"
+  },
+  "mcq2|cc by-nc allows use for non-commercial projects with credit.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|how does publisher differ from word?|publisher focuses on layout and design||publisher has no text editing features||word cannot save files||word has more graphics templates": {
+    "ans": "Word cannot save files"
+  },
+  "mcq2|which tool is most suitable for creating a newsletter with a mix of text and images?|calculator||microsoft publisher||microsoft word||notepad": {
+    "ans": "Microsoft Publisher"
   }
 }
