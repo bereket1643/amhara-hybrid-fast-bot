@@ -4755,5 +4755,14 @@
   },
   "mcq2|analyze how the flexibility feature of the gig economy can impact a student's ability to balance work and study. provide reasoning for your answer.|flexibility allows students to work only during weekends, limiting their earning potential.||flexibility enables students to choose when and how much they work, helping them balance work and study effectively.||flexibility forces students to work fixed hours, making it difficult to manage their studies.||flexibility means students must work for a single employer, reducing their options.": {
     "ans": "Flexibility enables students to choose when and how much they work, helping them balance work and study effectively."
+  },
+  "mcq2|reflect on the flexibility and global reach of the gig economy. how can these features be leveraged to create real-world opportunities for income and professional growth?|by ignoring client feedback and market trends.||by limiting services to a single country.||by offering specialized skills to a global audience and adapting to different market needs.||by refusing to update skills or profiles.": {
+    "ans": "By offering specialized skills to a global audience and adapting to different market needs."
+  },
+  "mcq2|employees manually approve every document, causing delays. what is the best solution?|hire more staff only||increase paperwork||stop approvals completely||use workflow automation tools": {
+    "ans": "Use workflow automation tools"
+  },
+  "mcq2|a developer gets an error due to using an undefined variable. what type of error is this?|logical error||name error||runtime error||syntax error": {
+    "ans": "Name error"
   }
 }
