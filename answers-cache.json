@@ -4596,5 +4596,26 @@
   },
   "mcq2|updating applications regularly prevents compatibility issues.|false||true": {
     "ans": "True"
+  },
+  "mcq2|router placement and interference can affect wi-fi performance.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|device troubleshooting should start with the most complex solutions first.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|updating firmware helps improve device stability and security.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|system restore or backups help recover from recent software changes.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what are the possible causes of slow performance in digital devices?|installing new apps||too many background apps, low storage, malware||updating the os||using wi-fi": {
+    "ans": "Updating the OS"
+  },
+  "mcq2|what are common causes of frequent crashes or blue screen errors?|low storage only||outdated drivers or incompatible software||slow internet connection||using antivirus software": {
+    "ans": "Low storage only"
+  },
+  "mcq2|clearing unnecessary apps and processes can improve device speed.|false||true": {
+    "ans": "False"
   }
 }
