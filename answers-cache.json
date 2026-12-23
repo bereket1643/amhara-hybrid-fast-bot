@@ -4473,5 +4473,18 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "chk2|arrange the steps to correctly send an email: click “send” click “compose” log into your email account add subject and message enter recipient email address|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "chk2|arrange the steps in order to create a gmail account go to gmail sign-up page enter personal details add recovery information agree to terms click “create account”|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|you are leading a remote team project. some members complain they cannot edit the shared document, while others accidentally changed important content. what is the best solution?|disable sharing completely||give everyone editor access permanently||send the document as an email attachment instead||set most users to viewer and only key members to editor": {
+    "ans": "Give everyone Editor access permanently"
   }
 }
