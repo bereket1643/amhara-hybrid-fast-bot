@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T20:46:23.769Z",
-  "updatedAt": "2026-12-23T22:03:25.739Z",
+  "updatedAt": "2026-12-23T22:04:25.740Z",
   "running": true,
   "currentStudent": "motta_sec501_@gmail.com",
   "currentStep": "Course 4 (GEMINI)...",
@@ -17,12 +17,6 @@
   "cacheSize": 1571,
   "gitWarnings": [],
   "logs": [
-    "[21:38:37] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[21:38:37] [WARN] [API] gemini rate-limited (HTTP 503), rotating to next...",
-    "[21:38:37] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[21:38:41] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[21:38:52] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[21:38:55] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[21:39:01] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[21:39:01] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[21:39:01] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
@@ -266,7 +260,13 @@
     "[22:02:55] Submitted quiz: Final Assessment Quiz",
     "[22:02:55] [Course 4] Certificate still locked — recovery round 2/3...",
     "[22:02:58] [Course 4] R2 Pass 1: 95 note(s) (x8)...",
-    "[22:03:08] [Course 4] Quiz: M1-Session1 Self Check 1 Quiz"
+    "[22:03:08] [Course 4] Quiz: M1-Session1 Self Check 1 Quiz",
+    "[22:03:30] Submitted quiz: M1-Session1 Self Check 1 Quiz",
+    "[22:03:30] [Course 4] Quiz: M1 Session 2 Self Check 1 Quiz",
+    "[22:03:50] Submitted quiz: M1 Session 2 Self Check 1 Quiz",
+    "[22:03:50] [Course 4] Quiz: M1-Session 3 Self Check 1 Quiz",
+    "[22:04:08] Submitted quiz: M1-Session 3 Self Check 1 Quiz",
+    "[22:04:08] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz"
   ],
   "results": []
 }
