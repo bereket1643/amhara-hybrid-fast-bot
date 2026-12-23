@@ -2054,5 +2054,20 @@
   },
   "mcq2|how can you quickly identify a file type?|by its extension.||by its size .||by the date modified .||by the folder color.": {
     "ans": "By its extension."
+  },
+  "mcq2|which of the following best describes the relationship between files and folders?|files contain folders.||files organize folders.||folders and files are the same.||folders contain files.": {
+    "ans": "Folders contain files."
+  },
+  "mcq2|which operation allows moving a file from one folder to another?|copy.||delete .||move.||rename.": {
+    "ans": "Move."
+  },
+  "mcq2|which part of file explorer shows folders and drives?|clipboard||menu bar||navigation pane||status bar": {
+    "ans": "Menu Bar"
+  },
+  "mcq2|what happens when you empty the recycle bin?|files are automatically restored||files are moved to documents||files are permanently deleted||the bin becomes hidden": {
+    "ans": "Files are permanently deleted"
+  },
+  "mcq2|after creating a file or folder, what is the next best step?|delete it.||hide it .||leave it unnamed .||rename it for easier identification.": {
+    "ans": "Hide it ."
   }
 }

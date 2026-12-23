@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T15:20:05.324Z",
+  "updatedAt": "2026-12-23T15:21:05.324Z",
   "running": true,
   "currentStudent": "motta_sec721_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -14,7 +14,7 @@
   ],
   "totalStudents": 3,
   "completedStudents": 0,
-  "cacheSize": 676,
+  "cacheSize": 681,
   "gitWarnings": [],
   "logs": [
     "[15:10:01] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2, 3, 4 | Students: 3",
@@ -75,7 +75,21 @@
     "[15:19:56] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[15:19:58] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[15:20:01] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[15:20:03] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)"
+    "[15:20:03] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[15:20:06] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[15:20:09] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[15:20:12] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[15:20:14] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[15:20:14] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[15:20:14] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[15:20:14] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[15:20:16] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[15:20:20] Submitted quiz: M2 Session 1 Self-check Quiz",
+    "[15:20:20] [Course 2] Quiz: M2 Session 2 Self-check Quiz",
+    "[15:20:42] Submitted quiz: M2 Session 2 Self-check Quiz",
+    "[15:20:42] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
+    "[15:21:04] Submitted quiz: M2 Session 3 Self-check Quiz",
+    "[15:21:04] [Course 2] Quiz: M2 Session 4 Self-check Quiz"
   ],
   "results": []
 }
