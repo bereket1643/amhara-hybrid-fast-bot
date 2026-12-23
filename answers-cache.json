@@ -25,5 +25,35 @@
   },
   "mcq2|which security practice is recommended when using specialized tools on a shared computer?|always log out after use||disable two-factor authentication (2fa)||keep your account logged in for faster access||share your password with classmates": {
     "ans": "Always log out after use"
+  },
+  "mcq2|which ai tool can translate text, speech, and images instantly?|chatgpt||google translate||grammarly||microsoft excel": {
+    "ans": "Google Translate"
+  },
+  "mcq2|what should you do if an ai tool gives an answer that seems unclear or incomplete?|accept it without checking||rephrase your question or provide more details||share personal information for better results||stop using the tool": {
+    "ans": "Stop using the tool"
+  },
+  "mcq2|what is the main role of ai in transportation?|designing music playlists||editing documents||predicting traffic and suggesting routes||translating languages": {
+    "ans": "Predicting traffic and suggesting routes"
+  },
+  "mcq2|which ai tool can help you correct grammar and improve writing?|google maps||grammarly||microsoft paint||vlc media player": {
+    "ans": "Grammarly"
+  },
+  "mcq2|which of the following is not a responsible use of ai in education?|asking ai to explain a difficult math problem||copying ai-generated answers directly into an exam||using ai to check spelling and grammar in an assignment||using ai to summarize a long article for easier understanding": {
+    "ans": "Copying AI-generated answers directly into an exam"
+  },
+  "mcq2|what is an example of ai assisting in online shopping?|chatbots answering product questions||face unlock on phones||google maps finding routes||grammarly checking grammar": {
+    "ans": "Chatbots answering product questions"
+  },
+  "mcq2|which of the following is an example of ai in daily life?|sending an email manually||unlocking a smartphone with face recognition||using a calculator to solve equations||writing in a notebook": {
+    "ans": "Unlocking a smartphone with face recognition"
+  },
+  "mcq2|why is it important to evaluate ai outputs before applying them in a professional setting?|because ai always gives wrong answers||because ai can only work offline||it is not important||to ensure decisions based on ai results are accurate and ethical": {
+    "ans": "To ensure decisions based on AI results are accurate and ethical"
+  },
+  "mcq2|what is an important step when interacting with ai tools?|ignoring outputs||providing random commands||sharing passwords||typing or speaking clearly": {
+    "ans": "Providing random commands"
+  },
+  "mcq2|what makes ai different from traditional software?|it can learn and improve from data||it is always faster than humans||it requires no electricity to function||it works only when connected to the internet": {
+    "ans": "It is always faster than humans"
   }
 }
