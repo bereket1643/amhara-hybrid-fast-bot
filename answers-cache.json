@@ -4740,5 +4740,20 @@
   },
   "mcq2|when selecting digital tools, which factor ensures the tool grows with organizational needs?|accessibility||interoperability||scalability||security": {
     "ans": "Scalability"
+  },
+  "mcq2|a user installs a financial app from an unofficial website because it offers “extra features.” what is the most likely risk?|data theft or malware infection||faster transactions||improved performance||lower transaction fees": {
+    "ans": "Data theft or malware infection"
+  },
+  "mcq2|a person wants to manage personal finances effectively using digital tools. which strategy is most effective?|avoid tracking expenses||use budgeting tools to allocate savings, expenses, and emergency funds||use only cash||use paper based system": {
+    "ans": "Use budgeting tools to allocate savings, expenses, and emergency funds"
+  },
+  "mcq2|a startup wants to scale quickly and accept payments from international customers. which solution is most appropriate?|cash payments only||digital payment platforms with online gateways||manual record keeping||paper based transactions": {
+    "ans": "Digital payment platforms with online gateways"
+  },
+  "mcq2|evaluate the strengths and challenges of upwork as a freelancing platform. how might these factors influence your decision to use upwork for starting your freelancing career?|upwork allows freelancers to create gigs, making it less competitive and easier for beginners.||upwork is best for skilled professionals, offers secure payment protection, client reviews, and milestone-based contracts, but is highly competitive, which may make it difficult for beginners to land their first job.||upwork is only for marketing professionals and has no unique features or challenges.||upwork's secure payment protection and client reviews make it easy for beginners to succeed, with no competition.": {
+    "ans": "Upwork is best for skilled professionals, offers secure payment protection, client reviews, and milestone-based contracts, but is highly competitive, which may make it difficult for beginners to land their first job."
+  },
+  "mcq2|analyze how the flexibility feature of the gig economy can impact a student's ability to balance work and study. provide reasoning for your answer.|flexibility allows students to work only during weekends, limiting their earning potential.||flexibility enables students to choose when and how much they work, helping them balance work and study effectively.||flexibility forces students to work fixed hours, making it difficult to manage their studies.||flexibility means students must work for a single employer, reducing their options.": {
+    "ans": "Flexibility enables students to choose when and how much they work, helping them balance work and study effectively."
   }
 }
