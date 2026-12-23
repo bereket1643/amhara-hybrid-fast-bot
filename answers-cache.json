@@ -2379,5 +2379,59 @@
   },
   "mcq2|compatibility issues may cause apps not to function properly.|false||true": {
     "ans": "True"
+  },
+  "mcq2|running antivirus or antimalware scans can help remove unwanted software.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|wi-fi authentication errors are usually caused by incorrect credentials.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|regular maintenance of software and network settings helps prevent problems.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|wi-fi passwords should always be weak for easy access.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what are possible reasons why a printer is not working?|device overheating||full hard drive||incorrect wi-fi password||missing or corrupt drivers, wrong settings": {
+    "ans": "Device overheating"
+  },
+  "mcq2|which office suite is open-source?|google docs enterprise||libreoffice||microsoft office||wps premium": {
+    "ans": "LibreOffice"
+  },
+  "mcq2|which of the following is an example of a development environment?|firewall||printer||usb drive||visual studio code": {
+    "ans": "Visual Studio Code"
+  },
+  "mcq2|which sdlc method focuses on reducing waste?|lean||scrum||spiral||waterfall": {
+    "ans": "Spiral"
+  },
+  "mcq2|which of the following is a programming skill?|cooking||debugging||driving||singing": {
+    "ans": "Debugging"
+  },
+  "mcq2|a developer who works on both front and back end is a:|front-end developer||full-stack developer||hardware engineer||tester": {
+    "ans": "Front-end developer"
+  },
+  "mcq2|which process submits your code for review before merging?|pull request||push||reboot||render": {
+    "ans": "Pull Request"
+  },
+  "mcq2|debugging helps a programmer to:|format a storage device||identify and fix errors in code||improve internet speed||install new software": {
+    "ans": "Identify and fix errors in code"
+  },
+  "mcq2|which command downloads a git repository to a computer?|git clone||git code||git open||git send": {
+    "ans": "git clone"
+  },
+  "mcq2|a programming environment is:|a room for interviews||a set of tools used to write and run programs||a storage device||a type of hardware": {
+    "ans": "A type of hardware"
+  },
+  "mcq2|who develops software through the sdlc?|bank employees||only gamers||only hardware technicians||programmers, developers, and software engineers": {
+    "ans": "Programmers, developers, and software engineers"
+  },
+  "mcq2|which is an example of a distributed vcs?|git||livewire||rcs||svn": {
+    "ans": "Git"
+  },
+  "mcq2|which team role ensures both client and server tasks work together smoothly?|back-end||front-end||full-stack||secretary": {
+    "ans": "Secretary"
+  },
+  "mcq2|which browser is open-source?|chrome||edge||firefox||safari": {
+    "ans": "Firefox"
   }
 }
