@@ -3769,5 +3769,47 @@
   },
   "mcq2|which of the following is an example of a ussd code for a bank in ethiopia?|*123# for awash bank||*567# for abyssinia bank||*889# for commercial bank of ethiopia (cbe)||*901# for dashen bank": {
     "ans": "*901# for Dashen Bank"
+  },
+  "mcq2|what is the main function of digital lending platforms?|offering foreign exchange services||paying utility bills||providing short-term loans digitally||selling electronics online": {
+    "ans": "Providing short-term loans digitally"
+  },
+  "mcq2|what is the main advantage of digital financing platforms?|enable access to financial services anytime, anywhere||limited to urban areas only||only work with internet connection||require visiting a bank for all transactions": {
+    "ans": "Require visiting a bank for all transactions"
+  },
+  "mcq2|what is required to access mobile banking services?|a bank account and registration on the app or ussd||a smartphone only||internet connection only||visiting a branch every time": {
+    "ans": "A bank account and registration on the app or USSD"
+  },
+  "mcq2|what is the main advantage of the ussd payment system in ethiopia?|charges high transaction fees||enables access to banking services without internet||requires high-speed internet||works only on smartphones": {
+    "ans": "Charges high transaction fees"
+  },
+  "mcq2|sara owns a small clothing shop in bahir dar. she recently started using telebirr and m-pesa to receive payments from customers. she also uses her awash birr mobile app to check her balance and transfer money to suppliers. when sara applies for a loan through her bank app, what service is this?|business payments||digital investment||digital lending||mobile money": {
+    "ans": "Business Payments"
+  },
+  "mcq2|what is a recommended best practice for using ussd payments safely?|enter account numbers without checking||keep transaction reference numbers for follow-up||retry the transaction multiple times immediately if an error occurs||use ussd on unstable network connections": {
+    "ans": "Keep transaction reference numbers for follow-up"
+  },
+  "mcq2|on which platform do freelancers usually create “gigs” or service listings to attract clients?|fiverr||linkedin||toptal||upwork": {
+    "ans": "Upwork"
+  },
+  "mcq2|peopleperhour primarily matches freelancers with clients by:|allowing freelancers to send proposals to client projects||connecting only tech professionals||offering only hourly contracts||posting gigs for fixed prices only": {
+    "ans": "Offering only hourly contracts"
+  },
+  "mcq2|which platform is known for connecting businesses with top vetted freelancers, often for high-end projects?|fiverr||peopleperhour||toptal||upwork": {
+    "ans": "Toptal"
+  },
+  "mcq2|according to the tips for learners, which platform is recommended for beginners to build confidence and collect reviews?|fiverr||peopleperhour||toptal||upwork": {
+    "ans": "Fiverr"
+  },
+  "mcq2|how do digital job platforms support the gig economy?|by enabling individuals to offer services and connect with clients globally||by offering only full-time employment||by providing free entertainment||by selling physical products": {
+    "ans": "By enabling individuals to offer services and connect with clients globally"
+  },
+  "mcq2|how does the gig economy differ from traditional employment?|employees receive fixed monthly salaries from one employer.||individuals work on short-term projects and connect with multiple clients instead of holding long-term employment with a single employer.||jobs are only available in local areas.||workers are required to work in a physical office every day.": {
+    "ans": "Individuals work on short-term projects and connect with multiple clients instead of holding long-term employment with a single employer."
+  },
+  "mcq2|what is a unique feature of upwork?|no bidding required||option to work on both short-term and long-term contracts||secure payment protection and milestone-based contracts||strong focus on creative services": {
+    "ans": "Strong focus on creative services"
+  },
+  "mcq2|what is the main purpose of digital job platforms like fiverr and toptal?|to connect skilled individuals with clients needing services||to play online games||to share personal photos||to watch movies": {
+    "ans": "To connect skilled individuals with clients needing services"
   }
 }
