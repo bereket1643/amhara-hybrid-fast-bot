@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T17:48:05.401Z",
+  "updatedAt": "2026-12-23T17:49:05.401Z",
   "running": true,
   "currentStudent": "motta_sec1019_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -14,15 +14,9 @@
   ],
   "totalStudents": 3,
   "completedStudents": 2,
-  "cacheSize": 1017,
+  "cacheSize": 1019,
   "gitWarnings": [],
   "logs": [
-    "[16:17:36] [Course 4] Quiz: M5-Session 4 Self Check 1 Quiz",
-    "[16:17:37] [Course 4] Quiz: Module 5 Knowledge Assessment Quiz",
-    "[16:17:38] [Course 4] Quiz: Final Assessment Quiz",
-    "[16:17:42] [Course 4] Certificate is OPEN!",
-    "[16:17:44] [OK] Pushed progress to main (motta_sec721_@gmail.com-c4)",
-    "[16:17:45] [OK] Pushed progress to main (motta_sec721_@gmail.com)",
     "[16:17:45] === S2/3 (motta_sec800_@gmail.com) ===",
     "[16:17:51] Login OK (sesskey: found)",
     "[16:17:58] [Course 2] R1 Pass 1: 121 note(s) (x8)...",
@@ -266,7 +260,13 @@
     "[17:48:04] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[17:48:04] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[17:48:04] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[17:48:04] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)"
+    "[17:48:04] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[17:48:42] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[17:48:42] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[17:48:42] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[17:48:42] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[17:48:56] Submitted quiz: Final Assessment Quiz",
+    "[17:49:04] [Course 2] R3 Pass 2: 1 note(s) (x8)..."
   ],
   "results": [
     {
