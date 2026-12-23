@@ -1925,5 +1925,44 @@
   },
   "mcq2|which of the following is a good practice for active listening during virtual calls?|check your emails while others talk||interrupt to share your own ideas||turn off your camera and stay silent||wait for the speaker to finish before replying": {
     "ans": "Wait for the speaker to finish before replying"
+  },
+  "mcq2|which of the following is a safe digital practice?|sharing your password with close friends||turning off all security settings||using strong, unique passwords for each account||using the same password for all platforms": {
+    "ans": "Using strong, unique passwords for each account"
+  },
+  "mcq2|which of the following is an example of asynchronous collaboration?|adding comments to a shared google doc after others have logged off||brainstorming ideas on a live zoom call||co-editing a document in real time||participating in a live chat on teams": {
+    "ans": "Adding comments to a shared Google Doc after others have logged off"
+  },
+  "mcq2|which of the following is an example of digital communication?|sending a message via email or social media||talking face-to-face with a teacher||using a landline phone||writing a letter to a friend": {
+    "ans": "Talking face-to-face with a teacher"
+  },
+  "mcq2|which of the following is an example of real-time (synchronous) collaboration?|co-editing a google doc while discussing ideas in a zoom call||commenting on a shared google doc at different times||posting updates on trello when convenient||recording a video message to watch later": {
+    "ans": "Co-editing a Google Doc while discussing ideas in a Zoom call"
+  },
+  "mcq2|which of the following is an example of working with people anywhere, anytime?|meeting in a single office every day||sending paper letters through the post||teachers in addis ababa and hawassa co-writing lesson plans in google docs||using computers without internet": {
+    "ans": "Teachers in Addis Ababa and Hawassa co-writing lesson plans in Google Docs"
+  },
+  "mcq2|which of the following represents digital etiquette?|ignoring cyberbullying||posting personal details on public platforms||sharing copyrighted content||using polite and respectful language in online discussions": {
+    "ans": "Using polite and respectful language in online discussions"
+  },
+  "mcq2|which principle focuses on making your message easy to read and understand?|clarity||engagement||respect||tone": {
+    "ans": "Tone"
+  },
+  "mcq2|why should you check privacy settings regularly?|to allow everyone to see your information||to ensure only trusted people can access your content||to make your account public for more followers||to reset your password automatically": {
+    "ans": "To ensure only trusted people can access your content"
+  },
+  "mcq2|why should you separate personal and professional accounts online?|to confuse employers||to hide from your friends||to increase the number of accounts you manage||to keep your professional image focused and clean": {
+    "ans": "To hide from your friends"
+  },
+  "mcq2|consistency in content ensures:|different colors every time||random styles||the same font, tone, and format throughout||unrelated topics": {
+    "ans": "The same font, tone, and format throughout"
+  },
+  "mcq2|images as digital content are mainly used to:|deliver background music||grab attention and support visual storytelling||record spoken messages||replace text completely": {
+    "ans": "Record spoken messages"
+  },
+  "mcq2|what is the main factor to consider when selecting a content creation tool?|ease of use and features||font type||popularity||screen size": {
+    "ans": "Ease of use and features"
+  },
+  "mcq2|what is the purpose of the editing and refining stage?|to add unnecessary content||to publish content immediately||to reduce quality||to review and improve clarity, visuals, and engagement": {
+    "ans": "To review and improve clarity, visuals, and engagement"
   }
 }
