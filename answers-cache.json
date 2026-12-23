@@ -1141,5 +1141,47 @@
   },
   "mcq2|how can you protect your eyes when working on screens for long hours?|follow the 20-20-20 rule (look 20 feet away every 20 minutes for 20 seconds)||keep lights off||sit closer to the monitor||use very bright light": {
     "ans": "Use very bright light"
+  },
+  "mcq2|how can you save energy when using digital devices?|charge devices continuously||keep brightness at maximum||run multiple devices all day||use sleep mode or power-saving options": {
+    "ans": "Use sleep mode or power-saving options"
+  },
+  "mcq2|how often should you take a short break from the screen to prevent eye strain?|every 2 hours||every 20–30 minutes||every 5 hours||once a day": {
+    "ans": "Every 20–30 minutes"
+  },
+  "mcq2|what does ergonomics focus on?|designing safe and comfortable workplaces||improving internet speed||installing new software||teaching programming": {
+    "ans": "Designing safe and comfortable workplaces"
+  },
+  "mcq2|what is e-waste?|a new type of computer software||electronic packaging||old or discarded electronic devices and components||recycled paper waste": {
+    "ans": "Old or discarded electronic devices and components"
+  },
+  "mcq2|what is malware?|a protective program||a secure web browser||a type of firewall||harmful software that damages or steals data": {
+    "ans": "A type of firewall"
+  },
+  "mcq2|what is one health risk of poor computer ergonomics?|back and neck pain||better eyesight||improved concentration||stronger posture": {
+    "ans": "Stronger posture"
+  },
+  "mcq2|what is phishing?|a cyberattack that tricks users into giving personal information||a system update||catching fish online||software installation": {
+    "ans": "A cyberattack that tricks users into giving personal information"
+  },
+  "mcq2|what is privacy in digital communication?|deleting old photos||hiding your computer||protecting personal information from unauthorized access||storing all files on public drives": {
+    "ans": "Protecting personal information from unauthorized access"
+  },
+  "mcq2|what is the best way to dispose of old computers and phones?|burn them||sell or donate them for reuse or recycling||store them forever at home||throw them in the trash": {
+    "ans": "Sell or donate them for reuse or recycling"
+  },
+  "mcq2|what is the best way to protect your online accounts?|share your password with friends||use the same password everywhere||use two-factor authentication (2fa)||write your password on your desk": {
+    "ans": "Use the same password everywhere"
+  },
+  "mcq2|what is the correct ergonomic setup for a monitor?|the monitor on your lap||the screen far above your head||the screen tilted upwards||the top of the screen at or slightly below eye level": {
+    "ans": "The screen far above your head"
+  },
+  "mcq2|what is the main function of antivirus software?|to help you type faster||to improve computer graphics||to increase internet speed||to prevent and remove malicious software": {
+    "ans": "To help you type faster"
+  },
+  "mcq2|what is the main purpose of digital safety?|to improve computer design||to increase entertainment online||to make computers faster||to protect users and their information from online threats": {
+    "ans": "To protect users and their information from online threats"
+  },
+  "mcq2|what is the purpose of occupational health and safety (ohs) standards in ict workplaces?|to ensure employee comfort, safety, and health while using technology||to increase online sales||to make computers run faster||to train staff on programming": {
+    "ans": "To ensure employee comfort, safety, and health while using technology"
   }
 }
