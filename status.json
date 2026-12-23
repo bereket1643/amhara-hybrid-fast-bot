@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T18:59:45.096Z",
-  "updatedAt": "2026-12-23T19:43:06.157Z",
-  "running": true,
-  "currentStudent": "motta_sec590_@gmail.com",
-  "currentStep": "Course 2 (AI)...",
+  "updatedAt": "2026-12-23T19:43:07.583Z",
+  "running": false,
+  "currentStudent": "",
+  "currentStep": "Completed",
   "aiPreflightSec": 2.7,
   "courses": [
     "2"
@@ -191,7 +191,8 @@
     "[19:42:25] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[19:42:25] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[19:43:01] Submitted quiz: Final Assessment Quiz",
-    "[19:43:06] [OK] Pushed progress to main (motta_sec590_@gmail.com-c2)"
+    "[19:43:06] [OK] Pushed progress to main (motta_sec590_@gmail.com-c2)",
+    "[19:43:07] [OK] Pushed progress to main (motta_sec590_@gmail.com)"
   ],
   "results": [
     {
@@ -213,5 +214,6 @@
       },
       "error": ""
     }
-  ]
+  ],
+  "finishedAt": "2026-12-23T19:43:07.583Z"
 }
