@@ -4408,5 +4408,65 @@
   },
   "mcq2|you are adding a mouseover event to an image to change its border color. the event handler works, but the border color does not change back when the mouse leaves. which event should you also implement?|click||dragend||mouseout||mouseup": {
     "ans": "Mouseup"
+  },
+  "mcq2|you install a new theme and activate it, but your existing menu (with home, about, contact) disappears. what is the most common reason?|the menu location (e.g., \"primary menu\") is not assigned in the new theme. you need to go to appearance ? menus and assign the menu to a location.||the menu was deleted automatically.||the new theme does not support menus.||you must re-create the menu after every theme change.": {
+    "ans": "The menu location (e.g., \"Primary Menu\") is not assigned in the new theme. You need to go to Appearance ? Menus and assign the menu to a location."
+  },
+  "mcq2|an html document contains this comment: <!-- this is a secret -->. when you view the page in a browser, where does the comment appear?|as hidden text that becomes visible when you click a button.||at the bottom of the page, inside a special \"comments\" section.||nowhere comments are not rendered on the webpage.||only in the browser s developer console.": {
+    "ans": "Nowhere comments are not rendered on the webpage."
+  },
+  "mcq2|a php script receives a form submission. the code $name = $_post['name']; works, but when you try echo $name; (capital n), the variable is empty. why?|$_post does not contain the value.||php variables are case-sensitive.||the form used method=\"get\".||you must use $name and $name interchangeably.": {
+    "ans": "The form used method=\"GET\"."
+  },
+  "mcq2|you write a php script to fetch all records from a users table. you use $result = $conn->query(\"select * from users\");. which method correctly loops through each row and prints the name column?|$row = $result->fetch_object(); echo $row['name'];||for($i=0; $i < $result->num_rows; $i++) { echo $result[$i]['name']; }||foreach($result as $row) { echo $row->name; }||while($row = $result->fetch_assoc()) { echo $row['name']; }": {
+    "ans": "$row = $result->fetch_object(); echo $row['name'];"
+  },
+  "mcq2|a school database has two tables: students (id, name) and enrollments (student_id, course_id). the student_id column in enrollments references id in students. what type of key is student_id in the enrollments table?|composite key||foreign key||primary key||unique key": {
+    "ans": "Foreign key"
+  },
+  "mcq2|an it technician replaces hardware immediately without checking logs or errors. which troubleshooting step was skipped?|documentation||implementation||observation and data collection||solution testing": {
+    "ans": "Implementation"
+  },
+  "mcq2|a hospital system becomes slow, but restarting it temporarily improves performance. what does this indicate?|a symptom is being temporarily fixed without solving the root cause||internet is completely down||no real problem exists||permanent hardware failure": {
+    "ans": "A symptom is being temporarily fixed without solving the root cause"
+  },
+  "mcq2|a student is good at excel but struggles with automation and dashboards. what should they do?|focus on improving automation and data visualization skills||ignore weak areas||only practice typing||stop using excel": {
+    "ans": "Focus on improving automation and data visualization skills"
+  },
+  "mcq2|an organization detects repeated login attempts from unknown locations. what is the main risk?|efficiency gap||hardware overheating||security threat (brute-force attack)||software crash": {
+    "ans": "Efficiency gap"
+  },
+  "mcq2|a network engineer wants to identify packet loss and routing issues. which tool is most appropriate?|antivirus software||microsoft word||task manager||wireshark": {
+    "ans": "Wireshark"
+  },
+  "mcq2|print(10 // 3)|1||3||3.3||4": {
+    "ans": "1"
+  },
+  "mcq2|a data analyst needs to clean missing data and analyze datasets. which library is best?|math||numpy||pandas||random": {
+    "ans": "Pandas"
+  },
+  "mcq2|print(5 + \"5\")|10||55||error||none": {
+    "ans": "Error"
+  },
+  "mcq2|def add(a,b): return a+b; print(add(2,3))|23||5||error||none": {
+    "ans": "23"
+  },
+  "mcq2|print(\"hi\" * 2)|error||hi 2||hi hi||hihi": {
+    "ans": "Hi 2"
+  },
+  "mcq2|what is the main difference between list and tuple?|both mutable||list mutable, tuple immutable||no difference||tuple mutable": {
+    "ans": "List mutable, tuple immutable"
+  },
+  "mcq2|what is pandas used for?|data analysis||gaming||graphics||networking": {
+    "ans": "Data analysis"
+  },
+  "mcq2|a developer needs a 2x3 matrix of zeros. which code is correct?|np.array(2,3)||np.ones((2,3))||np.range(2,3)||np.zeros((2,3))": {
+    "ans": "np.zeros((2,3))"
+  },
+  "mcq2|a program must perform different operations (+, -, *, /) based on user input. which is best?|comments||if-elif statements||lists||loop only": {
+    "ans": "if-elif statements"
+  },
+  "mcq2|what is a set used for?|store duplicates||store key-value pairs||store ordered data||store unique values": {
+    "ans": "Store ordered data"
   }
 }
