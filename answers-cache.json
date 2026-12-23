@@ -1569,5 +1569,47 @@
   },
   "mcq2|what is the main purpose of microsoft publisher?|creating professional-looking publications with text and images||programming||sending emails||writing essays and reports": {
     "ans": "Creating professional-looking publications with text and images"
+  },
+  "mcq2|creative commons (cc) licenses allow:|commercial use without permission||copying and using content under specified conditions||editing your own files only||free use without credit in all cases": {
+    "ans": "Copying and using content under specified conditions"
+  },
+  "mcq2|after inserting an image, which handle helps resize proportionally?|bottom-center handle||corner handle||green rotation handle||top-left handle": {
+    "ans": "Green rotation handle"
+  },
+  "mcq2|microsoft word is primarily used for interactive media creation.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|why is proper file naming important?|it is optional and has no effect||only needed for pdfs||to avoid confusion and help identify files quickly||to make files hidden": {
+    "ans": "It is optional and has no effect"
+  },
+  "mcq2|which of the following is an everyday example of digital content in ethiopia?|chalkboard notes||cv typed in microsoft word||handwritten school essay||printed newspaper": {
+    "ans": "Printed newspaper"
+  },
+  "mcq2|which of the following tools is free and online for writing and sharing documents?|adobe photoshop||google docs||microsoft word||publisher": {
+    "ans": "Google Docs"
+  },
+  "mcq2|videos are highly engaging because they:|are always short||combine audio and visual elements||combine text only||require no planning": {
+    "ans": "Combine audio and visual elements"
+  },
+  "mcq2|which of these is an example of text-based digital content?|animation||infographic||podcast||social media post": {
+    "ans": "Social media post"
+  },
+  "mcq2|wrapping text improves layout and readability.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|you can move, resize, and rotate images in publisher.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which tool helps design visually appealing flyers, brochures, and newsletters?|microsoft publisher||notepad||paint||wordpad": {
+    "ans": "Microsoft Publisher"
+  },
+  "mcq2|when adding an image to a “healthy eating” flyer, you should:|avoid images altogether||only use clip art||use a relevant image, like fruits or vegetables||use any random image": {
+    "ans": "Use a relevant image, like fruits or vegetables"
+  },
+  "mcq2|to create a brochure, which template types are available?|bi-fold, tri-fold, event brochure||blank, animation, music||flyer only||slide deck, pdf, ppt": {
+    "ans": "Bi-fold, tri-fold, event brochure"
+  },
+  "mcq2|digital content is defined as:|any type of information created and shared using a digital device||handwritten documents scanned for storage||only images and text||only videos and music shared online": {
+    "ans": "Handwritten documents scanned for storage"
   }
 }
