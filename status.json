@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T20:46:23.769Z",
-  "updatedAt": "2026-12-23T21:07:25.716Z",
+  "updatedAt": "2026-12-23T21:08:25.717Z",
   "running": true,
   "currentStudent": "motta_sec501_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -14,7 +14,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 1483,
+  "cacheSize": 1484,
   "gitWarnings": [],
   "logs": [
     "[20:46:20] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
@@ -146,7 +146,17 @@
     "[21:06:46] Submitted quiz: M7 Session 1 Self-check Quiz",
     "[21:06:50] [Course 2] Quiz: M7 Session 2 Self-Check Quiz",
     "[21:07:09] Submitted quiz: M7 Session 2 Self-Check Quiz",
-    "[21:07:12] [Course 2] Quiz: Module 7 Knowledge Assessment Quiz"
+    "[21:07:12] [Course 2] Quiz: Module 7 Knowledge Assessment Quiz",
+    "[21:08:00] Submitted quiz: Module 7 Knowledge Assessment Quiz",
+    "[21:08:04] [Course 2] Quiz: Final Assessment Quiz",
+    "[21:08:07] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:08:08] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:08:08] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:08:08] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:08:08] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:08:08] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:08:08] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:08:08] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or"
   ],
   "results": []
 }

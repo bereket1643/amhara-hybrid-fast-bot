@@ -4501,5 +4501,10 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "chk2|arrange the steps to correctly send an email: enter recipient email address log into your email account add subject and message click “send” click “compose”|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
