@@ -3095,5 +3095,11 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|abel connects his desktop computer to a new monitor, but there is no display output. he realizes the cable he used is outdated and not supported by the monitor. which cable is most appropriate for connecting a modern pc to a monitor?|3.5mm audio jack||ethernet||hdmi||usb flash cable": {
+    "ans": "HDMI"
+  },
+  "mcq2|a manager has prepared a confidential company report in microsoft word and wants to ensure that only authorized users can open the document, allow team members to edit only specific sections, and share the document as a final version to discourage further changes. the manager goes to file → info → protect document, applies a password, uses the review tab to restrict editing, and marks the document as final before sharing. which combination of actions did the manager most appropriately use?|apply theme + insert table + add comments||encrypt with password + restrict editing + mark as final||insert page numbers + columns + page color||use mail merge + track changes + word count": {
+    "ans": "Encrypt with Password + Restrict Editing + Mark as Final"
   }
 }
