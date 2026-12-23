@@ -425,5 +425,41 @@
   },
   "mcq2|what does an operating system do?|designs websites||manages hardware and software resources||plays music only||transfers data between users": {
     "ans": "Manages hardware and software resources"
+  },
+  "mcq2|which of the following is an example of system software?|google chrome||microsoft word||vlc media player||windows 10": {
+    "ans": "Windows 10"
+  },
+  "mcq2|how can you personalize your windows desktop background?|control panel → printer settings||file → open → wallpaper||internet options → themes||right-click desktop → personalize → background": {
+    "ans": "Internet Options → Themes"
+  },
+  "mcq2|which formula correctly sums numbers in cells a1 to a5 in excel?|=add(a1:a5)||=count(a1:a5)||=sum(a1:a5)||=total(a1–a5)": {
+    "ans": "=SUM(A1:A5)"
+  },
+  "mcq2|which file extension belongs to a word document?|.docx||.jpg||.pptx||.xls": {
+    "ans": ".xls"
+  },
+  "mcq2|what should you always do before shutting down a computer?|delete files||disconnect from the internet||log off only||save all work and close programs": {
+    "ans": "Save all work and close programs"
+  },
+  "mcq2|what is the function of the cpu?|connect to the internet||display images||process data and control device operations||store files permanently": {
+    "ans": "Process data and control device operations"
+  },
+  "mcq2|which software helps create documents and letters?|google chrome||microsoft excel||microsoft word||powerpoint": {
+    "ans": "PowerPoint"
+  },
+  "mcq2|what should you always do before installing software?|check that the source is trusted and official||disable antivirus||disconnect from wi-fi||turn off the monitor": {
+    "ans": "Check that the source is trusted and official"
+  },
+  "mcq2|why is it important to uninstall unused applications?|to delete the operating system||to free storage and improve performance||to slow down the system||to stop updates": {
+    "ans": "To free storage and improve performance"
+  },
+  "mcq2|what is an example of an output device?|keyboard||mouse||projector||scanner": {
+    "ans": "Projector"
+  },
+  "mcq2|which of the following actions is required to start a desktop computer?|click “start → power → on”||plug in a usb drive||press the power button||type your username only": {
+    "ans": "Click “Start → Power → On”"
+  },
+  "mcq2|what is the primary use of spreadsheet software?|creating slideshows||editing images||managing data and performing calculations||writing essays": {
+    "ans": "Managing data and performing calculations"
   }
 }
