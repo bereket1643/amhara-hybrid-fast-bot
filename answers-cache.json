@@ -1063,5 +1063,50 @@
   },
   "mcq2|which of the following is an example of responsible online behavior?|downloading software from unknown websites||respecting others’ privacy and intellectual property rights||sharing other people’s photos without asking||using information found online without giving credit": {
     "ans": "Respecting others’ privacy and intellectual property rights"
+  },
+  "mcq2|which of the following actions helps prevent unauthorized access to your online accounts?|logging in from public computers without signing out||sharing your login details with trusted friends||turning off all security updates||using unique passwords for different platforms": {
+    "ans": "Using unique passwords for different platforms"
+  },
+  "mcq2|which of these helps protect your privacy online?|accepting cookies from any site||checking your privacy settings||posting personal info publicly||using one password for everything": {
+    "ans": "Checking your privacy settings"
+  },
+  "mcq2|you are creating a new email account. which password below would give you the strongest protection?|g@laxyr0ck#2025||happy123||myname2020||password": {
+    "ans": "password"
+  },
+  "mcq2|what is phishing?|a game you play online||a scam that tricks you into giving away personal information||a software update||a way to clean your device": {
+    "ans": "A scam that tricks you into giving away personal information"
+  },
+  "mcq2|which of the following is not considered personal data?|birthday||favorite color||name||phone number": {
+    "ans": "Name"
+  },
+  "mcq2|which of the following is not a psychological risk associated with poor ict posture?|improved physical fitness||increased stress and irritability||reduced concentration and cognitive performance||risk of anxiety and depression": {
+    "ans": "Improved physical fitness"
+  },
+  "mcq2|which of the following promotes good occupational health and safety when using ict equipment?|ignoring short breaks to finish work faster||keeping cables organized and walkways clear||sitting for long hours without stretching||using damaged power cords carefully": {
+    "ans": "Keeping cables organized and walkways clear"
+  },
+  "mcq2|what is ergonomics?|a type of software for ict workers||designing work to fit the user and reduce discomfort||the speed of internet connection||the study of computer programming": {
+    "ans": "Designing work to fit the user and reduce discomfort"
+  },
+  "mcq2|what does the 20-20-20 rule help prevent?|computer viruses||eye strain||keyboard wear and tear||muscle cramps": {
+    "ans": "Eye strain"
+  },
+  "mcq2|why is proper lighting important in an ict workspace?|it helps the computer run faster||it makes the screen look brighter||it prevents eye strain and improves visibility||it reduces electricity consumption only": {
+    "ans": "It prevents eye strain and improves visibility"
+  },
+  "mcq2|how should the top of your monitor be positioned?|above eye level||at or below eye level||behind your back||on the floor": {
+    "ans": "On the floor"
+  },
+  "mcq2|which of these is a common risk of poor ict posture?|broken keyboard||eye strain||slow typing speed||software bugs": {
+    "ans": "Slow typing speed"
+  },
+  "mcq2|which is a responsibility of employers regarding ergonomics?|programming software||providing ergonomic workstations||repairing personal devices||writing emails for employees": {
+    "ans": "Repairing personal devices"
+  },
+  "mcq2|which stretch helps relieve wrist strain?|neck tilt||seated spinal twist||shoulder rolls||wrist flexor stretch": {
+    "ans": "Wrist flexor stretch"
+  },
+  "mcq2|which of the following is a good ergonomic practice when typing for long periods?|hold your breath while concentrating||keep your wrists straight and relaxed above the keyboard||rest your wrists on the edge of the desk while typing||type with your arms lifted high above your shoulders": {
+    "ans": "Keep your wrists straight and relaxed above the keyboard"
   }
 }
