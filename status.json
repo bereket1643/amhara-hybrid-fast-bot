@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T16:17:42.715Z",
+  "updatedAt": "2026-12-23T16:17:44.283Z",
   "running": true,
   "currentStudent": "motta_sec721_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -13,11 +13,10 @@
     "4"
   ],
   "totalStudents": 3,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 1013,
   "gitWarnings": [],
   "logs": [
-    "[16:05:10] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[16:05:10] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[16:05:10] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[16:05:10] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
@@ -266,7 +265,30 @@
     "[16:17:36] [Course 4] Quiz: M5-Session 4 Self Check 1 Quiz",
     "[16:17:37] [Course 4] Quiz: Module 5 Knowledge Assessment Quiz",
     "[16:17:38] [Course 4] Quiz: Final Assessment Quiz",
-    "[16:17:42] [Course 4] Certificate is OPEN!"
+    "[16:17:42] [Course 4] Certificate is OPEN!",
+    "[16:17:44] [OK] Pushed progress to main (motta_sec721_@gmail.com-c4)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec721_@gmail.com",
+      "ok": true,
+      "durationSec": 4059,
+      "notesDone": 592,
+      "quizzesDone": 90,
+      "questionsAnswered": 1415,
+      "cacheHits": 1073,
+      "apiCalls": 0,
+      "ollamaCalls": 342,
+      "lastEngine": "OLLAMA (qwen2.5:1.5b)",
+      "fallbackGuesses": 0,
+      "unsupported": 5,
+      "skipped": 0,
+      "certs": {
+        "2": "LOCKED",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "error": ""
+    }
+  ]
 }
