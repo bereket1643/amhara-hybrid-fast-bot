@@ -3161,5 +3161,10 @@
   },
   "mcq2|after completing a program, a developer tests it with different inputs to ensure it works correctly in all situations. which problem-solving step does this represent?|decomposition||evaluation and testing||problem identification||solution design": {
     "ans": "Evaluation and testing"
+  },
+  "chk2|why is file conversion important in digital work?|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
