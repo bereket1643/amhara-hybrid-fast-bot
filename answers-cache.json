@@ -1021,5 +1021,47 @@
   },
   "mcq2|digital content cannot be shared on multiple devices.|false||true": {
     "ans": "False"
+  },
+  "mcq2|wrapping text around an image allows you to:|align text neatly beside the image||change the image color||crop the image||delete text": {
+    "ans": "Change the image color"
+  },
+  "mcq2|which of the following is an acceptable way to share your publication?|all of the above||email attachment||print||usb drive": {
+    "ans": "Email attachment"
+  },
+  "mcq2|columns help organize text for better readability.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|short and clear messages improve comprehension in digital content.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following is not a step in creating a simple publication?|adding text and images||choosing a template or blank page||editing and refining||randomly placing text without formatting": {
+    "ans": "Adding text and images"
+  },
+  "mcq2|interactive media encourages:|active participation and feedback||copying text only||ignoring content||passive reading": {
+    "ans": "Active participation and feedback"
+  },
+  "mcq2|what is the first step in creating digital content?|editing and refining||finalizing and publishing||planning||researching and gathering resources": {
+    "ans": "Planning"
+  },
+  "mcq2|before printing, you should always:|add random images||export as jpg||review spelling and layout||save in notepad": {
+    "ans": "Save in Notepad"
+  },
+  "mcq2|audio content can be:|blogs||infographics||photographs||voice notes and podcasts": {
+    "ans": "Voice notes and podcasts"
+  },
+  "mcq2|what’s the danger of sharing personal data online?|being scammed or hacked||earning money||getting good grades||making new friends": {
+    "ans": "Getting good grades"
+  },
+  "mcq2|what is a good example of online privacy protection?|logging in on random websites||not sharing sensitive info publicly||posting your home address on facebook||saving passwords in public computers": {
+    "ans": "Logging in on random websites"
+  },
+  "mcq2|which of the following behaviors reflects good digital ethics?|cyberbullying others on social media||downloading copyrighted software for free||reporting harmful or abusive content online||sharing private information without consent": {
+    "ans": "Reporting harmful or abusive content online"
+  },
+  "mcq2|which of the following helps protect your device from viruses?|installing antivirus software||opening all email attachments||turning off security settings||using public wi-fi": {
+    "ans": "Installing antivirus software"
+  },
+  "mcq2|which of the following is an example of responsible online behavior?|downloading software from unknown websites||respecting others’ privacy and intellectual property rights||sharing other people’s photos without asking||using information found online without giving credit": {
+    "ans": "Respecting others’ privacy and intellectual property rights"
   }
 }
