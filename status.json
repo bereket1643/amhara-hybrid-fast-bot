@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T17:37:05.394Z",
+  "updatedAt": "2026-12-23T17:39:05.395Z",
   "running": true,
   "currentStudent": "motta_sec1019_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -17,8 +17,6 @@
   "cacheSize": 1017,
   "gitWarnings": [],
   "logs": [
-    "[16:17:10] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz",
-    "[16:17:12] [Course 4] Quiz: M2-Session 1 Self Check1 Quiz",
     "[16:17:13] [Course 4] Quiz: M2-Session 2 Self check 1 Quiz",
     "[16:17:14] [Course 4] Quiz: M2-Session 3 Self Check 1 Quiz",
     "[16:17:16] [Course 4] Quiz: Module 2 Knowledge Assesment Quiz",
@@ -266,7 +264,9 @@
     "[17:35:42] Submitted quiz: M5 Session 2 Self Check Quiz",
     "[17:35:42] [Course 2] Quiz: M5 Session 3 Self Checck Quiz",
     "[17:36:34] Submitted quiz: M5 Session 3 Self Checck Quiz",
-    "[17:36:34] [Course 2] Quiz: Module 5: Knowledge Assessment Quiz"
+    "[17:36:34] [Course 2] Quiz: Module 5: Knowledge Assessment Quiz",
+    "[17:38:40] Submitted quiz: Module 5: Knowledge Assessment Quiz",
+    "[17:38:40] [Course 2] Quiz: M6 Session 1 Self Check Quiz"
   ],
   "results": [
     {
