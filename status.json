@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T20:46:23.769Z",
-  "updatedAt": "2026-12-23T21:54:25.736Z",
+  "updatedAt": "2026-12-23T21:55:25.737Z",
   "running": true,
   "currentStudent": "motta_sec501_@gmail.com",
   "currentStep": "Course 4 (GEMINI)...",
@@ -17,11 +17,6 @@
   "cacheSize": 1562,
   "gitWarnings": [],
   "logs": [
-    "[21:35:18] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[21:35:18] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[21:35:18] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[21:35:18] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[21:35:23] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[21:35:29] Submitted quiz: Module 6 Knowledge Assessment Quiz",
     "[21:35:29] [Course 3] Quiz: Module 7 Knowledge Assessment Quiz",
     "[21:35:32] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
@@ -266,7 +261,12 @@
     "[21:53:54] Submitted quiz: M4-Session 1 Self check Quiz",
     "[21:53:56] [Course 4] Quiz: M1-Session 3 Self Check 1 Quiz",
     "[21:54:13] Submitted quiz: M1-Session 3 Self Check 1 Quiz",
-    "[21:54:13] [Course 4] Quiz: M2-Session 2 Self check 1 Quiz"
+    "[21:54:13] [Course 4] Quiz: M2-Session 2 Self check 1 Quiz",
+    "[21:54:33] Submitted quiz: M2-Session 2 Self check 1 Quiz",
+    "[21:54:33] [Course 4] Quiz: M3-Session 2 Self Check 1 Quiz",
+    "[21:54:55] Submitted quiz: M3-Session 2 Self Check 1 Quiz",
+    "[21:54:55] [Course 4] Quiz: M4-Session 2 Self check 1 Quiz",
+    "[21:55:24] Submitted quiz: M4-Session 2 Self check 1 Quiz"
   ],
   "results": []
 }
