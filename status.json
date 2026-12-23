@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T17:49:12.639Z",
+  "updatedAt": "2026-12-23T17:50:05.402Z",
   "running": true,
   "currentStudent": "motta_sec1019_@gmail.com",
-  "currentStep": "Course 2 (AI)...",
+  "currentStep": "Course 3 (OLLAMA (qwen2.5:1.5b))...",
   "aiPreflightSec": 2.1,
   "courses": [
     "2",
@@ -17,9 +17,6 @@
   "cacheSize": 1019,
   "gitWarnings": [],
   "logs": [
-    "[16:17:51] Login OK (sesskey: found)",
-    "[16:17:58] [Course 2] R1 Pass 1: 121 note(s) (x8)...",
-    "[16:18:45] [Course 2] Certificate still locked — recovery round 2/3...",
     "[16:18:49] [Course 2] R2 Pass 1: 121 note(s) (x8)...",
     "[16:19:42] [Course 2] Certificate still locked — recovery round 3/3...",
     "[16:19:48] [Course 2] R3 Pass 1: 121 note(s) (x8)...",
@@ -266,7 +263,10 @@
     "[17:48:42] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[17:48:56] Submitted quiz: Final Assessment Quiz",
     "[17:49:04] [Course 2] R3 Pass 2: 1 note(s) (x8)...",
-    "[17:49:12] [Course 2] Certificate is OPEN!"
+    "[17:49:12] [Course 2] Certificate is OPEN!",
+    "[17:49:14] [OK] Pushed progress to main (motta_sec1019_@gmail.com-c2)",
+    "[17:49:18] [Course 3] R1 Pass 1: 133 note(s) (x8)...",
+    "[17:50:04] [Course 3] Quiz: Module1 Session 1 Self-check Quiz"
   ],
   "results": [
     {
