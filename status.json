@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T18:33:05.421Z",
+  "updatedAt": "2026-12-23T18:34:05.421Z",
   "running": true,
   "currentStudent": "motta_sec1019_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,12 +17,6 @@
   "cacheSize": 1404,
   "gitWarnings": [],
   "logs": [
-    "[18:18:13] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[18:18:16] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[18:18:20] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[18:18:23] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[18:18:27] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[18:18:27] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[18:18:27] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[18:18:27] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[18:18:30] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
@@ -266,7 +260,13 @@
     "[18:32:27] Submitted quiz: Module 2 Knowledge Assesment Quiz",
     "[18:32:27] [Course 4] Quiz: M3-Session 1 Self Check 1 Quiz",
     "[18:32:50] Submitted quiz: M3-Session 1 Self Check 1 Quiz",
-    "[18:32:50] [Course 4] Quiz: M3-Session 2 Self Check 1 Quiz"
+    "[18:32:50] [Course 4] Quiz: M3-Session 2 Self Check 1 Quiz",
+    "[18:33:16] Submitted quiz: M3-Session 2 Self Check 1 Quiz",
+    "[18:33:16] [Course 4] Quiz: M3-Session 3 Self Check 1 Quiz",
+    "[18:33:39] Submitted quiz: M3-Session 3 Self Check 1 Quiz",
+    "[18:33:39] [Course 4] Quiz: M3-Session 4 Self Check 1 Quiz",
+    "[18:34:01] Submitted quiz: M3-Session 4 Self Check 1 Quiz",
+    "[18:34:01] [Course 4] Quiz: M3-Session 5 Self Check 1 Quiz"
   ],
   "results": [
     {
