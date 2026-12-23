@@ -2883,5 +2883,38 @@
   },
   "mcq2|which of the following is the most widely used distributed version control system today?|cvs||git||rcs||svn": {
     "ans": "Git"
+  },
+  "mcq2|which sdlc model is known for its flexibility and user feedback during development?|agile||linear||sequential||waterfall": {
+    "ans": "Agile"
+  },
+  "mcq2|who is responsible for designing the visual interface of an application such as buttons and menus?|back-end developer||database administrator||front-end developer||network engineer": {
+    "ans": "Front-End Developer"
+  },
+  "mcq2|in windows 11, what is the first step in converting a file format using built-in software like paint or word?|compress the file into a zip folder||open the file in a compatible program||rename the file with a new extension||right-click the file and select “convert now”": {
+    "ans": "Right-click the file and select “Convert Now”"
+  },
+  "mcq2|what is a common issue that file conversion solves?|device or application incompatibility||file deletion||slow internet connection||virus infection": {
+    "ans": "Device or application incompatibility"
+  },
+  "mcq2|what is the main purpose of converting a video file (e.g., mp4) to mp3?|to change the video resolution||to extract audio content from the video||to make the file editable in word||to make the video smaller for mobile playback": {
+    "ans": "To extract audio content from the video"
+  },
+  "mcq2|when using cloud convert on windows 11 to convert files, which step usually comes first after visiting the website?|choosing the output format||downloading the converted file||dragging and dropping or uploading the file you want to convert||signing out of your account": {
+    "ans": "Signing out of your account"
+  },
+  "mcq2|which of the following best describes file conversion?|changing a file from one format to another to suit a specific purpose||compressing a file to reduce its size||copying a file from one folder to another||downloading a file from the internet": {
+    "ans": "Changing a file from one format to another to suit a specific purpose"
+  },
+  "mcq2|which of the following is an advantage of using online tools for file conversion like cloud convert?|they can only convert image files||they delete the original file automatically||they require no software installation on the computer||they work only without internet": {
+    "ans": "They can only convert image files"
+  },
+  "mcq2|which of the following is an example of offline file conversion software?|cloudconvert||google drive||ms word||online pdf converter": {
+    "ans": "CloudConvert"
+  },
+  "mcq2|which of the following is not a common method of file conversion?|restarting the computer||using built-in software||using mobile conversion apps||using online conversion tools": {
+    "ans": "Using online conversion tools"
+  },
+  "mcq2|which step is correct when converting a word document to pdf in ms word 2016 or later?|click \"file\" → \"open\" → select pdf||click \"file\" → \"save as\" → select pdf as \"save as type\" → save||click \"insert\" → \"export\" → select word||right-click the file → \"convert to mp3\"": {
+    "ans": "Click \"File\" → \"Open\" → Select PDF"
   }
 }
