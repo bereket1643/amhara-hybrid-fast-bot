@@ -3125,5 +3125,41 @@
   },
   "mcq2|you are editing a youtube video and want to add background music. which option is the safest legal choice?|copy music from another youtube video||download any popular song||use copyright-free or creative commons music||use music labeled “all rights reserved”": {
     "ans": "Copy music from another YouTube video"
+  },
+  "mcq2|you are editing a poster in canva and need to update the event title without affecting other design elements. what is the most appropriate action?|click directly on the existing title text box and modify the text||download the design first, then reopen it for editing||insert a new audio element to enable text editing mode||select the entire page and reapply a new template": {
+    "ans": "Click directly on the existing title text box and modify the text"
+  },
+  "mcq2|after sharing your project, what should you do to improve future work?|delete the content||ignore feedback||monitor views, comments, and engagement||stop publishing": {
+    "ans": "Monitor views, comments, and engagement"
+  },
+  "mcq2|a student is working in a computer lab and notices a loose power cable lying across the floor. other students are walking nearby. what should the student do first?|disconnect all computers||ignore it and continue working||report it and ensure it is secured properly||step over it": {
+    "ans": "Report it and ensure it is secured properly"
+  },
+  "mcq2|why is proper computer shutdown important?|it deletes unused files||it improves internet speed||it increases ram capacity||it prevents data loss and system damage": {
+    "ans": "It prevents data loss and system damage"
+  },
+  "mcq2|in operations management, what does kpi stand for?|key performance indicator||key process integration||key production input||knowledge process index": {
+    "ans": "Key Performance Indicator"
+  },
+  "mcq2|what can cause slow performance on a digital device?|strong antivirus protection||too many background applications||updated drivers||weak password protection": {
+    "ans": "Too many background applications"
+  },
+  "mcq2|which solution helps resolve authentication errors in wi-fi?|clear browser cache||re-enter the correct password||restart the access point||update graphics drivers": {
+    "ans": "Re-enter the correct password"
+  },
+  "mcq2|which of the following describes best for a common symptom of software problems?|apps freezing or not responding||battery power warning||drive not found||weak wi-fi signal": {
+    "ans": "Drive not found"
+  },
+  "mcq2|which one is usually the first simple step in troubleshooting a device?|format the disk||install new software||replace hardware||restart the device": {
+    "ans": "Replace hardware"
+  },
+  "mcq2|a software company wants to ensure their application works on windows, linux, and macos systems. what should developers consider during development?|cross-platform compatibility||file extensions only||hardware size||screen brightness": {
+    "ans": "Cross-platform compatibility"
+  },
+  "mcq2|a developer notices that a solution used in a previous project for sorting data can also be applied to a new project with similar requirements. which concept is being applied?|abstraction||data edition||pattern recognition||trial and error": {
+    "ans": "Pattern recognition"
+  },
+  "mcq2|after completing a program, a developer tests it with different inputs to ensure it works correctly in all situations. which problem-solving step does this represent?|decomposition||evaluation and testing||problem identification||solution design": {
+    "ans": "Evaluation and testing"
   }
 }
