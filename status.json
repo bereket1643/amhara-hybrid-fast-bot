@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T20:46:23.769Z",
-  "updatedAt": "2026-12-23T22:09:25.742Z",
+  "updatedAt": "2026-12-23T22:10:25.743Z",
   "running": true,
   "currentStudent": "motta_sec501_@gmail.com",
   "currentStep": "Course 4 (GEMINI)...",
@@ -17,12 +17,6 @@
   "cacheSize": 1571,
   "gitWarnings": [],
   "logs": [
-    "[21:39:22] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
-    "[21:39:22] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
-    "[21:39:23] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[21:39:23] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[21:39:23] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[21:39:23] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[21:39:23] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[21:39:23] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[21:39:29] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
@@ -266,7 +260,13 @@
     "[22:08:39] Submitted quiz: M3-Session 6 Self Check 1 Quiz",
     "[22:08:39] [Course 4] Quiz: M3-Session 7 Self Check 1 Quiz",
     "[22:08:57] Submitted quiz: M3-Session 7 Self Check 1 Quiz",
-    "[22:08:57] [Course 4] Quiz: Module 3 Knowldge Assesment Quiz"
+    "[22:08:57] [Course 4] Quiz: Module 3 Knowldge Assesment Quiz",
+    "[22:09:46] Submitted quiz: Module 3 Knowldge Assesment Quiz",
+    "[22:09:46] [Course 4] Quiz: M4-Session 1 Self check Quiz",
+    "[22:10:03] Submitted quiz: M4-Session 1 Self check Quiz",
+    "[22:10:03] [Course 4] Quiz: M4-Session 2 Self check 1 Quiz",
+    "[22:10:21] Submitted quiz: M4-Session 2 Self check 1 Quiz",
+    "[22:10:21] [Course 4] Quiz: M4-Session 3 Self check 1 Quiz"
   ],
   "results": []
 }
