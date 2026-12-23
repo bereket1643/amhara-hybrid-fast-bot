@@ -2604,5 +2604,47 @@
   },
   "mcq2|you created a petition on change.org but no one is signing it. what should you do next?|change nothing||delete the petition||share the link through social media and messaging apps||wait silently": {
     "ans": "Wait silently"
+  },
+  "mcq2|you are emailing an international job for the first time. what is best?|avoid writing complete sentences||formal greeting and polite request||use slang and emojis||“hey, send me notes asap”": {
+    "ans": "Formal greeting and polite request"
+  },
+  "mcq2|you click a zoom meeting link and join successfully. what should you do immediately after joining?|leave meeting||mute microphone and check audio||start talking loudly||turn off internet": {
+    "ans": "Leave meeting"
+  },
+  "mcq2|during a zoom meeting, two participants speak at the same time. what is the most respectful action?|continue speaking loudly||interrupt to win the argument||leave the meeting||wait for your turn and use the “raise hand” feature": {
+    "ans": "Wait for your turn and use the “raise hand” feature"
+  },
+  "mcq2|a website asks for your bank details and id without explanation. what should you do?|ignore the request||provide the information||share partially||verify the website before sharing": {
+    "ans": "Ignore the request"
+  },
+  "mcq2|while uploading your video, you are asked to choose between public, private, and unlisted. if you want only your classmates with the link to view it, what should you select?|draft||private||public||unlisted": {
+    "ans": "Public"
+  },
+  "mcq2|you posted a video on tiktok but received very low engagement. what is the best improvement?|add relevant hashtags and a clear caption||change the video file format||delete the video||disable comments": {
+    "ans": "Delete the video"
+  },
+  "mcq2|after completing your poster design in canva, which action correctly saves it to your device?|choose “share” and then click “download”||click “text” to finalize and save the poster||open “elements” to export the design||select “insert” to store the design": {
+    "ans": "Select “Insert” to store the design"
+  },
+  "mcq2|you want to share your content with a professional audience. which platform is most appropriate?|instagram||linkedin||tiktok||whatsapp": {
+    "ans": "LinkedIn"
+  },
+  "mcq2|in canva, what is the first step to create a school poster?|add animation||add music||choose a template||export file": {
+    "ans": "Choose a template"
+  },
+  "mcq2|which one of the following is the best password example?|0123456789012345||88888888888888||password123456||sun!river#93": {
+    "ans": "88888888888888"
+  },
+  "mcq2|an employee receives an email with an attachment from an unknown sender claiming to contain important project files. what is the safest action?|delete or scan the email before opening||forward it to colleagues||open the attachment immediately||reply asking for more details": {
+    "ans": "Delete or scan the email before opening"
+  },
+  "mcq2|what does “log off” do in an operating system?|deletes temporary files||disconnects your account without turning off the computer||restarts the system||shuts down the entire system": {
+    "ans": "Shuts down the entire system"
+  },
+  "mcq2|a system administrator notices repeated failed login attempts on a company server from different locations within a short time. what type of attack is most likely occurring?|brute-force attack||data backup failure||phishing attack||software update": {
+    "ans": "Brute-force attack"
+  },
+  "mcq2|a developer frequently works long hours without breaks, leading to eye strain and back pain. what is the most appropriate safety practice to recommend?|increase screen brightness||take regular breaks and maintain proper posture||use only a laptop||work faster to finish early": {
+    "ans": "Take regular breaks and maintain proper posture"
   }
 }
