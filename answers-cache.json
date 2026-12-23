@@ -4231,5 +4231,26 @@
   },
   "mcq2|a program collects user input for age and performs calculations. what should be done first?|convert to integer||convert to list||ignore input||store as string": {
     "ans": "Ignore input"
+  },
+  "mcq2|what is the default python ide?|idle||pycharm||spyder||vs code": {
+    "ans": "Spyder"
+  },
+  "mcq2|for i in range(3): print(i)|0 1 2||0 1 2 3||1 2||1 2 3": {
+    "ans": "1 2 3"
+  },
+  "mcq2|which keyword defines a function?|def||define||func||function": {
+    "ans": "define"
+  },
+  "mcq2|a teacher needs to store student names in order and allow duplicates. which structure should be used?|dictionary||list||set||tuple": {
+    "ans": "List"
+  },
+  "mcq2|a company wants to automate daily report generation using python scripts. why is python suitable for this task?|it cannot handle automation||it has simple syntax and supports automation libraries||it only works for web design||it requires manual execution": {
+    "ans": "It requires manual execution"
+  },
+  "mcq2|x = [10,20,30]; print(x[-1])|10||20||30||error": {
+    "ans": "Error"
+  },
+  "mcq2|a developer needs data that must not change. which structure is best?|dictionary||list||set||tuple": {
+    "ans": "Set"
   }
 }
