@@ -2187,5 +2187,62 @@
   },
   "mcq2|why is editing digital content important?|to hide errors from users||to improve clarity, accuracy, and engagement||to make it expensive||to reduce file size": {
     "ans": "To make it expensive"
+  },
+  "mcq2|which of the following is true about publishing digital content?|once published, it can’t be edited||only necessary if selling work||prepares content for sharing in usable format||same as integration": {
+    "ans": "Once published, it can’t be edited"
+  },
+  "mcq2|which platform allows collaborative document editing in real-time?|audacity||canva||clipchamp||google docs": {
+    "ans": "Google Docs"
+  },
+  "mcq2|which audio tool can mix multiple tracks?|audacity||canva||google slides||microsoft word": {
+    "ans": "Audacity"
+  },
+  "mcq2|clipchamp cannot add text overlays or music to videos.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|digital content can include text, images, audio, video, and interactive media.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what is one benefit of using images in digital content?|hide errors||increase file size||make content visually engaging||replace text entirely": {
+    "ans": "Make content visually engaging"
+  },
+  "mcq2|which is a popular platform for publishing videos online?|audacity||canva||clipchamp||youtube": {
+    "ans": "Clipchamp"
+  },
+  "mcq2|which license allows modification of the work but requires the same license on new work?|cc by||cc by-nc||cc by-nd||cc by-sa": {
+    "ans": "CC BY"
+  },
+  "mcq2|facts and raw data are automatically protected by copyright.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|encryption ensures that:|files are publicly visible||files are renamed||only authorized users can read the file||passwords are shared easily": {
+    "ans": "Only authorized users can read the file"
+  },
+  "mcq2|which feature checks if packets belong to an existing connection?|logging||proxy service||stateful inspection||vpn": {
+    "ans": "Proxy Service"
+  },
+  "mcq2|inspect document removes hidden personal details from files.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|a zero-day exploit targets:|encrypted networks||old software||unknown software vulnerabilities||updated applications": {
+    "ans": "Unknown software vulnerabilities"
+  },
+  "mcq2|a firewall protects against unauthorized network access.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|nat (network address translation) is used to:|create backups||hide internal ip addresses||remove malware||speed up connections": {
+    "ans": "Remove malware"
+  },
+  "mcq2|password protection in word or excel helps to:|delete document history||enable autosave||restrict unauthorized access||speed up the document": {
+    "ans": "Restrict unauthorized access"
+  },
+  "mcq2|ignoring privacy settings can expose confidential data.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|“view only” permissions allow users to:|change access levels||download and rename files||edit and delete files||view but not edit or share files": {
+    "ans": "Change access levels"
+  },
+  "mcq2|device privacy manages permissions for camera and location access.|false||true": {
+    "ans": "True"
   }
 }
