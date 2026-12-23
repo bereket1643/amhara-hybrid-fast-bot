@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T18:28:05.421Z",
+  "updatedAt": "2026-12-23T18:29:05.421Z",
   "running": true,
   "currentStudent": "motta_sec1019_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,11 +17,6 @@
   "cacheSize": 1404,
   "gitWarnings": [],
   "logs": [
-    "[18:17:27] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[18:17:30] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[18:17:33] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[18:17:37] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[18:17:40] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[18:17:44] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[18:17:44] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[18:17:44] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
@@ -266,7 +261,12 @@
     "[18:27:28] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[18:27:34] Submitted quiz: Final Assessment Quiz",
     "[18:27:34] [Course 4] Certificate still locked — recovery round 2/3...",
-    "[18:27:37] [Course 4] R2 Pass 1: 95 note(s) (x8)..."
+    "[18:27:37] [Course 4] R2 Pass 1: 95 note(s) (x8)...",
+    "[18:28:08] [Course 4] Quiz: M1-Session1 Self Check 1 Quiz",
+    "[18:28:31] Submitted quiz: M1-Session1 Self Check 1 Quiz",
+    "[18:28:31] [Course 4] Quiz: M1 Session 2 Self Check 1 Quiz",
+    "[18:28:53] Submitted quiz: M1 Session 2 Self Check 1 Quiz",
+    "[18:28:53] [Course 4] Quiz: M1-Session 3 Self Check 1 Quiz"
   ],
   "results": [
     {
