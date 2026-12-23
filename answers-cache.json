@@ -2082,5 +2082,29 @@
   },
   "mcq2|you want to quickly inform a friend about class time. what is best?|blog||email||messaging app||website": {
     "ans": "Messaging app"
+  },
+  "mcq2|device drivers are small programs that allow the operating system to communicate with hardware.|false||true": {
+    "ans": "TRUE"
+  },
+  "mcq2|displayport and hdmi can both carry video and audio signals.|false||true": {
+    "ans": "FALSE"
+  },
+  "mcq2|troubleshooting often begins by checking simple issues like power, cables, and connections.|false||true": {
+    "ans": "FALSE"
+  },
+  "mcq2|troubleshooting usually starts by checking simple things like cables, power, and connections.|false||true": {
+    "ans": "FALSE"
+  },
+  "mcq2|usb-c is only used for charging and cannot transmit video or data.|false||true": {
+    "ans": "TRUE"
+  },
+  "mcq2|what does configuring power management settings on a device mainly help with?|enhancing screen resolution||improving battery life and energy efficiency||increasing internet speed||reducing storage space": {
+    "ans": "Enhancing screen resolution"
+  },
+  "mcq2|what information is usually required to connect a device to a wi-fi network?|device serial number||ip address and mac address||network name (ssid) and password||operating system version": {
+    "ans": "Device serial number"
+  },
+  "mcq2|what is the purpose of the initial setup wizard on a new device?|to check for viruses||to configure basic settings like language, accounts, and wi-fi||to install games||to test device speed": {
+    "ans": "To configure basic settings like language, accounts, and Wi-Fi"
   }
 }
