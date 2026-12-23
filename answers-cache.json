@@ -4776,5 +4776,14 @@
   },
   "mcq2|which windows utility shows running processes and cpu usage?|nagios||splunk||task manager||wireshark": {
     "ans": "Task Manager"
+  },
+  "mcq2|what does digital creativity involve?|applying tools flexibly and innovatively to solve problems||avoiding experimentation||memorizing all software features||using technology exactly as instructed": {
+    "ans": "Applying tools flexibly and innovatively to solve problems"
+  },
+  "mcq2|wireshark is primarily used for ________________________.|malware detection||monitoring cloud performance||network traffic analysis||task scheduling": {
+    "ans": "Task scheduling"
+  },
+  "mcq2|which principle is essential for effective troubleshooting?|focus on symptoms without analysis||ignoring documentation for faster fixes||systematic problem-solving and documenting solutions||trial and error only": {
+    "ans": "Systematic problem-solving and documenting solutions"
   }
 }
