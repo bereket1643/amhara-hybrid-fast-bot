@@ -3074,5 +3074,11 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|you are joining an online class. what should you check first?|camera and microphone||file name||folder||printer": {
+    "ans": "Printer"
+  },
+  "mcq2|arrange steps for using excel to calculate totals:|apply formula → enter data → open excel → save||enter data → open excel → apply formula → save||open excel → enter data → apply formula → save||save → open excel → enter data → apply formula": {
+    "ans": "Enter data → Open Excel → Apply formula → Save"
   }
 }
