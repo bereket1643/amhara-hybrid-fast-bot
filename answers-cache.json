@@ -3415,5 +3415,59 @@
   },
   "mcq2|in php, which type of flow control statement would you use to repeat a block of code multiple times?|assignment statements||conditional statements (selection)||jump statements||looping statements (iteration)": {
     "ans": "Looping Statements (Iteration)"
+  },
+  "mcq2|strategically, why might a programmer use the assignment operator x *= y instead of x = x * y in php?|it is less readable||it is more concise and reduces code repetition||it is slower in execution||it performs a different operation": {
+    "ans": "It is slower in execution"
+  },
+  "mcq2|the main administrative area that you see immediately after logging into wordpress is called the:|dashboard||editor||front page||header": {
+    "ans": "Dashboard"
+  },
+  "mcq2|the sql command `insert into students (name, email, course) values ('sara ali', 'sara@gmail.com', 'php');` is an example of which sql category?|data control language (dcl)||data definition language (ddl)||data manipulation language (dml)||data query language (dql)": {
+    "ans": "Data Definition Language (DDL)"
+  },
+  "mcq2|what is a dbms (database management system)?|a graphical tool for designing website layouts||a specific programming language used for data entry||a type of database table structure||software that helps users create, store, manage, and interact with databases": {
+    "ans": "Software that helps users create, store, manage, and interact with databases"
+  },
+  "mcq2|what is the function of a primary key in a database table?|it is a column (or combination of columns) that uniquely identifies each record in a table.||it is a column that can contain duplicate values to group similar records.||it refers to the primary key in another table to establish a relationship.||it stores descriptive information about the table itself.": {
+    "ans": "It refers to the Primary Key in another table to establish a relationship."
+  },
+  "mcq2|what is the key visual difference between the \"edit page\" screen and the \"edit post\" screen in the block editor?|only pages can have images.||only posts can use blocks.||pages have categories, posts do not.||posts have categories and tags, pages do not.": {
+    "ans": "Only Pages can have images."
+  },
+  "mcq2|what is the primary purpose of a database in web development, as introduced in session 5?|to design the graphical user interface for web applications.||to encrypt sensitive data transmitted over the internet.||to provide a platform for writing php code.||to store and manage large amounts of user information and other data efficiently.": {
+    "ans": "To design the graphical user interface for web applications."
+  },
+  "mcq2|what is the purpose of the \"alt\" attribute in the tag in html?|to change the image size||to embed a video||to link the image to another page||to provide alternative text for an image": {
+    "ans": "To provide alternative text for an image"
+  },
+  "mcq2|what is the purpose of the sql command `select * from students;`?|to add new student records to the table||to delete all records from the students table||to modify the structure of the students table||to show all records and all columns from the students table": {
+    "ans": "To add new student records to the table"
+  },
+  "mcq2|what is the purpose of using phpmyadmin in your php projects?|to design web pages||to easily manage databases||to test html files||to write php code": {
+    "ans": "To write PHP code"
+  },
+  "mcq2|where in the wordpress admin dashboard would you go to add a new, static section to your website, like an \"about us\" page?|appearance > themes||pages > add new||posts > add new||settings > general": {
+    "ans": "Posts > Add New"
+  },
+  "mcq2|which category of sql is used for defining or changing the structure of a database, such as creating or deleting tables?|dcl (data control language)||ddl (data definition language)||dml (data manipulation language)||dql (data query language)": {
+    "ans": "DCL (Data Control Language)"
+  },
+  "mcq2|which category of sql is used to define or change the structure of a database, such as creating or deleting tables?|dcl (data control language)||ddl (data definition language)||dml (data manipulation language)||dql (data query language)": {
+    "ans": "DCL (Data Control Language)"
+  },
+  "mcq2|which css selector would you use to style all elements with a specific class name?|class attribute selector||element id selector||tag and class selector||tag name selector": {
+    "ans": "Element id selector"
+  },
+  "mcq2|which of the following is a correct way to add javascript code directly inside an html element s attribute?|adding javascript code inside the||placing javascript code in a .js file and linking it||using the onclick attribute in a button tag||writing javascript code inside a css file": {
+    "ans": "Using the onclick attribute in a button tag"
+  },
+  "mcq2|which of the following is not a competency that php with mysql can help achieve?|creating static web pages only||enabling two-step verification||enhancing web security through user authentication||implementing real-time applications": {
+    "ans": "Creating static web pages only"
+  },
+  "mcq2|which statement about javascript syntax is correct?|a statement can only contain numbers.||comments are required at the end of every statement.||most statements end with a semicolon (;).||statements must always be written in uppercase.": {
+    "ans": "Most statements end with a semicolon (;)."
+  },
+  "mcq2|accessibility tools help:|automate reporting||encrypt data||ensure inclusive use for all employees||monitor network traffic": {
+    "ans": "Automate reporting"
   }
 }
