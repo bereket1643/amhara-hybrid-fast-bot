@@ -910,5 +910,41 @@
   },
   "mcq2|which feature helps organize long text into balanced sections?|animation effects||background color||columns||zoom tool": {
     "ans": "Columns"
+  },
+  "mcq2|which of the following is best created using publisher instead of word?|essay||flyer or brochure||letter||report": {
+    "ans": "Essay"
+  },
+  "mcq2|which tool do you use to insert a text box in publisher?|file → new||home → paste||insert → draw text box||insert → picture": {
+    "ans": "Insert → Draw Text Box"
+  },
+  "mcq2|what should you do to add an image to your publication?|go to file → save||go to home → font||go to insert → pictures||go to view → guides": {
+    "ans": "Go to Insert → Pictures"
+  },
+  "mcq2|you must start every publication from a blank page; templates are not allowed.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which tab do you use to change the page orientation in a brochure?|home||insert||page design||review": {
+    "ans": "Review"
+  },
+  "mcq2|what is the first step when creating a simple publication?|adding images||formatting text||grouping objects||opening a blank document or choosing a template": {
+    "ans": "Opening a blank document or choosing a template"
+  },
+  "mcq2|which of the following is true about copyright?|copyright protects the creator’s work||everything online is free to use||images cannot be copyrighted||only printed materials are protected": {
+    "ans": "Only printed materials are protected"
+  },
+  "mcq2|you should use random online images without checking permissions.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which file format is best for sharing a final publication?|.jpg||.pdf||.pub||.txt": {
+    "ans": ".pdf"
+  },
+  "mcq2|which license allows others to use a work freely without giving credit?|cc by||cc by-nc||cc0||© copyright": {
+    "ans": "CC BY-NC"
+  },
+  "mcq2|which tab is used to insert an image in microsoft publisher?|home||insert||page design||review": {
+    "ans": "Insert"
+  },
+  "mcq2|what should you look for when searching for safe-to-use content online?|copyright © only||expensive images||images without titles||public domain or creative commons labels": {
+    "ans": "Public Domain or Creative Commons labels"
   }
 }
