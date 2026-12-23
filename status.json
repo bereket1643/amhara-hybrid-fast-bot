@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T17:59:05.407Z",
+  "updatedAt": "2026-12-23T18:00:05.409Z",
   "running": true,
   "currentStudent": "motta_sec1019_@gmail.com",
   "currentStep": "Course 3 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,9 +17,6 @@
   "cacheSize": 1042,
   "gitWarnings": [],
   "logs": [
-    "[16:23:42] Login OK (sesskey: found)",
-    "[16:23:50] [Course 2] R1 Pass 1: 121 note(s) (x8)...",
-    "[16:24:39] [Course 2] Quiz: M1 Session 2 Self Check Quiz",
     "[16:24:40] [Course 2] Quiz: M1 Session 3 Self Check Quiz",
     "[16:24:41] [Course 2] Quiz: M1 Session 4 Self Check Quiz",
     "[16:24:42] [Course 2] Quiz: Module 1 Knowledge Assessment Quiz",
@@ -266,7 +263,10 @@
     "[17:58:07] Submitted quiz: Module 7 - Session 1 Self-check Quiz",
     "[17:58:10] [Course 3] Quiz: Module2 - Session 2 Self-check Quiz",
     "[17:58:12] [Course 3] Quiz: Module 2 - Session 3 Self-check Quiz",
-    "[17:58:42] [Course 3] Quiz: Module 7 - Session 2 Self-check Quiz"
+    "[17:58:42] [Course 3] Quiz: Module 7 - Session 2 Self-check Quiz",
+    "[17:59:24] Submitted quiz: Module 7 - Session 2 Self-check Quiz",
+    "[17:59:28] [Course 3] Quiz: Module 3 -Session 1 Self-check Quiz",
+    "[17:59:29] [Course 3] Quiz: Module 3 - Session 2 Self-check Quiz"
   ],
   "results": [
     {
