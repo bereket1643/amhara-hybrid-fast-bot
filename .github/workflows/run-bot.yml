@@ -1,0 +1,65 @@
+name: run-hybrid-bot
+
+on:
+  workflow_dispatch:
+    inputs:
+      students:
+        description: "Students (username:password, one per line)"
+        required: true
+        type: string
+      courses:
+        description: "Course IDs (e.g. 2,3,4)"
+        required: false
+        default: "2,3,4"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hybrid-moodle-bot
+  cancel-in-progress: false
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Install & Start Ollama (Auto-Fallback)
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          sleep 4
+          ollama pull qwen2.5:1.5b
+
+      - name: Configure Git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Run Hybrid Fast Bot (API -> Ollama Fallback)
+        env:
+          NODE_TLS_REJECT_UNAUTHORIZED: "0"
+          STUDENTS: ${{ github.event.inputs.students }}
+          COURSES: ${{ github.event.inputs.courses }}
+          GIT_AUTO_COMMIT: "1"
+          CONCURRENCY: "8"
+          OLLAMA_MODEL: "qwen2.5:1.5b"
+          GROQ_KEYS: ${{ secrets.GROQ_KEYS }}
+          GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
+          CEREBRAS_KEYS: ${{ secrets.CEREBRAS_KEYS }}
+          OPENROUTER_KEYS: ${{ secrets.OPENROUTER_KEYS }}
+        run: node bot.js
