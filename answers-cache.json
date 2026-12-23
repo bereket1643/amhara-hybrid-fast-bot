@@ -3241,5 +3241,62 @@
   },
   "mcq2|which of the following is not listed as an available service for payments & purchases in telebirr?|airtime top-up||movie ticket booking||school fees||utility bills": {
     "ans": "School fees"
+  },
+  "mcq2|which of the following should you avoid to protect your personal information in digital finance?|keep devices updated||share passwords with family||shred or delete old statements||use two-factor authentication": {
+    "ans": "Keep devices updated"
+  },
+  "mcq2|which of the following is a recommended way to keep your digital finance account secure?|download apps from unofficial sources||ignore transaction alerts||share your pin with friends||use strong passwords": {
+    "ans": "Use strong passwords"
+  },
+  "mcq2|what is the first step when making a payment using telebirr?|choose payments||confirm the payment with your pin||enter the account number or reference||select the service provider": {
+    "ans": "Enter the account number or reference"
+  },
+  "mcq2|if a bank customer wants to manage accounts, transfer funds, and pay bills using the internet, which digital financing service should they use and what security feature might be required?|ethswitch; physical token||mobile banking; fingerprint scan||mobile money; agent verification||online banking; otp (one-time password)": {
+    "ans": "Online Banking; OTP (one-time password)"
+  },
+  "mcq2|which of the following is a feature of digital payments?|managing bank accounts||paying for goods and services without cash using qr codes, pos, or online platforms||providing microfinance loans||saving money digitally": {
+    "ans": "Paying for goods and services without cash using QR codes, POS, or online platforms"
+  },
+  "mcq2|which of the following is a benefit of digital financing?|it discourages the use of mobile wallets.||it helps make finance more inclusive, faster, and cost-effective.||it increases reliance on cash.||it makes financial services slower.": {
+    "ans": "It helps make finance more inclusive, faster, and cost-effective."
+  },
+  "mcq2|what is a common risk associated with using banking apps over public wi-fi?|hackers can access your data.||you may lose your internet connection.||you will receive more advertisements.||your device may overheat.": {
+    "ans": "Hackers can access your data."
+  },
+  "mcq2|what is one recommended strategy for creating strong passwords for financial apps?|create strong, unique passwords for each financial app||share your password with trusted friends||use simple passwords for easy recall||use the same password for all apps": {
+    "ans": "Create strong, unique passwords for each financial app"
+  },
+  "mcq2|why is it important to turn on sms or app notifications for every transaction?|to avoid using the internet||to receive advertisements||to save battery life||to track activity and detect fraud early": {
+    "ans": "To save battery life"
+  },
+  "mcq2|which of the following is not a method for adding funds to telebirr?|airtime conversion||bank transfer||cash deposit at authorized agents||cryptocurrency transfer": {
+    "ans": "Bank transfer"
+  },
+  "mcq2|which step is necessary to receive payments using a business payment platform?|avoid linking any accounts||ignore transaction monitoring||only use cash transactions||register your business on the bank’s platform": {
+    "ans": "Register your business on the bank’s platform"
+  },
+  "mcq2|noticing an unauthorized transaction in your bank account is important for digital financing security because you should:|delete your banking app||ignore it and hope it resolves itself||report the suspicious activity immediately to your bank||share your account details online": {
+    "ans": "Report the suspicious activity immediately to your bank"
+  },
+  "mcq2|based on the comparison between mobile money and mobile banking, which statement is true?|mobile banking does not require internet access||mobile banking works on basic phones without internet||mobile money can be used without a bank account||mobile money is only offered by banks": {
+    "ans": "Mobile money is only offered by banks"
+  },
+  "mcq2|if your bank supports it, what alternative method can you use to access mobile banking?|qr code scanning||using a physical check||ussd codes||visiting a merchant": {
+    "ans": "Using a physical check"
+  },
+  "mcq2|what is the role of ethswitch in ethiopia’s digital financing ecosystem?|e-wallet service||internet service provider||mobile banking provider||national payment switch": {
+    "ans": "National payment switch"
+  },
+  "mcq2|(dok level 3) imagine you are a beginner on fiverr. how would you strategically set your pricing and package structure to attract clients while building your reputation? choose the best approach.|avoid creating packages and only offer custom quotes.||offer only premium packages to stand out.||set high prices immediately to maximize earnings.||start with lower prices and offer basic packages, gradually increasing as you gain reviews and experience.": {
+    "ans": "Start with lower prices and offer basic packages, gradually increasing as you gain reviews and experience."
+  },
+  "mcq2|a computer science student wants to offer basic web development services to small businesses. which freelancing platform would be most suitable for professional project contracts and competitive bidding?|fiverr||patreon||tiktok||upwork": {
+    "ans": "Upwork"
+  },
+  "mcq2|a freelance graphic designer in ethiopia wants to use paypal to receive payments from a u.s. client. what limitation might they face, and what alternative could they consider?|payoneer is not available in ethiopia; they must use paypal.||paypal functionality may be limited in ethiopia; they could consider using payoneer for international transactions.||paypal is fully functional in ethiopia; no alternative is needed.||there are no limitations; any platform can be used without restrictions.": {
+    "ans": "PayPal functionality may be limited in Ethiopia; they could consider using Payoneer for international transactions."
+  },
+  "mcq2|a freelancer wants to work on both short-term tasks and long-term contracts, and prefers a uk-based platform. which platform should they choose and why?|fiverr, because it is easy to start and has strong focus on creative services.||freelancer, because it allows bidding on projects.||peopleperhour, because it offers the option to work on both short-term and long-term contracts and is uk-based.||upwork, because it is one of the largest professional platforms.": {
+    "ans": "PeoplePerHour, because it offers the option to work on both short-term and long-term contracts and is UK-based."
   }
 }
