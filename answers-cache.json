@@ -2916,5 +2916,38 @@
   },
   "mcq2|which step is correct when converting a word document to pdf in ms word 2016 or later?|click \"file\" → \"open\" → select pdf||click \"file\" → \"save as\" → select pdf as \"save as type\" → save||click \"insert\" → \"export\" → select word||right-click the file → \"convert to mp3\"": {
     "ans": "Click \"File\" → \"Open\" → Select PDF"
+  },
+  "mcq2|why is file conversion important in digital work?|it allows files to be compatible with specific software or devices||it helps in upgrading the operating system||it makes files automatically compress themselves||it removes viruses from files": {
+    "ans": "It allows files to be compatible with specific software or devices"
+  },
+  "mcq2|firewalls can only be software-based and cannot exist as hardware devices.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|regular backups (local or cloud) are essential for protecting data against accidental loss or hardware failure.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|using a strong password and encryption on a confidential powerpoint presentation prevents unauthorized access.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what does file encryption do?|converts files into unreadable formats for unauthorized users||deletes hidden personal information||locks excel formulas||tracks all document changes": {
+    "ans": "Converts files into unreadable formats for unauthorized users"
+  },
+  "mcq2|what is the main benefit of enabling autosave and version history?|it disables restricted editing||it helps recover previous versions and prevents data loss||it increases the file size unnecessarily||it shares the file automatically with collaborators": {
+    "ans": "It helps recover previous versions and prevents data loss"
+  },
+  "mcq2|what is the purpose of password-protecting documents in word, excel, or powerpoint?|to automatically backup the file||to make the file load faster||to restrict access to authorized users only||to share it with everyone without restriction": {
+    "ans": "To restrict access to authorized users only"
+  },
+  "mcq2|which of the following is a function of a firewall?|automatically encrypts all documents||controls incoming and outgoing network traffic based on rules||removes sensitive metadata from files||tracks version history in word": {
+    "ans": "Controls incoming and outgoing network traffic based on rules"
+  },
+  "mcq2|which of the following is a method to protect sensitive excel sheets?|hiding sheets and locking important cells||leaving all sheets visible and editable||removing formulas permanently||sharing the file via email to everyone": {
+    "ans": "Hiding sheets and locking important cells"
+  },
+  "mcq2|which of the following is a safe sharing practice?|posting passwords in the file||sending files as email attachments without restrictions||sharing a secure cloud link with \"view only\" permission||sharing files on social media": {
+    "ans": "Sharing a secure cloud link with \"View Only\" permission"
+  },
+  "mcq2|which practice ensures that collaborators cannot accidentally edit critical sections of a document?|autosave||hiding comments||restricted editing||tracking changes": {
+    "ans": "Restricted editing"
   }
 }
