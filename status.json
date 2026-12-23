@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T16:58:05.383Z",
+  "updatedAt": "2026-12-23T16:59:05.385Z",
   "running": true,
   "currentStudent": "motta_sec1019_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -17,8 +17,6 @@
   "cacheSize": 1014,
   "gitWarnings": [],
   "logs": [
-    "[16:13:24] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[16:13:27] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[16:13:30] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[16:13:34] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[16:13:34] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
@@ -266,7 +264,9 @@
     "[16:56:22] Submitted quiz: M5 Session 1 Self Check Quiz",
     "[16:56:22] [Course 2] Quiz: M5 Session 2 Self Check Quiz",
     "[16:57:15] Submitted quiz: M5 Session 2 Self Check Quiz",
-    "[16:57:15] [Course 2] Quiz: M5 Session 3 Self Checck Quiz"
+    "[16:57:15] [Course 2] Quiz: M5 Session 3 Self Checck Quiz",
+    "[16:58:06] Submitted quiz: M5 Session 3 Self Checck Quiz",
+    "[16:58:06] [Course 2] Quiz: Module 5: Knowledge Assessment Quiz"
   ],
   "results": [
     {
