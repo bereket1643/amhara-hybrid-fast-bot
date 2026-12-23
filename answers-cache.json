@@ -2847,5 +2847,41 @@
   },
   "mcq2|which of the following is a recommended step after detecting a cyber threat?|all of the above||change passwords on a clean device||disconnect from the internet||scan for malware": {
     "ans": "All of the above"
+  },
+  "mcq2|which of the following is a sign that your computer may be infected with malware?|all of the above||frequent system crashes||slow performance||unknown programs appearing": {
+    "ans": "Frequent system crashes"
+  },
+  "mcq2|which sign might indicate that someone has unauthorized access to your accounts?|all of the above||automatic email sending without your knowledge||locked accounts without reason||password changes you did not initiate": {
+    "ans": "All of the above"
+  },
+  "mcq2|which type of cyber attack involves tricking users into giving sensitive information?|ddos attack||social engineering||sql injection||zero-day exploit": {
+    "ans": "Social Engineering"
+  },
+  "mcq2|zero-day exploits are dangerous because:|they are always harmless||they only occur in offline systems||they require multiple user accounts to work||they target a software vulnerability unknown to the vendor": {
+    "ans": "They target a software vulnerability unknown to the vendor"
+  },
+  "mcq2|a full-stack developer works on:|both front-end and back-end of software||hardware installation||only databases||only mobile applications": {
+    "ans": "Both front-end and back-end of software"
+  },
+  "mcq2|github and gitlab are platforms that allow multiple developers to work on the same project remotely.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|in the sdlc, maintenance involves creating new features instead of fixing existing ones.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|in the software development life cycle (sdlc), which stage involves defining goals, resources, and project scope?|design||implementation||planning||testing": {
+    "ans": "Planning"
+  },
+  "mcq2|version control helps software teams track code changes and collaborate effectively.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following best defines software development?|the act of using computers for entertainment||the installation of applications on a device||the process of designing, developing, testing, and maintaining computer programs||writing a single program without testing or maintenance": {
+    "ans": "The process of designing, developing, testing, and maintaining computer programs"
+  },
+  "mcq2|which of the following is not a type of software?|application software||embedded software||mechanical software||system software": {
+    "ans": "Mechanical software"
+  },
+  "mcq2|which of the following is the most widely used distributed version control system today?|cvs||git||rcs||svn": {
+    "ans": "Git"
   }
 }
