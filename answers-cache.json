@@ -242,5 +242,23 @@
   },
   "mcq2|you need a record of communication for future reference. what should you use?|chat||email||phone call||video": {
     "ans": "Email"
+  },
+  "mcq2|you need to find all pdf files, what should you type in search?|*.pdf||file||name||type all": {
+    "ans": "name"
+  },
+  "mcq2|correct order for installing software|accept license → download file → run installer → click finish||click finish → download file → run installer → accept license||download file → run installer → accept license → click finish||run installer → download file → accept license → click finish": {
+    "ans": "Run installer → Download file → Accept license → Click Finish"
+  },
+  "mcq2|your screen is blank but the computer is on. what should you check?|display cable or brightness||mouse battery||printer cable||speaker connection": {
+    "ans": "Speaker connection"
+  },
+  "mcq2|you want to organize data in rows and columns. what is the correct software?|browser||excel||paint||word": {
+    "ans": "Excel"
+  },
+  "mcq2|healthcare worker needs to quickly access a patient’s past medical records and update them during consultation. which tool is most appropriate?|electronic health record (ehr) system||google translate||microsoft word||whatsapp messaging": {
+    "ans": "Electronic Health Record (EHR) system"
+  },
+  "mcq2|your computer makes unusual noise from inside. what should you do?|check hardware components||delete files||ignore it||install software": {
+    "ans": "Check hardware components"
   }
 }
