@@ -2526,5 +2526,44 @@
   },
   "mcq2|what is the main purpose of account management in digital systems?|to create, secure, maintain, and optimize user accounts||to delete old files||to install applications||to upgrade hardware": {
     "ans": "To create, secure, maintain, and optimize user accounts"
+  },
+  "mcq2|what should you do before closing an account?|backup important data||delete it immediately without backup||ignore security settings||share the password with others": {
+    "ans": "Backup important data"
+  },
+  "mcq2|which account type typically has full control over system settings and user permissions?|administrative account||personal account||shared account||workplace account": {
+    "ans": "Administrative account"
+  },
+  "mcq2|which factor is not part of mfa?|something you are||something you have||something you know||something you purchase": {
+    "ans": "Something you purchase"
+  },
+  "mcq2|which of the following is a best practice for personal account management?|avoid updates||share passwords with colleagues||use strong & unique passwords and enable mfa||use the same password for all accounts": {
+    "ans": "Use strong & unique passwords and enable MFA"
+  },
+  "mcq2|which type of account is designed for multiple authorized users to collaborate?|administrative account||personal account||shared account||workplace account": {
+    "ans": "Shared account"
+  },
+  "mcq2|if wi-fi is not connecting due to incorrect ip configuration, which action is recommended?|delete all saved wi-fi networks||disable the antivirus||forget the network and reconnect with the correct password||restart the computer without changing settings": {
+    "ans": "Restart the computer without changing settings"
+  },
+  "mcq2|keeping software updated and avoiding apps from untrusted sources are best practices to prevent software issues.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|reinstalling software is only necessary for hardware issues, not software problems.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|running antivirus or antimalware scans helps to resolve software issues caused by malware infections.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what is a common cause of update failures for apps or the os?|disabled keyboard shortcuts||excessive battery usage||low monitor resolution||network issues, insufficient storage, corrupted update files": {
+    "ans": "Network issues, insufficient storage, corrupted update files"
+  },
+  "mcq2|what is the first step in troubleshooting a software issue?|call technical support immediately||format the storage drive||identify and define the problem||reinstall the operating system": {
+    "ans": "Identify and define the problem"
+  },
+  "mcq2|which method can fix an unresponsive application like microsoft word?|delete the system registry||disable the firewall||end task in task manager and restart the app||remove all user accounts": {
+    "ans": "End Task in Task Manager and restart the app"
+  },
+  "mcq2|which of the following can cause an application to freeze or crash?|enabled autosave||external monitor connected||high cpu performance||software bugs, low ram, corrupted files": {
+    "ans": "Software bugs, low RAM, corrupted files"
   }
 }
