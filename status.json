@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T18:59:45.096Z",
-  "updatedAt": "2026-12-23T19:41:47.069Z",
+  "updatedAt": "2026-12-23T19:42:47.069Z",
   "running": true,
   "currentStudent": "motta_sec590_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -12,7 +12,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 1481,
+  "cacheSize": 1482,
   "gitWarnings": [],
   "logs": [
     "[18:59:42] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2 | Students: 1",
@@ -185,7 +185,11 @@
     "[19:39:46] Submitted quiz: M7 Session 2 Self-Check Quiz",
     "[19:39:46] [Course 2] Quiz: Module 7 Knowledge Assessment Quiz",
     "[19:41:22] Submitted quiz: Module 7 Knowledge Assessment Quiz",
-    "[19:41:22] [Course 2] Quiz: Final Assessment Quiz"
+    "[19:41:22] [Course 2] Quiz: Final Assessment Quiz",
+    "[19:42:25] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[19:42:25] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[19:42:25] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[19:42:25] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)"
   ],
   "results": []
 }
