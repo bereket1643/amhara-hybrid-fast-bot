@@ -3193,5 +3193,53 @@
   },
   "mcq2|which of the following is a major benefit of digital finance?|dependence on physical banks||greater financial inclusion||high transaction costs||limited accessibility": {
     "ans": "High transaction costs"
+  },
+  "mcq2|which of the following is an example of a digital finance platform?|a manual payroll system||a mobile banking application||a paper-based accounting ledger||a physical atm machine only": {
+    "ans": "A mobile banking application"
+  },
+  "mcq2|digital financing platforms are mainly used for which of the following activities?|playing games online||reading news articles||sending and receiving money instantly||watching movies": {
+    "ans": "Sending and receiving money instantly"
+  },
+  "mcq2|if a customer wants to add funds to their telebirr account using cash, what is the correct sequence of steps?|choose deposit cash from agent, select cash in, enter amount and confirm||enter amount, select cash in, choose deposit cash from agent, confirm||select cash in, choose deposit cash from agent, enter amount and confirm||select cash in, enter amount, choose deposit cash from agent, confirm": {
+    "ans": "Enter amount, select Cash In, choose deposit cash from agent, confirm"
+  },
+  "mcq2|a customer wants to use mobile banking and ussd services from nib international bank. which app should they use?|abol||awash birr||halalpay||nibtera": {
+    "ans": "Abol"
+  },
+  "mcq2|if a merchant wants to receive payments and manage finances digitally, which type of platform should they use?|business payment platforms||crowdfunding platforms||digital lending platforms||digital savings platforms": {
+    "ans": "Business Payment Platforms"
+  },
+  "mcq2|which service is provided by oromia bank and what are its main features?|abol; mobile banking, mobile money / e-wallet, digital payments||ahadu mobile banking; mobile banking, mobile money / e-wallet, digital payments||dashen bank superapp; mobile banking, mobile money / e-wallet, digital payments, digital savings & investment||oroodigital; mobile banking, mobile money / e-wallet, digital payments": {
+    "ans": "Dashen Bank SuperApp; Mobile Banking, Mobile Money / E-wallet, Digital Payments, Digital Savings & Investment"
+  },
+  "mcq2|if a business wants to accept payments from customers worldwide instantly, which digital finance method should they use?|cash on delivery||money orders||online payments||physical bank drafts": {
+    "ans": "Online payments"
+  },
+  "mcq2|which of the following best describes digital finance?|only in-person banking at traditional banks||the facility, access, and management of financial services through digital technology||the use of paper checks for payments||the use of physical cash for all transactions": {
+    "ans": "The facility, access, and management of financial services through digital technology"
+  },
+  "mcq2|strategically, how might a startup use digital financing platforms to support its growth?|by avoiding any digital transactions||by only accepting cash payments for services||by relying solely on traditional bank loans||by using crowdfunding platforms to raise capital and digital investment platforms to manage and track investments": {
+    "ans": "By using crowdfunding platforms to raise capital and digital investment platforms to manage and track investments"
+  },
+  "mcq2|what is a good practice after completing a financial transaction on an app or website?|always log out of apps and websites||leave the app open for convenience||save your login information on shared devices||share your login details with others": {
+    "ans": "Always log out of apps and websites"
+  },
+  "mcq2|which platform is provided by ethio telecom and offers mobile money/e-wallet, digital payments, and p2p transfers?|m-pesa||paypal||stripe||telebirr": {
+    "ans": "M-Pesa"
+  },
+  "mcq2|imagine you receive a message asking for your account number and password to 'verify your identity.' based on digital finance safety practices, what should you do and why?|ignore the message and report it as suspicious||provide the information immediately||respond with your pin only||share the information with your family first": {
+    "ans": "Share the information with your family first"
+  },
+  "mcq2|a business wants to improve its financial accountability and budget management. which feature of digital financing would best support this goal?|automatic record generation and statements||lack of transaction history||manual paperwork and cash payments||unencrypted payment gateways": {
+    "ans": "Manual paperwork and cash payments"
+  },
+  "mcq2|a user in ethiopia wants to send and receive money digitally, pay merchants, and save funds using their phone. which service should they use, and what is a typical registration requirement?|ethswitch; register with agent code||mobile banking; register with passport number||mobile money / e-wallets; register with phone number and personal identification||online banking; register with email and password": {
+    "ans": "Mobile Money / E-wallets; register with phone number and personal identification"
+  },
+  "mcq2|if you accidentally enter the wrong account or mobile number during a transaction, what is the recommended action?|add more funds to your account||double-check details before confirming and report errors immediately for reversal||restart your phone||wait for confirmation before retrying": {
+    "ans": "Double-check details before confirming and report errors immediately for reversal"
+  },
+  "mcq2|which of the following is not listed as an available service for payments & purchases in telebirr?|airtime top-up||movie ticket booking||school fees||utility bills": {
+    "ans": "School fees"
   }
 }
