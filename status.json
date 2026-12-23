@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T18:35:05.421Z",
+  "updatedAt": "2026-12-23T18:36:05.422Z",
   "running": true,
   "currentStudent": "motta_sec1019_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,8 +17,6 @@
   "cacheSize": 1404,
   "gitWarnings": [],
   "logs": [
-    "[18:18:40] Submitted quiz: M4-Session 2 Self check 1 Quiz",
-    "[18:18:44] [Course 4] Quiz: M2-Session 3 Self Check 1 Quiz",
     "[18:18:47] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[18:18:47] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[18:18:47] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
@@ -266,7 +264,9 @@
     "[18:34:24] Submitted quiz: M3-Session 5 Self Check 1 Quiz",
     "[18:34:24] [Course 4] Quiz: M3-Session 6 Self Check 1 Quiz",
     "[18:34:46] Submitted quiz: M3-Session 6 Self Check 1 Quiz",
-    "[18:34:46] [Course 4] Quiz: M3-Session 7 Self Check 1 Quiz"
+    "[18:34:46] [Course 4] Quiz: M3-Session 7 Self Check 1 Quiz",
+    "[18:35:11] Submitted quiz: M3-Session 7 Self Check 1 Quiz",
+    "[18:35:11] [Course 4] Quiz: Module 3 Knowldge Assesment Quiz"
   ],
   "results": [
     {
