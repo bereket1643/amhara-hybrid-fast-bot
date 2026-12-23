@@ -2565,5 +2565,44 @@
   },
   "mcq2|which of the following can cause an application to freeze or crash?|enabled autosave||external monitor connected||high cpu performance||software bugs, low ram, corrupted files": {
     "ans": "Software bugs, low RAM, corrupted files"
+  },
+  "mcq2|which of the following is a common symptom of software-related performance problems?|battery draining quickly||printer not connecting||slow startup and sluggish operation||wi-fi signals dropping": {
+    "ans": "Battery draining quickly"
+  },
+  "mcq2|which step is recommended if a software issue persists after simple troubleshooting?|change the display resolution||disconnect the device permanently||ignore the issue||reinstall or repair the software": {
+    "ans": "Reinstall or repair the software"
+  },
+  "mcq2|you want to transfer files from your phone to laptop quickly and reliably. which connection is best?|ethernet||hdmi||usb type-c||vga": {
+    "ans": "USB Type-C"
+  },
+  "mcq2|a dataset contains student scores. the teacher wants to arrange scores from highest to lowest. which sorting method should be used?|ascending||descending||filtering||grouping": {
+    "ans": "Descending"
+  },
+  "mcq2|you are creating a newsletter and want text arranged in three columns. what should you do?|design tab → themes||insert table||insert → shapes||layout tab → columns → three": {
+    "ans": "Layout tab → Columns → Three"
+  },
+  "mcq2|a user wants to share a printer connected to their pc with others on the network. what is the first step?|configure dns||connect printer to pc||disable firewall||enable bluetooth": {
+    "ans": "Configure DNS"
+  },
+  "mcq2|a business analyst wants to summarize sales data by region, calculate total sales, and quickly identify patterns in the data. which microsoft excel tool is most appropriate for performing these tasks?|chart||filter||formula bar||pivot table": {
+    "ans": "Chart"
+  },
+  "mcq2|which of the following sequences correctly shows the steps to make the public folder accessible over a local area network (lan) in windows?|open control panel → change advanced sharing settings → open network and sharing center → turn on public folder sharing||open control panel → open network and sharing center → change advanced sharing settings → turn on public folder sharing||open network and sharing center → open control panel → turn on public folder sharing → change advanced sharing settings||turn on public folder sharing → open network and sharing center → open control panel → change advanced sharing settings": {
+    "ans": "Turn on Public folder sharing → Open Network and Sharing Center → Open Control Panel → Change advanced sharing settings"
+  },
+  "mcq2|after converting a file using an online tool, what is the next step?|delete the file||download the converted file||rename the file||restart the computer": {
+    "ans": "Download the converted file"
+  },
+  "mcq2|you are required to extract a compressed zip file to access its contents. what is the correct first step in this process?|copy the file shortcut to another location||delete the zip file from the folder||open the file using paint application||right-click the zip file to open the context menu": {
+    "ans": "Open the file using Paint application"
+  },
+  "mcq2|you are converting report.docx to pdf using ms word. which sequence is correct?|file → open → export → jpg||file → save as → select pdf → save||home → convert → pdf||insert → save → pdf": {
+    "ans": "File → Save As → Select PDF → Save"
+  },
+  "mcq2|after adding a video file in vlc media player, which option should you choose to proceed with file conversion?|convert/save||play||record||stream": {
+    "ans": "Convert/Save"
+  },
+  "mcq2|you created a petition on change.org but no one is signing it. what should you do next?|change nothing||delete the petition||share the link through social media and messaging apps||wait silently": {
+    "ans": "Wait silently"
   }
 }
