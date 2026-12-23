@@ -4294,5 +4294,17 @@
   },
   "mcq2|root cause analysis (rca) is best for:|complex or recurring problems||minor issues only||simple network troubleshooting||updating hardware": {
     "ans": "Minor issues only"
+  },
+  "mcq2|which tool helps visualize tasks, processes, and interactions in a workflow?|accessibility tools||cloud storage||swot analysis||workflow mapping": {
+    "ans": "Workflow mapping"
+  },
+  "mcq2|what type of problem occurs when cloud services fail to synchronize?|cloud service problem||hardware issue||network issue||security threat": {
+    "ans": "Network issue"
+  },
+  "mcq2|collaboration tools applied creatively can improve:|cloud storage reliability||cpu usage||malware detection||team coordination and idea-sharing": {
+    "ans": "Team coordination and idea-sharing"
+  },
+  "mcq2|peer learning and mentorship mainly contribute to:|accelerated skill development||cloud synchronization||monitoring systems||optimizing hardware": {
+    "ans": "Monitoring systems"
   }
 }
