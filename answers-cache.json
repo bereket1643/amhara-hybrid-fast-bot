@@ -1661,5 +1661,53 @@
   },
   "mcq2|you want to save a file with a new name. what option do you use?|close||open||save||save as": {
     "ans": "Save As"
+  },
+  "mcq2|you created a file on your computer but cannot find it later, how can you locate the file on your computer?|calculator||paint||search bar in file explorer||task manager": {
+    "ans": "Task Manager"
+  },
+  "mcq2|you see a blue screen error on your computer. what does it indicate?|critical system error||internet problem||printer issue||sound problem": {
+    "ans": "Critical system error"
+  },
+  "mcq2|your printer is not printing. what should you check first?|keyboard layout||mouse settings||paper and connection||screen brightness": {
+    "ans": "Keyboard layout"
+  },
+  "mcq2|you receive a message asking for your password from an unknown sender. what should you do?|ignore or delete the message||post it online||reply with your details||share it immediately": {
+    "ans": "Share it immediately"
+  },
+  "mcq2|which action improves system security?|ignoring updates||sharing account||using 2fa||weak password": {
+    "ans": "Weak password"
+  },
+  "mcq2|which tool helps protect your device from unauthorized access?|browser history||firewall||spreadsheet||word processor": {
+    "ans": "Firewall"
+  },
+  "mcq2|your device is running very slowly and shows \"low memory\" warning. what should you do?|close unnecessary applications||increase brightness||open more programs||restart router": {
+    "ans": "Close unnecessary applications"
+  },
+  "mcq2|what is the recommended way to shut down a computer normally?|close the screen||press and hold the power button for 10 seconds||remove the power cable||use the start menu or shutdown option": {
+    "ans": "Remove the power cable"
+  },
+  "mcq2|which combination correctly pairs a device with its primary function?|microphone → output||monitor → output||printer → input||ssd → processing": {
+    "ans": "Monitor → Output"
+  },
+  "mcq2|during a video meeting, one participant keeps interrupting and speaking loudly over others. as the meeting host, what is the most appropriate action?|end the meeting immediately||ignore the behavior||mute the participant and remind everyone of meeting etiquette||remove all participants": {
+    "ans": "Mute the participant and remind everyone of meeting etiquette"
+  },
+  "mcq2|you want automatic backup online, what should you use?|bluetooth||cloud storage||printer||usb": {
+    "ans": "Bluetooth"
+  },
+  "mcq2|student wants to access a web-based tool (google classroom). what is the correct sequence of steps?|download app → open file → send email → log in||log in → open browser → type url → download app||open browser → type url → log in → access dashboard||open dashboard → create account → install software → search||type url → turn off internet → open browser → log in": {
+    "ans": "Download app → Open file → Send email → Log in"
+  },
+  "mcq2|what is the safest source for downloading apps?|email attachments||official app store||random websites||unknown links": {
+    "ans": "Official app store"
+  },
+  "mcq2|you are filling an online form. what should you avoid?|optional personal details||reading instructions||required fields||submitting correct data": {
+    "ans": "Submitting correct data"
+  },
+  "mcq2|you copy others work without credit. what is this?|editing||help||plagiarism||sharing": {
+    "ans": "Plagiarism"
+  },
+  "mcq2|which of this tools is desktop-based?|gmail||google classroom||microsoft excel||moodle": {
+    "ans": "Microsoft Excel"
   }
 }
