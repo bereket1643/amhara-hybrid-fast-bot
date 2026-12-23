@@ -3166,5 +3166,32 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|how does digital finance promote financial inclusion?|by extending access to underserved and remote areas||by increasing transaction fees||by limiting services to urban customers||by offering services only through physical banks": {
+    "ans": "By extending access to underserved and remote areas"
+  },
+  "mcq2|in digital financing, who typically controls the assets?|central banks||commercial banks||governments||users themselves": {
+    "ans": "Governments"
+  },
+  "mcq2|what is digital finance?|accessing and managing financial services through digital technology||exchanging goods and services without money||using physical currency for all transactions||visiting banks to apply for financial services": {
+    "ans": "Accessing and managing financial services through digital technology"
+  },
+  "mcq2|what is one key benefit of digital finance?|it increases the need for paper-based transactions||it limits access to financial services||it offers convenience and accessibility anytime, anywhere||it requires in-person banking": {
+    "ans": "It offers convenience and accessibility anytime, anywhere"
+  },
+  "mcq2|what technology feature commonly enhances the security of digital financial transactions?|cash deposits||face-to-face verification only||manual signatures||two-factor authentication and encryption": {
+    "ans": "Two-factor authentication and encryption"
+  },
+  "mcq2|which is not a digital finance tool or service?|cryptocurrencies||digital wallets||manual bookkeeping||online payments": {
+    "ans": "Manual bookkeeping"
+  },
+  "mcq2|which of the following best describes the main goal of digital finance?|to encourage the use of physical cash||to increase paperwork in financial transactions||to make financial services more inclusive and efficient||to replace all banks with mobile apps": {
+    "ans": "To make financial services more inclusive and efficient"
+  },
+  "mcq2|which of the following illustrates the importance of digital finance for businesses?|it delays supplier payments||it makes accessing credit more difficult||it provides faster payments and easier access to loans||it requires paper records for all transactions": {
+    "ans": "It provides faster payments and easier access to loans"
+  },
+  "mcq2|which of the following is a major benefit of digital finance?|dependence on physical banks||greater financial inclusion||high transaction costs||limited accessibility": {
+    "ans": "High transaction costs"
   }
 }
