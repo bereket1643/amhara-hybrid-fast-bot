@@ -1468,5 +1468,56 @@
   },
   "mcq2|student wants to translate a document quickly. which tool is best?|excel||google translate||paint||powerpoint": {
     "ans": "Google Translate"
+  },
+  "mcq2|you want to start a powerpoint slideshow from the beginning. which key do you press?|f1||f10||f2||f5": {
+    "ans": "F1"
+  },
+  "chk2|usb port headphone jack camera|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|what is the purpose of an installation wizard?|to browse the internet||to delete files||to guide installation steps||to speed up the computer": {
+    "ans": "To guide installation steps"
+  },
+  "mcq2|your laptop becomes very hot and the fan runs loudly. what should you do first?|continue working||install new software||restart repeatedly||turn off and allow it to cool": {
+    "ans": "Continue working"
+  },
+  "mcq2|you press windows + e, what happens?|file deletes||file explorer opens||internet opens||screen locks": {
+    "ans": "File deletes"
+  },
+  "chk2|1. arrange the steps for using a chat platform install the app set up profile start a chat add contacts create an account|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|what is the primary function of a mouse or touchpad?|connect to internet.||display images||input data/movement||store files": {
+    "ans": "Input data/movement"
+  },
+  "mcq2|you installed new software and your computer started malfunctioning. what should you do?|clean keyboard||replace monitor||restart router||undo recent changes": {
+    "ans": "Replace monitor"
+  },
+  "mcq2|your device is slow and disk storage is full. what should you do?|delete unnecessary files||disconnect keyboard||increase volume||restart monitor": {
+    "ans": "Restart monitor"
+  },
+  "mcq2|you want to communicate in real-time with video. what should you use?|chat||email||folder||video conferencing": {
+    "ans": "Chat"
+  },
+  "mcq2|your file is too big for email. what should you do?|delete it||rename file||restart pc||upload to cloud and share link": {
+    "ans": "Rename file"
+  },
+  "chk2|wearable device office device computing device service device|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|you want to access a web-based tool. what is the correct sequence?|enter url → open browser → log in → use dashboard||log in → open browser → enter url → dashboard||open browser → enter url → log in → navigate dashboard||open browser → log in → enter url → dashboard": {
+    "ans": "Log in → Open browser → Enter URL → Dashboard"
+  },
+  "mcq2|you want to calculate totals for student marks. which software should you use?|chrome||excel||powerpoint||word": {
+    "ans": "PowerPoint"
+  },
+  "mcq2|a classmate posts incorrect information about you in a group chat, and others start reacting. what is the most appropriate response?|ignore completely||politely correct the information and report if necessary||respond angrily in the chat||share their private information in return": {
+    "ans": "Politely correct the information and report if necessary"
   }
 }
