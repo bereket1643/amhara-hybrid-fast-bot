@@ -4,5 +4,26 @@
   },
   "mcq2|what type of digital tool is autocad considered?|desktop-based specialized tool||general-purpose tool||mobile app||web-based tool": {
     "ans": "Desktop-based specialized tool"
+  },
+  "mcq2|which of the following is an example of a desktop-based specialized tool?|google classroom||microsoft excel||moodle||weather app": {
+    "ans": "Microsoft Excel"
+  },
+  "mcq2|what is one key reason specialized digital tools matter?|they allow workers to handle large amounts of data easily||they make hardware unnecessary||they reduce internet usage||they replace all human decisions": {
+    "ans": "They allow workers to handle large amounts of data easily"
+  },
+  "mcq2|what are specialized digital technologies mainly used for?|entertainment only||general-purpose activities like sending emails||performing specific tasks in particular fields or industries||replacing human workers completely": {
+    "ans": "Entertainment only"
+  },
+  "mcq2|which of the following is an example of a healthcare digital tool?|electronic health records (ehr)||excel||premiere pro||solidworks": {
+    "ans": "Electronic Health Records (EHR)"
+  },
+  "mcq2|which field commonly uses photoshop and premiere pro?|agriculture||business / finance||healthcare||media / creative arts": {
+    "ans": "Media / Creative Arts"
+  },
+  "mcq2|in agriculture, which type of digital tool is commonly used?|farm management software||google classroom||photoshop||quickbooks": {
+    "ans": "Photoshop"
+  },
+  "mcq2|which security practice is recommended when using specialized tools on a shared computer?|always log out after use||disable two-factor authentication (2fa)||keep your account logged in for faster access||share your password with classmates": {
+    "ans": "Always log out after use"
   }
 }
