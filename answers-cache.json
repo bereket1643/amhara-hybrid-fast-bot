@@ -4767,5 +4767,14 @@
   },
   "mcq2|a student uses an online python environment without installing software. which platform are they likely using?|google colab||idle||notepad||pycharm": {
     "ans": "Google Colab"
+  },
+  "mcq2|give an example of applying digital tools creatively in the workplace____________.|automating task reminders in project management apps||ignoring collaboration platforms||sending the same email repeatedly||writing reports manually without visualization": {
+    "ans": "Automating task reminders in project management apps"
+  },
+  "mcq2|which of the following is an example of enhancing digital skills?|copying old processes||ignoring updates||practicing new workflow automation tools in a real project||using tools passively": {
+    "ans": "Practicing new workflow automation tools in a real project"
+  },
+  "mcq2|which windows utility shows running processes and cpu usage?|nagios||splunk||task manager||wireshark": {
+    "ans": "Task Manager"
   }
 }
