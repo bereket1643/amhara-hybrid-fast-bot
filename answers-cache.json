@@ -979,5 +979,47 @@
   },
   "mcq2|which tool is most suitable for creating a newsletter with a mix of text and images?|calculator||microsoft publisher||microsoft word||notepad": {
     "ans": "Microsoft Publisher"
+  },
+  "mcq2|grouping text boxes helps:|change the font automatically||convert the publication to pdf||lock the file||move related items together": {
+    "ans": "Lock the file"
+  },
+  "mcq2|why is digital content creation important?|it helps people communicate, share ideas, and express creativity||it limits access to online platforms||it reduces technology use||it replaces traditional learning completely": {
+    "ans": "It helps people communicate, share ideas, and express creativity"
+  },
+  "mcq2|to add a text box in publisher, you should:|go to insert → draw text box||type directly on the page||use the format tab only||use the home tab exclusively": {
+    "ans": "Go to Insert → Draw Text Box"
+  },
+  "mcq2|before sharing online, you should:|check copyright and license||ignore image sources||remove your own credits||use any copyrighted image freely": {
+    "ans": "Remove your own credits"
+  },
+  "mcq2|which font is recommended for readability in publications?|arial||comic sans||curlz mt||papyrus": {
+    "ans": "Curlz MT"
+  },
+  "mcq2|proofreading before printing ensures professional output.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following is not a common format of digital content?|audio||sculpture||text||video": {
+    "ans": "Sculpture"
+  },
+  "mcq2|to make a text box bigger, you should:|copy and paste text into another box||double-click the text||drag one of the small white handles on the edge||right-click and delete": {
+    "ans": "Double-click the text"
+  },
+  "mcq2|what is the advantage of using a template in publisher?|automatically saves your file online||provides ready-made layout and design guidance||restricts editing of text boxes||write code for your publication": {
+    "ans": "Restricts editing of text boxes"
+  },
+  "mcq2|you cannot move a text box once it is added.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which tab in publisher is used to insert an image?|format||home||insert||view": {
+    "ans": "Format"
+  },
+  "mcq2|templates in publisher restrict all customization.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|every digital content piece you create belongs to you.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|digital content cannot be shared on multiple devices.|false||true": {
+    "ans": "False"
   }
 }
