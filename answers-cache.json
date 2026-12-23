@@ -3976,5 +3976,44 @@
   },
   "mcq2|which of the following is a strategy to enhance digital skills?|avoiding reflection||ignoring workflow improvements||skipping peer feedback||targeted training and learning": {
     "ans": "Targeted training and learning"
+  },
+  "mcq2|which of the following is not a principle of creative technology use?|collaboration enhancement||exploration and experimentation||flexible thinking||ignoring workflow challenges": {
+    "ans": "Ignoring workflow challenges"
+  },
+  "mcq2|which domain is part of digital competence?|cooking skills||physical fitness||technical skills||travel planning": {
+    "ans": "Technical skills"
+  },
+  "mcq2|which activity promotes digital creativity?|avoiding collaboration||copying existing workflows exactly||experimenting with features and integrations||only following standard procedures": {
+    "ans": "Experimenting with features and integrations"
+  },
+  "mcq2|digital creativity is about applying technology in rigid ways without adaptation.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|digital competence refers to_________________.|avoiding innovation||leveraging technology effectively, efficiently, and safely||memorizing it manuals||only knowing how to use software": {
+    "ans": "Leveraging technology effectively, efficiently, and safely"
+  },
+  "mcq2|which of the following is an example of applying digital tools creatively?|automating repetitive reporting tasks||avoiding dashboards||copying data manually||using a tool only for default features": {
+    "ans": "Automating repetitive reporting tasks"
+  },
+  "mcq2|peer learning and mentorship help in digital skills development by______________.|limiting experimentation||providing practical guidance and shared experiences||reducing competence mapping||replacing training entirely": {
+    "ans": "Providing practical guidance and shared experiences"
+  },
+  "mcq2|a foreign key is used in a database to:|create relationships between tables by referring to a primary key in another table.||define the overall structure of the database.||ensure that all records in a table are unique.||store non-unique descriptive attributes for each record.": {
+    "ans": "Create relationships between tables by referring to a Primary Key in another table."
+  },
+  "mcq2|in phpmyadmin, what is the purpose of the \"sql tab\"?|to allow users to write and run sql commands manually.||to import and export database files.||to manage user permissions for the database.||to visually design the database tables.": {
+    "ans": "To allow users to write and run SQL commands manually."
+  },
+  "mcq2|in the context of a database, what does the term \"table\" represent?|a single entry or record within the database.||a specific attribute or piece of information about an entity.||a structured collection of related data about one type of entity.||a unique identifier for each record in a table.": {
+    "ans": "A structured collection of related data about one type of entity."
+  },
+  "mcq2|sql stands for structured query language. what is its primary purpose?|to communicate with databases, allowing users to create, modify, and retrieve data.||to create and manage the hardware infrastructure for databases.||to define the graphical user interface of web pages.||to encrypt data before it is stored in a database.": {
+    "ans": "To create and manage the hardware infrastructure for databases."
+  },
+  "mcq2|what is phpmyadmin?|a method for encrypting database connections.||a programming language used for database operations.||a type of database server.||a user-friendly, web-based tool for managing mysql databases.": {
+    "ans": "A user-friendly, web-based tool for managing MySQL databases."
+  },
+  "mcq2|what is the function of the `select * from students;` sql command?|it adds new records to the 'students' table.||it deletes all records from the 'students' table.||it modifies existing records in the 'students' table.||it retrieves all records and all columns from the 'students' table.": {
+    "ans": "It retrieves all records and all columns from the 'students' table."
   }
 }
