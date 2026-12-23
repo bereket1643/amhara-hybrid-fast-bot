@@ -4527,5 +4527,26 @@
   },
   "mcq2|which step ensures proper credit is given to media sources?|attribution and citations||designing layout||exporting||merging media": {
     "ans": "Attribution and citations"
+  },
+  "mcq2|what does copyright protect?|facts and numbers||ideas||names and slogans only||original works of expression": {
+    "ans": "Original works of expression"
+  },
+  "mcq2|what is the main purpose of integrating multiple digital products?|combine elements into a cohesive, professional project||ensure it can be printed||increase download speed||reduce file size": {
+    "ans": "Combine elements into a cohesive, professional project"
+  },
+  "mcq2|which of the following is considered raw data?|blog posts||infographics||names, ages, and scores||processed graphs": {
+    "ans": "Names, ages, and scores"
+  },
+  "mcq2|accessibility ensures content is usable by people with different abilities.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|secure practices mainly aim to:|change system colors||disable backups||increase document size||protect data and privacy in software use": {
+    "ans": "Protect data and privacy in software use"
+  },
+  "mcq2|what type of privacy controls app access to camera or location?|account privacy||collaboration privacy||device privacy||file-level privacy": {
+    "ans": "Device Privacy"
+  },
+  "mcq2|one of the best defenses against social engineering is:|disabling mfa||employee training and awareness||ignoring emails||using weak passwords": {
+    "ans": "Employee training and awareness"
   }
 }
