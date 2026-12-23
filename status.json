@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T17:27:05.391Z",
+  "updatedAt": "2026-12-23T17:29:05.391Z",
   "running": true,
   "currentStudent": "motta_sec1019_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -17,8 +17,6 @@
   "cacheSize": 1017,
   "gitWarnings": [],
   "logs": [
-    "[16:15:56] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[16:16:00] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[16:16:03] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[16:16:03] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[16:16:03] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
@@ -266,7 +264,9 @@
     "[17:26:09] Submitted quiz: M3 Session 2 Self-check Quiz",
     "[17:26:09] [Course 2] Quiz: M3 Session 3 Self-check Quiz",
     "[17:26:25] Submitted quiz: M3 Session 3 Self-check Quiz",
-    "[17:26:25] [Course 2] Quiz: Module 3 Knowledge Assessment Quiz"
+    "[17:26:25] [Course 2] Quiz: Module 3 Knowledge Assessment Quiz",
+    "[17:28:55] Submitted quiz: Module 3 Knowledge Assessment Quiz",
+    "[17:28:55] [Course 2] Quiz: M4 Session 1 Self Check Quiz"
   ],
   "results": [
     {
