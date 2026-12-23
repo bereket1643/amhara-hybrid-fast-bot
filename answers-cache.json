@@ -275,5 +275,41 @@
   },
   "mcq2|which key combination is commonly used to open the task manager in windows?|alt + tab||ctrl + p||ctrl + shift + esc||windows + d": {
     "ans": "Ctrl + P"
+  },
+  "mcq2|which of the following is the correct sequence for starting a computer?|load operating system → power on → log in||log in → power on → load operating system||power on → load operating system → log in||power on → log in → load operating system": {
+    "ans": "Log in → Power On → Load Operating System"
+  },
+  "mcq2|what should you do first before using a shared public computer?|check for available games||disable antivirus software||ensure you log in securely and avoid saving passwords||install your personal apps": {
+    "ans": "Ensure you log in securely and avoid saving passwords"
+  },
+  "mcq2|which key combination opens the windows settings menu? (?)|alt + f4||ctrl + s||shift + esc||windows + i": {
+    "ans": "Windows + I"
+  },
+  "mcq2|what does log off a computer do?|deletes your user account||disconnects your account without turning off the computer||saves your files and shuts down the computer||turns off the display only": {
+    "ans": "Disconnects your account without turning off the computer"
+  },
+  "mcq2|which of the following actions helps improve your computer’s performance?|avoiding system updates||leaving many unused apps open||regularly clearing temporary files and cache||turning off antivirus protection": {
+    "ans": "Regularly clearing temporary files and cache"
+  },
+  "mcq2|which of the following is a display setting in windows?|network status||screen resolution||sound input device||volume control": {
+    "ans": "Screen resolution"
+  },
+  "mcq2|what is the correct way to rename a file in file explorer?|delete the file and create a new one||double-click the name or right-click → rename||drag the file into a new folder||press ctrl + c and ctrl + v": {
+    "ans": "Double-click the name or right-click → Rename"
+  },
+  "mcq2|which of the following is not a valid step to shut down a windows computer safely?|click start → power → shut down||close all open applications||press the power button and hold for 5 seconds every time||save all work before shutting down": {
+    "ans": "Press the power button and hold for 5 seconds every time"
+  },
+  "mcq2|which menu allows you to access basic system settings such as display and network options?|browser menu||control panel / settings||file explorer||taskbar": {
+    "ans": "Control Panel / Settings"
+  },
+  "mcq2|what is the first step when turning on a desktop computer?|check that all devices are connected properly||click the start menu||log in with a password||open the settings menu": {
+    "ans": "Log in with a password"
+  },
+  "mcq2|which file type is commonly used to install software on windows?|.docx||.exe||.jpg||.mp3": {
+    "ans": ".exe"
+  },
+  "mcq2|before installing a new application, what should you always check first?|how many ads it has||if your friends use it||the app’s color theme||whether the source is safe and verified": {
+    "ans": "Whether the source is safe and verified"
   }
 }
