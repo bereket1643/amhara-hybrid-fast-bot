@@ -3595,5 +3595,62 @@
   },
   "mcq2|given a = np.array([1,2,3]) and b = np.array([4,5,6]), what is the output of print(a + b)?|[1 2 3]||[3 7 9]||[4 5 6]||[5 7 9]": {
     "ans": "[5 7 9]"
+  },
+  "mcq2|what will be the output of a function that returns the sum of 5 and 3?|3||5||53||8": {
+    "ans": "5"
+  },
+  "mcq2|a teacher wants to store student names in order and allow duplicates. which data structure should they use?|dictionary||list||set||tuple": {
+    "ans": "Set"
+  },
+  "mcq2|what does -1 refer to in a numpy array?|the first element||the last element||the middle element||the second element": {
+    "ans": "The last element"
+  },
+  "mcq2|how do you write multi-line comments in python?|# comment||'''comment'''||/* comment */||// comment": {
+    "ans": "'''comment'''"
+  },
+  "mcq2|what does the colon ( signify in a python function definition?|end of the function||indication of return value||separation of parameters||start of the function body": {
+    "ans": "Separation of parameters"
+  },
+  "mcq2|what is the main purpose of an integrated development environment (ide) in python programming?|to design graphics for web pages||to help write, test, and debug code more efficiently||to store large amounts of data||to translate python code into other programming languages": {
+    "ans": "To help write, test, and debug code more efficiently"
+  },
+  "mcq2|what is the output of the following code: arr = np.array([40, 30, 20, 60, 50]); print(arr[2])|20||30||50||60": {
+    "ans": "50"
+  },
+  "mcq2|what does the map() function do in python when used with user input?|applies a function to each item in an iterable||joins two strings||removes items from a list||sorts a list": {
+    "ans": "Applies a function to each item in an iterable"
+  },
+  "mcq2|which is a correct way to create a 2x3 array of zeros in numpy?|np.arange(2,3)||np.array([2,3])||np.ones((2,3))||np.zeros((2,3))": {
+    "ans": "np.zeros((2,3))"
+  },
+  "mcq2|if you need to store a fixed collection of related items that should not change, which data structure should you use?|dictionary||list||set||tuple": {
+    "ans": "Set"
+  },
+  "mcq2|what is the first step before beginning any data analysis tasks?|collecting raw data||drawing conclusions||importing pertinent libraries and modules||presenting results": {
+    "ans": "Importing pertinent libraries and modules"
+  },
+  "mcq2|what is the default integrated development environment bundled with the standard python distribution?|google collab||idle||pycharm||vs code": {
+    "ans": "PyCharm"
+  },
+  "mcq2|which code snippet creates a multidimensional array from three lists?|np.array([1, 9, 3, 10])||np.array([5, 6, 7, 8, 2])||np.array([5, 6, 7, 8])||np.array([[5, 6, 7, 8], [1, 9, 3, 10], [2, 11, 12, 13]])": {
+    "ans": "np.array([[5, 6, 7, 8], [1, 9, 3, 10], [2, 11, 12, 13]])"
+  },
+  "mcq2|what is the primary function of the pandas library?|data manipulation and analysis||data visualization||machine learning||numerical operations": {
+    "ans": "Data visualization"
+  },
+  "mcq2|what is the method for accessing and manipulating subsets inside a numpy array?|filtering||indexing||slicing||sorting": {
+    "ans": "Indexing"
+  },
+  "mcq2|what is the main difference between a list and a tuple in python?|both are immutable||both are mutable||lists are immutable, tuples are mutable||lists are mutable, tuples are immutable": {
+    "ans": "Lists are mutable, tuples are immutable"
+  },
+  "mcq2|which of the following describes implicit type conversion in python?|python automatically converts types in some cases||python does not allow type conversion||type conversion is only possible with user-defined functions||you manually convert types using built-in functions": {
+    "ans": "Python automatically converts types in some cases"
+  },
+  "mcq2|why is using public wi-fi a risk when performing digital transactions?|it blocks transaction notifications||it exposes your information to hackers||it slows down transactions||it uses more data": {
+    "ans": "It uses more data"
+  },
+  "mcq2|what is the best way to protect your digital finance accounts if your phone is stolen?|do nothing until it is found||immediately change your passwords and notify your bank||keep using the same pin||share your account details with the police": {
+    "ans": "Immediately change your passwords and notify your bank"
   }
 }
