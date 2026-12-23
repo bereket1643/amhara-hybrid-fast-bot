@@ -1258,5 +1258,35 @@
   },
   "mcq2|what do you have to do if your computer is overheating?|continue using it until it shuts down completely||increase the fan speed manually||open more applications to distract it||turn off the computer and let it cool down": {
     "ans": "Turn off the computer and let it cool down"
+  },
+  "mcq2|one of the following is not an activity to be done under software preventive maintenance|update antivirus||update device ram||update driver software||update operating system software": {
+    "ans": "Update device RAM"
+  },
+  "mcq2|which of the following practices helps extend the lifespan of a laptop battery?|avoiding complete discharges and keeping charge between 20–80%||keeping the laptop plugged in 24/7||turning off power-saving mode||using the laptop only while charging": {
+    "ans": "Avoiding complete discharges and keeping charge between 20–80%"
+  },
+  "mcq2|why is it important to install software updates promptly?|updates delete unnecessary files automatically||updates make computers slower||updates often fix bugs and security vulnerabilities||updates only change the screen design": {
+    "ans": "Updates often fix bugs and security vulnerabilities"
+  },
+  "mcq2|which cleaning tool should be used to remove dust from components inside a computer case?|compressed air||cotton swabs||damp cloth||duster": {
+    "ans": "duster"
+  },
+  "mcq2|which of these is part of a software maintenance program|changing cmos battery||checking cable||cleaning dust from inside the pc||updating anti-virus": {
+    "ans": "Updating Anti-Virus"
+  },
+  "mcq2|what preventive maintenance measures can be taken to enhance system security?|automate any antivirus scanners.||defragment the hard drive.||error check the hard drive.||perform backups regularly.": {
+    "ans": "Perform backups regularly."
+  },
+  "mcq2|how often should important files and data be backed up as part of preventive maintenance?|every few years||only before uninstalling programs||only once when the device is new||regularly, according to how often the data changes": {
+    "ans": "Only before uninstalling programs"
+  },
+  "mcq2|which of the following actions helps improve air circulation and cooling inside a computer?|blocking the air vents to reduce dust||cleaning dust buildup from fans and vents regularly||keeping the system covered at all times||placing the computer on a soft surface": {
+    "ans": "Cleaning dust buildup from fans and vents regularly"
+  },
+  "mcq2|while cleaning your computer, it is recommended to unplug the power cable for safety.|cannot be determined||false||true": {
+    "ans": "False"
+  },
+  "mcq2|what is the main goal of preventive maintenance on digital devices?|to fix problems only after they occur||to prevent hardware and software issues before they happen||to replace all components regularly||to slow down the system intentionally": {
+    "ans": "To prevent hardware and software issues before they happen"
   }
 }
