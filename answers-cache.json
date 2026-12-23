@@ -4015,5 +4015,44 @@
   },
   "mcq2|what is the function of the `select * from students;` sql command?|it adds new records to the 'students' table.||it deletes all records from the 'students' table.||it modifies existing records in the 'students' table.||it retrieves all records and all columns from the 'students' table.": {
     "ans": "It retrieves all records and all columns from the 'students' table."
+  },
+  "mcq2|what is the fundamental role of a database management system (dbms)?|to design the visual layout of database tables.||to provide software that helps users create, store, manage, and interact with databases.||to translate human language queries into sql commands automatically.||to write the code for web applications that use databases.": {
+    "ans": "To provide software that helps users create, store, manage, and interact with databases."
+  },
+  "mcq2|which of the following is an example of a popular dbms mentioned in the text, known for being open-source and popular for web development?|mysql||oracle database||postgresql||sqlite": {
+    "ans": "MySQL"
+  },
+  "mcq2|according to the text, which of the following is not listed as a reason for using a database?|to maintain data accuracy and consistency.||to quickly search and retrieve data.||to replace the need for programming languages like php.||to store large amounts of information efficiently.": {
+    "ans": "To replace the need for programming languages like PHP."
+  },
+  "mcq2|which of the following is a valid variable name in python?|2value||value 2||value-2||value_2": {
+    "ans": "value 2"
+  },
+  "mcq2|which of the following is the correct way to declare a variable in python?|int x = 5||var x = 5||x := 5||x = 5": {
+    "ans": "int x = 5"
+  },
+  "mcq2|how do you write multi-line comments in python?|# comment||/* comment */||// comment||triple quotes '''comment'''": {
+    "ans": "/* comment */"
+  },
+  "mcq2|what does python use to define blocks of code?|curly braces {}||indentation||parentheses ()||semicolons;": {
+    "ans": "Curly braces {}"
+  },
+  "mcq2|what is the correct way to output \"hello, world!\" in python?|cout << \"hello, world!\"||echo(\"hello, world!\")||print(\"hello, world!\")||printf(\"hello, world!\")": {
+    "ans": "echo(\"Hello, World!\")"
+  },
+  "mcq2|what does the following code do count = 0 while count < 3: print(\"hi\") count += 1|infinite loop||prints \"hi\" once||prints \"hi\" three times||syntax error": {
+    "ans": "Infinite loop"
+  },
+  "mcq2|what will be the output of the following code? x = 5 y = 2 print(x // y)|2||2.5||3||error": {
+    "ans": "Error"
+  },
+  "mcq2|write the output (assume input) input: hayat name = input(\"enter your name: \") print(\"hello, \" + name + \"!\")|enter your name: hayat||enter your name: hayat hello, hayat!||enter your name: hello, hayat!||hello, hayat!": {
+    "ans": "Enter your name: Hayat Hello, Hayat!"
+  },
+  "mcq2|what will be the output of this code? x = 7 if x > 10: print(\"a\") elif x > 5: print(\"b\") else: print(\"c\")|a||b||c||no output": {
+    "ans": "No output"
+  },
+  "mcq2|what will be the output of the following code: print(type(3.14))?|<class 'double'>||<class 'float'>||<class 'int'>||<class 'str'>": {
+    "ans": "<class 'int'>"
   }
 }
