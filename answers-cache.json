@@ -4363,5 +4363,50 @@
   },
   "mcq2|which library is mainly used for data manipulation and analysis in python?|matplotlib||openpyxl||pandas||requests": {
     "ans": "Pandas"
+  },
+  "mcq2|a merchant uses a qr code system for payments. what is the main advantage of this method?|enables quick and contactless transactions||increases paperwork||requires physical cash||slows down transactions": {
+    "ans": "Enables quick and contactless transactions"
+  },
+  "mcq2|a business analyzes customer payment data from digital platforms. what is the main benefit of this practice?|eliminates transactions||increases manual work||reduces security||supports better financial decision-making": {
+    "ans": "Eliminates transactions"
+  },
+  "mcq2|a user receives a fake call pretending to be from a bank asking for otp verification. what is the best response?|ignore and report the incident||save the number for future use||share only part of the otp||share the otp quickly": {
+    "ans": "Ignore and report the incident"
+  },
+  "mcq2|a business wants to reduce fraud and improve transaction transparency. which feature of digital finance should they prioritize?|automated transaction records and alerts||cash only payments||manual bookkeeping||no authentication": {
+    "ans": "Automated transaction records and alerts"
+  },
+  "mcq2|a user clicks a suspicious link claiming to offer “free money” through a digital wallet. what should they do first?|download the application||enter account details||ignore the link and avoid interacting||share the link with friends": {
+    "ans": "Share the link with friends"
+  },
+  "mcq2|given the tips for learners, devise a plan for a beginner freelancer to build confidence and reviews before moving to more competitive platforms. justify your approach.|begin with toptal to access top-tier clients immediately.||begin with upwork without any prior experience or reviews.||start with fiverr to build confidence and collect reviews, then move to upwork or peopleperhour with experience.||start with peopleperhour for long-term contracts only.": {
+    "ans": "Start with Fiverr to build confidence and collect reviews, then move to Upwork or PeoplePerHour with experience."
+  },
+  "mcq2|imagine you are advising a friend who wants to improve their professional visibility online. based on the concepts of digital portfolios, what strategic steps would you recommend to ensure their portfolio is dynamic, easy to update, and accessible worldwide?|advise them to only list their skills in a text document and upload it to a website.||recommend building an online portfolio that showcases their work, achievements, and skills with examples and creative presentation.||suggest they create a printed cv and mail it to employers.||tell them to use social media exclusively for professional networking": {
+    "ans": "Recommend building an online portfolio that showcases their work, achievements, and skills with examples and creative presentation."
+  },
+  "mcq2|evaluate the significance of global reach in the gig economy for freelancers in developing countries. use evidence from the concept to support your answer.|global reach allows freelancers in developing countries to access clients worldwide, increasing opportunities and earning potential.||global reach decreases the number of available projects for freelancers.||global reach makes it harder for freelancers to communicate with clients.||global reach restricts freelancers to local clients only.": {
+    "ans": "Global reach allows freelancers in developing countries to access clients worldwide, increasing opportunities and earning potential."
+  },
+  "mcq2|which strategy best ensures the security of your payment system when launching an online tutoring business?|link your payment system to a secure bank account, enable two-factor authentication, and keep personal financial details private.||link your payment system to any account, disable security features, and post your financial details online.||use only cash payments, avoid authentication, and share your card details with clients.||use unsecured payment platforms, ignore authentication, and allow clients access to your bank account.": {
+    "ans": "Use unsecured payment platforms, ignore authentication, and allow clients access to your bank account."
+  },
+  "mcq2|when evaluating peer portfolios using a rubric, what strategic reasoning should you apply to ensure fair and effective assessment, and how would you use evidence from the portfolio to support your evaluation?|evaluate based on personal preference without using the rubric.||give everyone the same score regardless of their portfolio quality.||only check if the portfolio is uploaded, ignoring its content.||use the rubric criteria to look for specific evidence in the portfolio, such as clarity, completeness, and relevance, and provide feedback based on these observations.": {
+    "ans": "Use the rubric criteria to look for specific evidence in the portfolio, such as clarity, completeness, and relevance, and provide feedback based on these observations."
+  },
+  "mcq2|you are creating a navigation bar using an unordered list. each list item contains a link. to make the navigation horizontal and remove bullet points, you write css. but the links still appear vertically stacked. what is the most likely missing css property?|display: inline; or display: inline-block; on <li>||float: left; on <a>||list-style: none; on the <ul>||position: absolute; on <ul>": {
+    "ans": "float: left; on <a>"
+  },
+  "mcq2|a designer wants the first line of every paragraph to be indented by 20px. which css property achieves this?|margin-left: 20px;||padding-left: 20px;||text-align: indent;||text-indent: 20px;": {
+    "ans": "text-indent: 20px;"
+  },
+  "mcq2|you are writing a script that changes the content of a <p id=\"demo\"> when a user clicks a button. the button s onclick calls updatetext(). inside the function, you write document.getelementbyid(\"demo\").innerhtml = \"new text\";. however, nothing changes. what is the most likely error?|javascript cannot change html content after page load.||the <p> tag has no id attribute, or the id is misspelled.||the function must return true.||you must use .value instead of .innerhtml.": {
+    "ans": "The <p> tag has no id attribute, or the id is misspelled."
+  },
+  "mcq2|you have three style sources for a button: an external css file with button { background: blue; }, an internal <style> with button { background: green; }, and an inline style=\"background: red;\". which color appears, and why?|blue, because external styles load first.||green, because internal styles override external.||red, because inline styles have the highest priority.||the browser default, because of a conflict.": {
+    "ans": "Red, because inline styles have the highest priority."
+  },
+  "mcq2|you are adding a mouseover event to an image to change its border color. the event handler works, but the border color does not change back when the mouse leaves. which event should you also implement?|click||dragend||mouseout||mouseup": {
+    "ans": "Mouseup"
   }
 }
