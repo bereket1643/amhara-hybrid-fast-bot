@@ -584,5 +584,35 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|a balanced article should:|avoid using data||focus only on one opinion||hide evidence||present both sides of an issue fairly": {
+    "ans": "Avoid using data"
+  },
+  "mcq2|what is an example of unreliable online content?|a government report with data||a health claim on a free blog with no sources||a report from a university (.edu)||a research paper with citations": {
+    "ans": "A health claim on a free blog with no sources"
+  },
+  "mcq2|what is the main goal of evaluating digital content?|to ensure information is accurate, relevant, and reliable||to increase website visits||to make websites look attractive||to write more articles": {
+    "ans": "To make websites look attractive"
+  },
+  "mcq2|what should you check first when evaluating a website?|number of ads||number of comments||the author and their qualifications||the color scheme": {
+    "ans": "The author and their qualifications"
+  },
+  "mcq2|which of the following best describes misinformation?|accurate, referenced information||false or misleading information shared without verification||government data||research-based news": {
+    "ans": "False or misleading information shared without verification"
+  },
+  "mcq2|which of the following indicates a reliable source?|ministry of health (.gov) website||personal opinion site||social media post||unknown blog with no references": {
+    "ans": "Ministry of Health (.gov) website"
+  },
+  "mcq2|which of the following sources is most likely reliable for health information?|anonymous comment||celebrity social media post||ministry of health (.gov) website||random youtube video": {
+    "ans": "Ministry of Health (.gov) website"
+  },
+  "mcq2|which part of the url can help identify a trustworthy source?|the domain ending (.gov, .edu, .org)||the file name||the font size||the image captions": {
+    "ans": "The domain ending (.gov, .edu, .org)"
+  },
+  "mcq2|which question helps evaluate the author of an article?|how many pictures does it have?||what color is the logo?||when was it published?||who wrote it and are they qualified?": {
+    "ans": "Who wrote it and are they qualified?"
+  },
+  "mcq2|why is it important to evaluate information found online?|anyone can publish anything online||because evaluation is optional||only experts post online content||the internet blocks all false information": {
+    "ans": "The internet blocks all false information"
   }
 }
