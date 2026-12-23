@@ -2985,5 +2985,41 @@
   },
   "mcq2|debugging refers to writing new code from scratch.|false||true": {
     "ans": "True"
+  },
+  "mcq2|flowcharts and pseudocode are used to represent algorithms visually and textually.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|in a flowchart, which symbol represents a decision point with true/false outcomes?|diamond||oval||parallelogram||rectangle": {
+    "ans": "Rectangle"
+  },
+  "mcq2|what is pseudocode used for?|compiling code into machine language||drawing flowcharts||executing programs directly||providing a high-level description of algorithm steps": {
+    "ans": "Providing a high-level description of algorithm steps"
+  },
+  "mcq2|which environment allows you to write and run code directly through a web browser?|cloud-based environment||command-line interface||local ide||text-based environment": {
+    "ans": "Cloud-based environment"
+  },
+  "mcq2|which of the following best describes an integrated development environment (ide)?|a combination of editor, compiler, debugger, and tools in one application||a simple text file for writing code||a website for downloading open-source code||an online platform for chatting with programmers": {
+    "ans": "A combination of editor, compiler, debugger, and tools in one application"
+  },
+  "mcq2|which of the following best describes computer programming?|creating instructions for computers to perform tasks||designing hardware components||installing operating systems||managing computer networks": {
+    "ans": "Creating instructions for computers to perform tasks"
+  },
+  "mcq2|which of the following is not an essential skill for a computer programmer?|cooking||debugging||problem-solving||version control": {
+    "ans": "Problem-solving"
+  },
+  "mcq2|who writes the instructions (code) that tell a computer what to do?|administrator||operator||programmer||user": {
+    "ans": "Operator"
+  },
+  "mcq2|in cloud backup, what is one advantage compared to local backup?|it can only store text documents||it does not require an internet connection||it is faster than any other backup method||it is not affected by physical damage to your device": {
+    "ans": "It is faster than any other backup method"
+  },
+  "mcq2|one advantage of cloud storage is:|access to files from any device with an internet connection||computers run faster||files are deleted automatically after one week||it replaces the operating system": {
+    "ans": "Access to files from any device with an internet connection"
+  },
+  "mcq2|what is the first step in uploading files to most cloud storage services?|compress the file into zip format||log in to your cloud storage account||rename the file||share the link with others": {
+    "ans": "Log in to your cloud storage account"
+  },
+  "mcq2|what is the main purpose of network file management?|to access websites more quickly||to install software automatically||to make computers run faster||to organize, store, and protect files across connected devices": {
+    "ans": "To organize, store, and protect files across connected devices"
   }
 }
