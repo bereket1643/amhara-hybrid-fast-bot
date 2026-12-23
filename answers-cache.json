@@ -1784,5 +1784,35 @@
   },
   "mcq2|why is file conversion important in digital literacy?|it deletes unused files automatically||it enables compatibility and accessibility across devices||it helps install new software||it increases internet speed": {
     "ans": "It enables compatibility and accessibility across devices"
+  },
+  "mcq2|giving constructive feedback means:|being specific, polite, and suggesting improvements||ignoring problems to avoid hurting feelings||pointing out mistakes without offering solutions": {
+    "ans": "Being specific, polite, and suggesting improvements"
+  },
+  "mcq2|how can teams handle different internet speeds effectively?|delay meetings until everyone gets better internet||only work with people who have fast internet||use lightweight apps and enable offline editing": {
+    "ans": "Use lightweight apps and enable offline editing"
+  },
+  "mcq2|trello and asana are primarily used for:|file storage||instant messaging||task and project management||video conferencing": {
+    "ans": "Task and project management"
+  },
+  "mcq2|using a shared calendar or task list helps teams to:|avoid collaboration||reduce the need for communication||replace task assignment||track deadlines and meetings efficiently": {
+    "ans": "Reduce the need for communication"
+  },
+  "mcq2|which is a solution for technology issues during digital collaboration?|cancel all meetings||ignoring technical problems||provide backup tools and teach troubleshooting basics||use only emails for communication": {
+    "ans": "Provide backup tools and teach troubleshooting basics"
+  },
+  "mcq2|which of the following is a best practice for successful online collaboration?|avoiding communication to prevent conflicts||using a shared document where everyone can edit||waiting until the last day to share your part of the work": {
+    "ans": "Using a shared document where everyone can edit"
+  },
+  "mcq2|which of the following strategies can prevent miscommunication in digital collaboration?|avoid sharing updates||only use voice messages||restrict collaboration to one person||use clear, specific language and confirm understanding": {
+    "ans": "Use clear, specific language and confirm understanding"
+  },
+  "mcq2|which platform allows video meetings, screen sharing, and recording sessions?|asana||dropbox||google drive||microsoft teams/zoom/google meet": {
+    "ans": "Microsoft Teams/Zoom/Google Meet"
+  },
+  "mcq2|which tool is best for organizing deadlines and meetings?|dropbox||google calendar||whatsapp": {
+    "ans": "Google Calendar"
+  },
+  "mcq2|why is assigning roles and responsibilities important in a team project?|it allows some members to skip tasks||it helps avoid confusion and ensures every task is covered||it reduces the need for communication": {
+    "ans": "It helps avoid confusion and ensures every task is covered"
   }
 }
