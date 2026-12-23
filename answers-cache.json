@@ -2646,5 +2646,35 @@
   },
   "mcq2|a developer frequently works long hours without breaks, leading to eye strain and back pain. what is the most appropriate safety practice to recommend?|increase screen brightness||take regular breaks and maintain proper posture||use only a laptop||work faster to finish early": {
     "ans": "Take regular breaks and maintain proper posture"
+  },
+  "mcq2|which tool helps close unresponsive programs in windows?|control panel||disk cleanup||file explorer||task manager": {
+    "ans": "Task Manager"
+  },
+  "mcq2|sara cannot access the internet on her laptop, but other students in the same room are connected successfully. she checks wi-fi, and it is turned on. the network shows “connected, no internet.” which action best demonstrates systematic troubleshooting?|format the laptop||replace the router immediately||reset the entire school network||run the network troubleshooter and check ip configuration": {
+    "ans": "Run the network troubleshooter and check IP configuration"
+  },
+  "mcq2|during a thunderstorm, a company experiences frequent power fluctuations while employees are using desktop computers. what is the best preventive safety measure?|continue working without concern||increase system performance||turn off monitors only||use surge protectors or ups systems": {
+    "ans": "Use surge protectors or UPS systems"
+  },
+  "mcq2|a user notices frequent pop-ups, unknown applications installed automatically, and reduced system performance. even after restarting, the issue persists. which is the most comprehensive solution approach?|ignore the issue if the system still works||only uninstall visible unknown applications||restart the system multiple times||run a full antivirus/antimalware scan and remove detected threats": {
+    "ans": "Run a full antivirus/antimalware scan and remove detected threats"
+  },
+  "mcq2|what is the best solution for frequent wi-fi disconnections?|change ip address||delete all applications||disable antivirus||restart router and update firmware": {
+    "ans": "Delete all applications"
+  },
+  "mcq2|a student designs a step-by-step procedure to solve a problem before writing any code. what is this procedure called?|algorithm||debugging||flowchart||program execution": {
+    "ans": "Flowchart"
+  },
+  "mcq2|which sdlc phase involves gathering user requirements?|analysis||deployment||design||testing": {
+    "ans": "Analysis"
+  },
+  "mcq2|which algorithmic concept describes solving a problem by breaking it into smaller subproblems?|backtracking||brute force||divide and conquer||greedy method": {
+    "ans": "Divide and conquer"
+  },
+  "mcq2|what is the purpose of branching in version control?|compress files||delete code permanently||install software||work on features independently without affecting the main code": {
+    "ans": "Work on features independently without affecting the main code"
+  },
+  "mcq2|a programmer is asked to develop a system to calculate student grades. they first break the task into smaller parts: input marks, calculate average, assign grade, and display results. which problem-solving technique are they using?|debugging||decomposition||pattern recognition||simulation": {
+    "ans": "Simulation"
   }
 }
