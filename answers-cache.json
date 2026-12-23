@@ -2775,5 +2775,50 @@
   },
   "mcq2|what does the “autofill” feature in excel do?|changes color automatically||copies formulas or values automatically to adjacent cells||deletes empty cells||locks cells": {
     "ans": "Copies formulas or values automatically to adjacent cells"
+  },
+  "mcq2|what does the “merge & center” button do?|aligns text to the left||combines cells and centers text||deletes borders||splits a cell into two": {
+    "ans": "Combines cells and centers text"
+  },
+  "mcq2|what does the term “cell” refer to in excel?|a chart area||a file||a single box formed by the intersection of a row and column||a workbook": {
+    "ans": "A single box formed by the intersection of a row and column"
+  },
+  "mcq2|what is a workbook in excel?|a chart||a collection of worksheets||a formula||a single cell": {
+    "ans": "A collection of worksheets"
+  },
+  "mcq2|what is the main use of the “template” feature?|to create pre-designed document layouts||to design new fonts||to insert images||to save files automatically": {
+    "ans": "To save files automatically"
+  },
+  "mcq2|which cable connection provides the fastest data transfer speed?|audio jack||usb 2.0||usb 3.0||vga": {
+    "ans": "USB 3.0"
+  },
+  "mcq2|which cable is commonly used to connect a computer to a monitor for display?|audio jack||ethernet||hdmi||usb": {
+    "ans": "Ethernet"
+  },
+  "mcq2|which feature allows automatic numbering of chapters and sections?|bookmarks||bullet points||page setup||styles and headings": {
+    "ans": "Bookmarks"
+  },
+  "mcq2|which feature allows you to create different headers and footers in one document?|columns||page color||section breaks||themes": {
+    "ans": "Columns"
+  },
+  "mcq2|which feature helps detect grammar and spelling mistakes automatically?|autocorrect||mail merge||track changes||word count": {
+    "ans": "AutoCorrect"
+  },
+  "mcq2|which feature helps to arrange data in ascending or descending order?|filter||format painter||merge cells||sort": {
+    "ans": "Sort"
+  },
+  "mcq2|which function is used to count the number of numeric entries in a range?|count||counta||countif||sum": {
+    "ans": "COUNTA"
+  },
+  "mcq2|which of the following is not a wired connection method?|ethernet||hdmi||nfc||usb": {
+    "ans": "NFC"
+  },
+  "mcq2|which of the following is true about filtering data in excel?|it adds new rows||it changes data values||it permanently deletes rows||it temporarily hides data based on criteria": {
+    "ans": "It permanently deletes rows"
+  },
+  "mcq2|which of the following technologies allows file sharing between devices without an internet connection?|cloud storage||ftp||nearby sharing||vpn": {
+    "ans": "VPN"
+  },
+  "mcq2|which option allows a printer to be accessed by multiple users on the same network?|airplane mode||bluetooth pairing||file encryption||printer sharing": {
+    "ans": "Printer sharing"
   }
 }
