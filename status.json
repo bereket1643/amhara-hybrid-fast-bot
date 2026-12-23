@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T13:33:12.006Z",
-  "updatedAt": "2026-12-23T13:39:12.014Z",
+  "updatedAt": "2026-12-23T13:40:12.014Z",
   "running": true,
   "currentStudent": "motta_sec1072_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -14,7 +14,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 45,
+  "cacheSize": 54,
   "gitWarnings": [],
   "logs": [
     "[13:33:09] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
@@ -136,7 +136,24 @@
     "[13:39:10] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[13:39:10] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[13:39:10] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[13:39:10] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)"
+    "[13:39:10] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[13:39:17] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[13:39:22] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[13:39:27] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[13:39:32] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[13:39:32] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[13:39:32] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[13:39:32] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[13:39:40] Submitted quiz: Module 7 Knowledge Assessment Quiz",
+    "[13:39:46] [Course 2] Quiz: Final Assessment Quiz",
+    "[13:39:52] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[13:39:52] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[13:39:52] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[13:39:52] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[13:39:56] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[13:40:00] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[13:40:04] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[13:40:08] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)"
   ],
   "results": []
 }

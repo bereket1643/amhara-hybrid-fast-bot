@@ -133,5 +133,32 @@
   },
   "mcq2|which of the following is an ai-powered digital tool?|calculator||google translate||microsoft word||vlc media player": {
     "ans": "Google Translate"
+  },
+  "mcq2|what is one function of web-based specialized tools?|allow access directly through a browser||are used only for entertainment||cannot manage large data||require no internet": {
+    "ans": "Are used only for entertainment"
+  },
+  "mcq2|which ai tool can answer: questions and provide conversational responses?|chatgpt||google maps||google translate||grammarly": {
+    "ans": "ChatGPT"
+  },
+  "mcq2|what should users do when using specialized tools on a shared computer?|always log out||disable security features||keep logged in||share passwords": {
+    "ans": "Always log out"
+  },
+  "mcq2|how can specialized tools improve career efficiency?|by eliminating all decision-making||by making professional tasks faster and more reliable||by providing entertainment||by reducing training requirements": {
+    "ans": "By making professional tasks faster and more reliable"
+  },
+  "mcq2|you want to communicate with many people publicly. which platform?|email||folder||social media||usb": {
+    "ans": "Email"
+  },
+  "mcq2|you are organizing school files, best folder method?|by subject||no folders||one folder only||random names": {
+    "ans": "No folders"
+  },
+  "mcq2|what happens if you reuse the same password for all accounts?|easier management||faster login only||higher risk of hacking||increased security": {
+    "ans": "Faster login only"
+  },
+  "mcq2|which of the following is considered personal data?|favorite movie||hobby||phone number||school name": {
+    "ans": "Phone number"
+  },
+  "mcq2|what is the purpose of antivirus software?|browse websites||create documents||detect and remove malware||speed up typing": {
+    "ans": "Detect and remove malware"
   }
 }
