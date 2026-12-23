@@ -4548,5 +4548,29 @@
   },
   "mcq2|one of the best defenses against social engineering is:|disabling mfa||employee training and awareness||ignoring emails||using weak passwords": {
     "ans": "Employee training and awareness"
+  },
+  "mcq2|what is a ddos attack?|deleting old files||encrypting a file||flooding a server with traffic to crash it||protecting a device": {
+    "ans": "Flooding a server with traffic to crash it"
+  },
+  "mcq2|a phishing attack usually aims to:|provide free antivirus||repair hardware||trick users into revealing personal information||update browsers": {
+    "ans": "Trick users into revealing personal information"
+  },
+  "mcq2|personal and work accounts should always use the same password for convenience.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|the main purpose of account management is to:|block internet connections||share passwords easily||speed up devices||track user access and protect data": {
+    "ans": "Track user access and protect data"
+  },
+  "mcq2|nat hides internal ip addresses for better security.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|zero-day exploits are harmless vulnerabilities.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|privacy settings help users:|control who can see their data||disable account access||remove passwords||share files automatically": {
+    "ans": "Control who can see their data"
+  },
+  "mcq2|phishing is a method of system hardware failure.|false||true": {
+    "ans": "False"
   }
 }
