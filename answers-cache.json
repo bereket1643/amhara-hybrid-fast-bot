@@ -3361,5 +3361,59 @@
   },
   "mcq2|which platform is best for visual storytelling and quick setup when building a digital portfolio?|canva||google sites||wix||wordpress": {
     "ans": "Canva"
+  },
+  "mcq2|which platform is best for visual storytelling?|canva||google sites||wix||wordpress": {
+    "ans": "Canva"
+  },
+  "mcq2|which revenue stream allows content creators to earn money from companies paying for brand exposure?|ads||in-app purchases||memberships/donations||sponsorships": {
+    "ans": "Sponsorships"
+  },
+  "mcq2|which section should an academic cv typically start with?|education, research, publications, teaching experience||hobbies and interests||portfolio/projects, skills and services||professional experience and achievements": {
+    "ans": "Education, Research, Publications, Teaching Experience"
+  },
+  "mcq2|which type of skills should be highlighted in the \"skills / services\" section of a portfolio?|only creative skills.||only soft skills.||only technical skills.||technical, creative, and soft skills.": {
+    "ans": "Only creative skills."
+  },
+  "mcq2|why might canva not be suitable for all job applications?|it does not allow pdf downloads||it is only available for paid users||it lacks any templates||some designs may not be fully applicant tracking system (ats) friendly": {
+    "ans": "Some designs may not be fully Applicant Tracking System (ATS) friendly"
+  },
+  "mcq2|a student writes the following code: let x = 10; x -= 4; document.write(x); what reasoning explains the output?|the value of x is decreased by 4, so the output is 6.||the value of x is divided by 4, so the output is 2.5.||the value of x is increased by 4, so the output is 14.||the value of x is multiplied by 4, so the output is 40.": {
+    "ans": "The value of x is decreased by 4, so the output is 6."
+  },
+  "mcq2|describe the role of comments in php code and why they are useful for developers.|they are required for the code to execute||they are used to create variables||they help document code and make it easier to understand for others||they make the code run faster": {
+    "ans": "They help document code and make it easier to understand for others"
+  },
+  "mcq2|explain how php differs from html and css in terms of its role in web development. use evidence from the text to support your answer.|php is only used for creating static web pages.||php is used for designing graphics.||php provides structure and styling for web pages.||php runs on the server to process data and generate dynamic content, while html structures the page and css handles styling.": {
+    "ans": "PHP runs on the server to process data and generate dynamic content, while HTML structures the page and CSS handles styling."
+  },
+  "mcq2|given the following code snippet,<button id=\"mybutton\" onclick=\"alert('hello!')\">click me</button>. what will happen when the button is clicked?|a message will be displayed||nothing will happen||the button will disappear||the page will reload": {
+    "ans": "A message will be displayed"
+  },
+  "mcq2|given the following code, <body bgcolor=#808080>, what will be the background color of the box?|light grey||red||white||yellow": {
+    "ans": "Light grey"
+  },
+  "mcq2|given the following code, what is the data type of the variable 'isstudent'? var is student = true;|boolean||number||object||string": {
+    "ans": "Object"
+  },
+  "mcq2|given the following html code, <img src=\"pic1.jpg\" alt=\"logo\">what will be displayed on the webpage?|a hyperlink to \"logo.png\"||a video with the title \"logo\"||an audio file named \"logo\"||an image with alternative text \"logo\" if the image cannot be displayed": {
+    "ans": "A hyperlink to \"logo.png\""
+  },
+  "mcq2|how does javascript enable dynamic updates on a webpage?|by blocking user input.||by changing content or styles instantly without reloading the page.||by encrypting all data on the page.||by saving files to the user's computer.": {
+    "ans": "By changing content or styles instantly without reloading the page."
+  },
+  "mcq2|how would you apply a background color to an element with the id \"my-id\" using css?|#my-id { background-color: yellow; }||.my-id { background-color: yellow; }||id.my-id { background-color: yellow; }||my-id { background-color: yellow; }": {
+    "ans": "#My-id { background-color: yellow; }"
+  },
+  "mcq2|if a variable in php is named $age and another is named $age, how will php treat them?|as an error||as different variables because php is case-sensitive||as global variables||as the same variable": {
+    "ans": "As global variables"
+  },
+  "mcq2|if you forget the `where` clause when using the `delete` command in sql, what is the described consequence?|all records in the specified table will be deleted.||only the first record will be deleted.||the command will fail to execute.||the command will prompt for confirmation before deleting any records.": {
+    "ans": "The command will prompt for confirmation before deleting any records."
+  },
+  "mcq2|if you want to quickly see a list of all the pages on your site, including their publication status (e.g., published, draft), you should go to:|appearance > background||pages > all pages||posts > all posts||the main dashboard": {
+    "ans": "Pages > All Pages"
+  },
+  "mcq2|in php, which type of flow control statement would you use to repeat a block of code multiple times?|assignment statements||conditional statements (selection)||jump statements||looping statements (iteration)": {
+    "ans": "Looping Statements (Iteration)"
   }
 }
