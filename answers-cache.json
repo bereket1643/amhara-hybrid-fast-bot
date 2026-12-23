@@ -1964,5 +1964,44 @@
   },
   "mcq2|what is the purpose of the editing and refining stage?|to add unnecessary content||to publish content immediately||to reduce quality||to review and improve clarity, visuals, and engagement": {
     "ans": "To review and improve clarity, visuals, and engagement"
+  },
+  "mcq2|which canva feature allows users to adjust image brightness and color?|effects||format tab||layers||shapes": {
+    "ans": "Effects"
+  },
+  "mcq2|which principle ensures that text, images, and audio are organized for easy understanding and readability?|accessibility||clarity||engagement||relevance": {
+    "ans": "Clarity"
+  },
+  "mcq2|which software is commonly used for image creation and editing?|audacity||canva||clipchamp||microsoft excel": {
+    "ans": "Canva"
+  },
+  "mcq2|which step comes first in creating digital content?|editing and refining||planning||publishing||researching and gathering resources": {
+    "ans": "Planning"
+  },
+  "mcq2|which tool would you use to create a visual poster?|audacity||canva||clipchamp||google docs": {
+    "ans": "Google Docs"
+  },
+  "mcq2|what does exporting your project mean?|converting it into a final shareable format such as mp4 or pdf||copying media from the internet||deleting old versions||sharing your project with others online": {
+    "ans": "Sharing your project with others online"
+  },
+  "mcq2|what file format is most suitable for exporting a video-based multimedia project?|docx||mp4||txt||xlsx": {
+    "ans": "MP4"
+  },
+  "mcq2|what is the main purpose of integrating multiple digital products before publishing?|to combine elements into a cohesive, professional project||to ensure it can be printed||to increase download speed||to make the file size smaller": {
+    "ans": "To combine elements into a cohesive, professional project"
+  },
+  "mcq2|which factor is most important when choosing a distribution channel?|the amount of free storage it offers||the color of the platform’s interface||the number of fonts available||the size of your audience on that platform": {
+    "ans": "The color of the platform’s interface"
+  },
+  "mcq2|which of the following best describes “promotion” in digital content?|actively increasing awareness and engagement for your content||backing up files to a secure location||compressing images for faster loading||editing your video before publishing": {
+    "ans": "Actively increasing awareness and engagement for your content"
+  },
+  "mcq2|which of the following is not a common publishing platform?|instagram||microsoft word||moodle||youtube": {
+    "ans": "Microsoft Word"
+  },
+  "mcq2|which of the following is not a reason why integration is important?|it enhances engagement by appealing to multiple senses||it improves understanding and retention||it makes content more professional and visually appealing||it reduces creativity and originality": {
+    "ans": "It reduces creativity and originality"
+  },
+  "mcq2|which of the following tools can be used to merge text, images, audio, and video into one product?|adobe reader||canva or powerpoint||excel||notepad": {
+    "ans": "Canva or PowerPoint"
   }
 }
