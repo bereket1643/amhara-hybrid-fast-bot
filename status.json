@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T13:33:12.006Z",
-  "updatedAt": "2026-12-23T14:20:12.033Z",
+  "updatedAt": "2026-12-23T14:21:12.034Z",
   "running": true,
   "currentStudent": "motta_sec1072_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -17,8 +17,6 @@
   "cacheSize": 499,
   "gitWarnings": [],
   "logs": [
-    "[14:04:52] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[14:04:55] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[14:04:59] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[14:05:02] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[14:05:06] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
@@ -266,7 +264,9 @@
     "[14:19:34] Submitted quiz: M1 Session 2 Self Check Quiz",
     "[14:19:34] [Course 2] Quiz: M1 Session 3 Self Check Quiz",
     "[14:20:06] Submitted quiz: M1 Session 3 Self Check Quiz",
-    "[14:20:06] [Course 2] Quiz: M1 Session 4 Self Check Quiz"
+    "[14:20:06] [Course 2] Quiz: M1 Session 4 Self Check Quiz",
+    "[14:20:49] Submitted quiz: M1 Session 4 Self Check Quiz",
+    "[14:20:49] [Course 2] Quiz: Module 1 Knowledge Assessment Quiz"
   ],
   "results": []
 }
