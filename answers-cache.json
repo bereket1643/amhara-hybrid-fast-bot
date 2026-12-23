@@ -3101,5 +3101,29 @@
   },
   "mcq2|a manager has prepared a confidential company report in microsoft word and wants to ensure that only authorized users can open the document, allow team members to edit only specific sections, and share the document as a final version to discourage further changes. the manager goes to file → info → protect document, applies a password, uses the review tab to restrict editing, and marks the document as final before sharing. which combination of actions did the manager most appropriately use?|apply theme + insert table + add comments||encrypt with password + restrict editing + mark as final||insert page numbers + columns + page color||use mail merge + track changes + word count": {
     "ans": "Encrypt with Password + Restrict Editing + Mark as Final"
+  },
+  "mcq2|a user creates a chart in excel but notices that the chart title is missing, axis labels are unclear, and the design looks plain. what should the user do next to improve the chart?|delete the chart||sort the data||use chart design options to add chart elements and apply chart styles||use formulas": {
+    "ans": "Use Chart Design options to add chart elements and apply chart styles"
+  },
+  "mcq2|what is the first step when using an online converter?|click convert||download file||open a web browser||select format": {
+    "ans": "Download file"
+  },
+  "mcq2|a user cannot see other computers on the network. which steps should be performed to fix this issue?|delete network drivers → restart computer → install games||format computer → install windows → create new folder||open control panel → network and sharing center → change advanced sharing settings → turn on network discovery → save changes||open paint → draw network diagram → save file → close application": {
+    "ans": "Open Control Panel → Network and Sharing Center → Change advanced sharing settings → Turn on Network Discovery → Save changes"
+  },
+  "mcq2|you want to reduce the size of a music file for faster sharing, even if some quality is lost. which format is best?|7z||gzip||mp3||zip": {
+    "ans": "MP3"
+  },
+  "mcq2|after creating a folder in google drive, what should you do next to allow team collaboration?|delete the folder||print the files||rename your computer||share the folder with teammates": {
+    "ans": "Rename your computer"
+  },
+  "mcq2|while reviewing his online presence, dawit notices his comments on youtube videos are visible publicly. these comments are considered:|antivirus logs||digital footprint||private data only||temporary files": {
+    "ans": "Digital footprint"
+  },
+  "mcq2|you receive an email from your instructor asking why you missed a meeting. you want to respond professionally. which reply should you send?|dear instructor, i apologize for missing the meeting due to internet issues. i will review the recording. thank you.||i missed it. not my fault.||sorry, i had issues.||why didn’t you remind me?": {
+    "ans": "Dear Instructor, I apologize for missing the meeting due to internet issues. I will review the recording. Thank you."
+  },
+  "mcq2|you are editing a youtube video and want to add background music. which option is the safest legal choice?|copy music from another youtube video||download any popular song||use copyright-free or creative commons music||use music labeled “all rights reserved”": {
+    "ans": "Copy music from another YouTube video"
   }
 }
