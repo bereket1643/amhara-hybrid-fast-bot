@@ -3892,5 +3892,50 @@
   },
   "mcq2|what monetization method fits a learner who enjoys teaching and wants to build a youtube audience?|offering private lessons only||posting tutorials and monetizing with ads||selling crafts on instagram||writing blog articles only": {
     "ans": "Writing blog articles only"
+  },
+  "mcq2|which of the following is a globally recognized digital payment platform best suited for freelancers, e-commerce sellers, and small businesses?|payoneer||paypal||venmo||western union": {
+    "ans": "Payoneer"
+  },
+  "mcq2|which of the following is a key focus of digital entrepreneurship as described in the session?|avoiding online payment systems||earning money only through traditional office jobs||limiting business to local audiences||monetizing skills using digital platforms": {
+    "ans": "Monetizing skills using digital platforms"
+  },
+  "mcq2|which of the following is an example of digital entrepreneurship?|opening a roadside cafe||running a traditional taxi service||starting a youtube channel that earns ad revenue||teaching only in a physical classroom": {
+    "ans": "Starting a YouTube channel that earns ad revenue"
+  },
+  "mcq2|which of the following is not a common service offered by freelancers?|data entry||graphic design||manufacturing||tutoring": {
+    "ans": "Manufacturing"
+  },
+  "mcq2|which of the following is not a type of content commonly produced by content creators?|blogs||podcasts||textbooks||youtube videos": {
+    "ans": "Blogs"
+  },
+  "mcq2|compare the roles of client-side and server-side javascript. which of the following best describes a task handled by server-side javascript?|controlling the dom in the browser.||displaying alerts in response to user actions.||handling user clicks and mouse movements.||manipulating files and generating dynamic responses for webpages.": {
+    "ans": "Manipulating files and generating dynamic responses for webpages."
+  },
+  "mcq2|how does javascript interact with the document object model (dom) in a webpage?|by applying styles to webpage elements||by controlling and updating webpage content dynamically||by creating the initial structure of the webpage||by storing user data permanently": {
+    "ans": "By creating the initial structure of the webpage"
+  },
+  "mcq2|if you declare a variable in javascript as 'let data;', what will be its initial value?|0||empty string||null||undefined": {
+    "ans": "Undefined"
+  },
+  "mcq2|which event occurs when a user clicks on an html element?|onchange||onclick||onkeypress||onmouseover": {
+    "ans": "onclick"
+  },
+  "mcq2|which of the following best describes a javascript array?|a function that performs mathematical operations.||a type of loop used to repeat code.||a variable that stores a single value only.||an ordered collection of values, all referenced by one variable name.": {
+    "ans": "An ordered collection of values, all referenced by one variable name."
+  },
+  "mcq2|which of the following is the correct syntax for a javascript function?|func sayhello() { alert(\"hello!\"); }||function = sayhello() { alert(\"hello!\"); }||function sayhello() { alert(\"hello!\"); }||function: sayhello() { alert(\"hello!\"); }": {
+    "ans": "function sayHello() { alert(\"Hello!\"); }"
+  },
+  "mcq2|which of the following is the correct way to declare a variable in javascript?|const name;||let name = \"sara\";||var name == \"sara\";||variable name = \"sara\";": {
+    "ans": "let name = \"sara\";"
+  },
+  "mcq2|which of these is used to add interactivity to a webpage?|css||html||javascript||sql": {
+    "ans": "CSS"
+  },
+  "mcq2|which operator would you use in javascript to check if two values are not equal?|!=||&&||+=||==": {
+    "ans": "!="
+  },
+  "mcq2|why might a web developer use comments in their javascript code?|to execute additional code during runtime.||to explain code, making it easier to understand, while being ignored by the browser.||to increase the speed of the webpage.||to prevent the code from being saved.": {
+    "ans": "To explain code, making it easier to understand, while being ignored by the browser."
   }
 }
