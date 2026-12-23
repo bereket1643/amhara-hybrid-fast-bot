@@ -1853,5 +1853,38 @@
   },
   "mcq2|what risk is reduced when you limit the personal data shared online?|identity theft and scams||losing followers||password expiration||slower internet connection": {
     "ans": "Identity theft and scams"
+  },
+  "mcq2|which action best builds a positive digital identity?|liking or commenting on negative posts||posting funny memes without checking appropriateness||posting personal details like your address||sharing educational content related to your career interests": {
+    "ans": "Liking or commenting on negative posts"
+  },
+  "mcq2|which action can help minimize your digital footprint?|accepting all friend requests without checking||posting personal information openly online||regularly clearing browser history and cookies||using unsecured public wi-fi for banking": {
+    "ans": "Accepting all friend requests without checking"
+  },
+  "mcq2|which of the following best describes a digital identity?|only your social media accounts||the collection of data and online profiles that represent you online||your email password||your offline id card information": {
+    "ans": "The collection of data and online profiles that represent you online"
+  },
+  "mcq2|which of the following is a good practice for protecting your digital identity?|clicking unknown links in emails||sharing your login credentials with friends||using strong, unique passwords and enabling two-factor authentication||using the same password across all platforms": {
+    "ans": "Using strong, unique passwords and enabling two-factor authentication"
+  },
+  "mcq2|which of the following is part of your digital identity?|all of the above||comments you leave on blogs or videos||mentions of your name in online news articles||your social media posts": {
+    "ans": "Mentions of your name in online news articles"
+  },
+  "mcq2|which of these is an example of digital identity information?|family conversations at home||notes written in your diary||printed resumes stored offline||your online reviews and comments": {
+    "ans": "Printed resumes stored offline"
+  },
+  "mcq2|your digital identity includes all the following except:|news articles mentioning your name||online reviews you post||photos and videos you upload||your handwritten notes at home": {
+    "ans": "Photos and videos you upload"
+  },
+  "mcq2|in online settings, effective communication becomes more challenging mainly because:|messages are too short||non-verbal cues like facial expressions and tone are missing||people write in complete sentences||the internet is too fast": {
+    "ans": "The internet is too fast"
+  },
+  "mcq2|what is a good practice when creating a social media profile picture?|avoid adding any photo||use a blurry image of a landscape||use a cartoon or random image||use a clear and professional photo of yourself": {
+    "ans": "Use a clear and professional photo of yourself"
+  },
+  "mcq2|what is a good way to maintain a positive tone online?|add too many emojis||avoid greetings to save time||use all caps to show excitement||use polite and positive wording": {
+    "ans": "Use ALL CAPS to show excitement"
+  },
+  "mcq2|what is a practical example of social media advocacy?|creating a facebook page for a community clean-up campaign||deleting all social media accounts||posting random memes||sending private messages to family members": {
+    "ans": "Creating a Facebook page for a community clean-up campaign"
   }
 }
