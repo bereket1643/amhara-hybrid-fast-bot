@@ -2433,5 +2433,56 @@
   },
   "mcq2|which browser is open-source?|chrome||edge||firefox||safari": {
     "ans": "Firefox"
+  },
+  "mcq2|which sdlc activity continues after deployment?|analysis||coding||maintenance||planning": {
+    "ans": "Planning"
+  },
+  "mcq2|which skill helps break down complex programming problems?|ignoring the issue||memorization only||problem-solving||running away": {
+    "ans": "Problem-solving"
+  },
+  "mcq2|an ide includes:|antivirus||editor, compiler, debugger||only a browser||only a calculator": {
+    "ans": "Editor, compiler, debugger"
+  },
+  "mcq2|which type of software helps users perform specific tasks like editing documents?|application software||embedded software||firmware||system software": {
+    "ans": "Application software"
+  },
+  "mcq2|which approach combines development and operations for continuous delivery?|devops||linear model||spiral||waterfall": {
+    "ans": "DevOps"
+  },
+  "mcq2|which soft skill is essential for developers?|communication||eating fast||ignoring feedback||sleeping early": {
+    "ans": "Communication"
+  },
+  "mcq2|which is an example of a cloud-based coding environment?|chrome offline page||file explorer||github codespaces||ms paint": {
+    "ans": "GitHub Codespaces"
+  },
+  "mcq2|which environment allows coding without installation?|binary mode||cloud-based environment||offline only||textbook environment": {
+    "ans": "Cloud-based environment"
+  },
+  "mcq2|which platform hosts git repositories online?|github||windows store||yahoo mail||zoom": {
+    "ans": "GitHub"
+  },
+  "mcq2|which developer manages both ui and server tasks?|electrician||full-stack developer||security guard||tester": {
+    "ans": "Full-stack developer"
+  },
+  "mcq2|which type of vcs stores versions only on a user’s machine?|centralized vcs||distributed vcs||global vcs||local vcs": {
+    "ans": "Global VCS"
+  },
+  "mcq2|version control is used to:|control internet speed||delete all code||slow down development||track and manage changes to code": {
+    "ans": "Track and manage changes to code"
+  },
+  "mcq2|which is a text-based coding environment?|compiler||notepad++||replit||visual studio": {
+    "ans": "Visual Studio"
+  },
+  "mcq2|which flowchart symbol represents a decision?|diamond||parallelogram||rectangle||triangle": {
+    "ans": "Rectangle"
+  },
+  "mcq2|which of the following best describes system software?|software created only for mobile phones||software for entertainment only||software that runs core computer functions||software used to edit videos": {
+    "ans": "Software that runs core computer functions"
+  },
+  "mcq2|what is software development?|only writing code||the act of browsing the internet||the process of designing, testing, and maintaining software||the process of repairing hardware": {
+    "ans": "The process of designing, testing, and maintaining software"
+  },
+  "mcq2|a document theme consists of three main components—theme colors, theme fonts, and theme effects.|false||true": {
+    "ans": "True"
   }
 }
