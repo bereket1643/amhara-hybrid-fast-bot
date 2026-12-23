@@ -868,5 +868,47 @@
   },
   "mcq2|what is the first thing to consider before posting online?|how fast you can type||what device you use||your battery level||your emotions": {
     "ans": "How fast you can type"
+  },
+  "mcq2|audio content includes all of the following except __________________.|audiobooks||infographics||music||voice notes": {
+    "ans": "Audiobooks"
+  },
+  "mcq2|which tool can you use to create and edit text documents online?|adobe photoshop||google docs||microsoft excel||vlc media player": {
+    "ans": "Google Docs"
+  },
+  "mcq2|what should you do during the researching and gathering resources stage?|add visuals||choose fonts and colors||collect accurate and reliable information||publish your content": {
+    "ans": "Collect accurate and reliable information"
+  },
+  "mcq2|which of the following statements best describes text-based digital content?|it cannot be shared online||it focuses on written communication and readability||it includes only spoken messages||it uses only video and sound": {
+    "ans": "It cannot be shared online"
+  },
+  "mcq2|which factor is not part of the selection criteria for choosing a digital content creation tool?|brand popularity||compatibility||cost||ease of use": {
+    "ans": "Brand popularity"
+  },
+  "mcq2|which of the following tools is best for creating flyers and posters?|microsoft publisher||notepad||windows media player||zoom": {
+    "ans": "Microsoft Publisher"
+  },
+  "mcq2|which of the following is an example of text-based digital content?|animation||blog post||infographic||podcast": {
+    "ans": "Infographic"
+  },
+  "mcq2|which of the following is not a principle of clear communication through digital media?|keep messages short and clear||maintain a consistent style and tone||use as many fonts and colors as possible||use visuals to support your message": {
+    "ans": "Use as many fonts and colors as possible"
+  },
+  "mcq2|reliable sources and proper crediting are not important in digital content creation.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|microsoft word, google docs, and canva are tools that can be used to create text-based digital content.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which formatting action helps make headings stand out?|increasing font size and applying color||removing bold styles||using smaller fonts||using the same color as body text": {
+    "ans": "Increasing font size and applying color"
+  },
+  "mcq2|you cannot move or resize text boxes once they are created.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following is true about templates in publisher?|they are pre-designed layouts for publications||they are used only for letters||they cannot be edited||they delete all text boxes automatically": {
+    "ans": "They delete all text boxes automatically"
+  },
+  "mcq2|which feature helps organize long text into balanced sections?|animation effects||background color||columns||zoom tool": {
+    "ans": "Columns"
   }
 }
