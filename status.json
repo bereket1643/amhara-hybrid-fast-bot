@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T15:10:03.848Z",
+  "updatedAt": "2026-12-23T15:11:05.321Z",
   "running": true,
-  "currentStudent": "",
-  "currentStep": "Starting...",
+  "currentStudent": "motta_sec721_@gmail.com",
+  "currentStep": "Course 2 (AI)...",
   "aiPreflightSec": 2.1,
   "courses": [
     "2",
@@ -24,7 +24,20 @@
     "[15:10:01] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[15:10:01] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[15:10:01] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[15:10:03] AI preflight OK (2.1s): { \"a\": [4] }"
+    "[15:10:03] AI preflight OK (2.1s): { \"a\": [4] }",
+    "[15:10:05] === S1/3 (motta_sec721_@gmail.com) ===",
+    "[15:10:10] Login OK (sesskey: found)",
+    "[15:10:16] [Course 2] R1 Pass 1: 121 note(s) (x8)...",
+    "[15:10:54] [Course 2] Quiz: M1 Session 2 Self Check Quiz",
+    "[15:10:56] [Course 2] Quiz: M1 Session 3 Self Check Quiz",
+    "[15:10:57] [Course 2] Quiz: M1 Session 4 Self Check Quiz",
+    "[15:10:58] [Course 2] Quiz: Module 1 Knowledge Assessment Quiz",
+    "[15:10:59] [Course 2] Quiz: M2 Session 1 Self-check Quiz",
+    "[15:11:00] [Course 2] Quiz: M2 Session 2 Self-check Quiz",
+    "[15:11:01] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
+    "[15:11:02] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
+    "[15:11:03] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
+    "[15:11:05] [Course 2] Quiz: Module Two Knowledge Assesment Quiz"
   ],
   "results": []
 }
