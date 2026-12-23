@@ -3469,5 +3469,71 @@
   },
   "mcq2|accessibility tools help:|automate reporting||encrypt data||ensure inclusive use for all employees||monitor network traffic": {
     "ans": "Automate reporting"
+  },
+  "mcq2|malware, ransomware, and phishing attacks are examples of ________________.|cloud service problems||hardware issues||security threats||software issues": {
+    "ans": "Hardware issues"
+  },
+  "mcq2|why is documenting troubleshooting important?|it is optional||only for network issues||saves time later and supports team learning||to replace monitoring systems": {
+    "ans": "Only for network issues"
+  },
+  "mcq2|which digital competence domain focuses on using cloud services and automation?|collaboration||information management||security awareness||technical skills": {
+    "ans": "Information management"
+  },
+  "mcq2|which network problem involves disrupted connectivity?|application crash||cpu spike||lan or wi-fi outage||malware infection": {
+    "ans": "LAN or Wi-Fi outage"
+  },
+  "mcq2|which of the following is a symptom rather than a root cause?|malware infection||misconfigured network||outdated software||slow system performance": {
+    "ans": "Slow system performance"
+  },
+  "mcq2|which factor ensures a tool works well with existing systems?|automation||functionality||interoperability||reflection": {
+    "ans": "Reflection"
+  },
+  "mcq2|which method can help identify internal and external organizational factors?|5 whys||rca||swot analysis||workflow mapping": {
+    "ans": "5 Whys"
+  },
+  "mcq2|why is customization of digital tools important?|to avoid using automation||to fit tools to workflows, user needs, and organizational goals||to make tools look visually appealing||to reduce software costs": {
+    "ans": "To fit tools to workflows, user needs, and organizational goals"
+  },
+  "mcq2|what is the main purpose of a needs analysis in an organization?|to buy the latest technology||to identify gaps and challenges for effective solutions||to reduce employee training||to replace all existing workflows": {
+    "ans": "To identify gaps and challenges for effective solutions"
+  },
+  "mcq2|what is a common impact of efficiency gaps?|delays and duplication of tasks||enhanced creativity||faster task completion||stronger security": {
+    "ans": "Delays and duplication of tasks"
+  },
+  "mcq2|which of the following is an example of a cloud solution?|asana||google cloud||microsoft teams||slack": {
+    "ans": "Google Cloud"
+  },
+  "mcq2|collaboration platforms enhance communication and team coordination.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what is the first step in structured troubleshooting?|implementing the solution||observing and collecting data||restarting all devices||running antivirus scans": {
+    "ans": "Implementing the solution"
+  },
+  "mcq2|using a project management dashboard to clarify responsibilities addresses:|efficiency and communication||hardware issues||malware threats||security": {
+    "ans": "Efficiency and communication"
+  },
+  "mcq2|digital competence includes technical skills, problem-solving, and security awareness.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which is a common software issue?|corrupted files||printer malfunction||unauthorized access||wi-fi outage": {
+    "ans": "Corrupted files"
+  },
+  "mcq2|why is it important to distinguish between symptoms and root causes?|because symptoms are always easy to fix||so, you can ignore system errors||to ensure long-term stability and avoid temporary solutions||to focus only on software updates": {
+    "ans": "To focus only on software updates"
+  },
+  "mcq2|security gaps only affect hardware, not data.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|self-assessment and reflection are useful for:|detecting hardware issues||eliminating collaboration tools||ignoring workflow gaps||planning targeted digital growth": {
+    "ans": "Planning targeted digital growth"
+  },
+  "mcq2|which type of digital tool helps reduce repetitive tasks and streamline approvals?|accessibility tools||automation tools||cloud solutions||collaboration platforms": {
+    "ans": "Automation tools"
+  },
+  "mcq2|optimization of digital tools should be a one-time task after implementation.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|identifying the root cause of a problem ensures long-term stability.|false||true": {
+    "ans": "False"
   }
 }
