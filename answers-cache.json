@@ -530,5 +530,59 @@
   },
   "mcq2|if you delete a file permanently using shift + delete, how can you restore it?|by renaming it||from recent documents||from the recycle bin||using a backup copy or recovery tool": {
     "ans": "From the Recycle Bin"
+  },
+  "mcq2|which of the following helps protect files from accidental deletion or device failure?|backup||downloading||file sharing||formatting": {
+    "ans": "Backup"
+  },
+  "mcq2|which problem can file backup prevent?|hardware damage or file loss||screen brightness issues||slow internet||software installation errors": {
+    "ans": "Hardware damage or file loss"
+  },
+  "mcq2|which recovery method restores files from an online trash folder?|cloud recovery||external drive recovery||manual recovery||recycle bin": {
+    "ans": "Recycle Bin"
+  },
+  "mcq2|a url is:|a browser plugin||a security protocol||a type of internet cable||the address of a webpage or file": {
+    "ans": "The address of a webpage or file"
+  },
+  "mcq2|mobile data is an example of which type of internet connection?|ethernet||fiber||wired||wireless": {
+    "ans": "Ethernet"
+  },
+  "mcq2|to connect via ethernet, you need to:|enter a wi-fi password||only use a hotspot||plug one end of the cable into the computer and the other into the router||use a vpn": {
+    "ans": "Plug one end of the cable into the computer and the other into the router"
+  },
+  "mcq2|trusted websites often end with:|.blog or .info||.com or .net only||.gov or .edu||.xyz or .abc": {
+    "ans": ".blog or .info"
+  },
+  "mcq2|what is an ip address?|a browser extension||a secure password||a type of network cable||a unique number assigned to each device": {
+    "ans": "A unique number assigned to each device"
+  },
+  "mcq2|what is the first step to connect a hotspot from your phone?|connect usb tethering||enter vpn||plug in ethernet cable||turn on personal hotspot": {
+    "ans": "Enter VPN"
+  },
+  "mcq2|which internet connection is usually fastest and most stable?|fiber/dsl||mobile data||satellite||wi-fi": {
+    "ans": "Wi-Fi"
+  },
+  "mcq2|which method allows you to share your phone’s internet with a laptop?|browser||modem||switch||tethering": {
+    "ans": "Switch"
+  },
+  "mcq2|which of the following is a good keyword for searching?|can you tell me what the history of ethiopia is?||ethiopia history timeline||history ethiopia full details||i want to know all ethiopia history": {
+    "ans": "Ethiopia history timeline"
+  },
+  "mcq2|which of these is an example of an extranet?|facebook||local printer||ministry of education connecting with universities||school internal website": {
+    "ans": "Ministry of Education connecting with universities"
+  },
+  "chk2|match each internet usage scenario with the most suitable connection type. drag the correct connection type into the blank. connection types: fiber/dsl, mobile data, satellite, public wi-fi a) a student doing video conferencing for class at home. b) a farmer accessing online weather forecasts in a remote rural area. c) a commuter checking email while on a bus using their phone. d) a tourist using hotel lobby internet for browsing.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "chk2|arrange the following steps in the correct order for securely connecting to a wi-fi network. drag and drop the steps into the correct sequence. turn on wi-fi. open your device’s wi-fi settings. confirm the connection. check for the lock icon (security). select the correct network name (ssid). enter the password. scan for available networks.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "chk2|match network devices to their correct function. write the letter of the correct device next to each description.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
