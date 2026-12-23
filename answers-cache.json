@@ -1318,5 +1318,50 @@
   },
   "mcq2|what is \"driver compatibility\" in the context of software troubleshooting?|the ability of a device driver to work with a specific operating system and hardware||the ability to run multiple software applications simultaneously||the ease of use of a software application||the speed of a software application": {
     "ans": "The ability of a device driver to work with a specific operating system and hardware"
+  },
+  "mcq2|what may cause slow computer performance?|cleaning temporary files||having only one app open||too many running programs or low memory||updating the system regularly": {
+    "ans": "Too many running programs or low memory"
+  },
+  "mcq2|what is troubleshooting?|a cleaning activity||a password management technique||a process of identifying and solving device problems||a software installation method": {
+    "ans": "A process of identifying and solving device problems"
+  },
+  "mcq2|why should you keep your operating system and software updated?|to change the desktop color||to fix bugs and improve security||to make your computer slower||to reduce internet speed": {
+    "ans": "To make your computer slower"
+  },
+  "mcq2|what causes a low-memory error on a computer?|empty hard drive||fast processor speed||stable system updates||too many files or applications using ram": {
+    "ans": "Stable system updates"
+  },
+  "mcq2|which of the following is an example of preventive maintenance?|ignoring software updates||overcharging a laptop||regularly cleaning computer components||using a computer in dusty areas": {
+    "ans": "Regularly cleaning computer components"
+  },
+  "mcq2|what should you do first when troubleshooting a problem?|buy a new computer||call customer support immediately||replace the operating system||restart the device or check basic connections": {
+    "ans": "Restart the device or check basic connections"
+  },
+  "mcq2|if your computer keeps restarting by itself, what could be a possible cause?|antivirus scan||bright screen color||new wallpaper installation||overheating or hardware fault": {
+    "ans": "Overheating or hardware fault"
+  },
+  "mcq2|what can you do if an application becomes unresponsive?|end the task using task manager||press random keys||unplug the computer||wait forever without action": {
+    "ans": "End the task using Task Manager"
+  },
+  "mcq2|what is the first step when a computer is not turning on?|check the power cable and connections||format the disk||reinstall the operating system||replace the hard drive": {
+    "ans": "Format the disk"
+  },
+  "mcq2|what is preventive maintenance?|actions taken regularly to prevent problems before they occur||fixing a computer after it breaks||installing new games and apps||replacing the computer battery": {
+    "ans": "Actions taken regularly to prevent problems before they occur"
+  },
+  "mcq2|what tool can be used to check for disk errors in windows?|calculator||chkdsk||excel||paint": {
+    "ans": "CHKDSK"
+  },
+  "mcq2|what should you do if your computer is exposed to liquid?|continue using it||plug it back in quickly||shake it hard||unplug immediately and dry it": {
+    "ans": "Shake it hard"
+  },
+  "mcq2|if your printer is not printing, what should you check first?|antivirus settings||internet connection||monitor brightness||the ink level and cable connection": {
+    "ans": "The ink level and cable connection"
+  },
+  "mcq2|what should you do first if your computer screen turns black suddenly?|break the monitor||call the police||reinstall windows||restart the device": {
+    "ans": "Reinstall Windows"
+  },
+  "mcq2|which of the following can cause an internet connection error?|incorrect wi-fi password or disconnected cable||properly configured router||stable power supply||updated driver software": {
+    "ans": "Incorrect Wi-Fi password or disconnected cable"
   }
 }
