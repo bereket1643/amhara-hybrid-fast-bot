@@ -3811,5 +3811,44 @@
   },
   "mcq2|what is the main purpose of digital job platforms like fiverr and toptal?|to connect skilled individuals with clients needing services||to play online games||to share personal photos||to watch movies": {
     "ans": "To connect skilled individuals with clients needing services"
+  },
+  "mcq2|which of the following is a digital job platform used for freelancing opportunities?|facebook||instagram||linkedin||upwork": {
+    "ans": "Upwork"
+  },
+  "mcq2|why is it important to create a professional presence on freelancing platforms?|to attract potential clients or employers||to buy products online||to play games with friends||to watch educational videos": {
+    "ans": "To attract potential clients or employers"
+  },
+  "mcq2|analyze the following css rule: h1#heading { color: cyan; }. what does this rule do?|it sets the background color of elements to cyan.||it sets the color of all elements to cyan.||it sets the color of all elements with id \"heading\" to cyan.||it sets the color of elements with id \"heading\" to cyan.": {
+    "ans": "It sets the color of all elements with id \"heading\" to cyan."
+  },
+  "mcq2|explain how the 'border' and 'margin' properties differ in the css box model.|border and margin are the same and both surround the content.||border is inside the margin and surrounds the content and padding, while margin is outside the border and separates the element from others.||border is outside the margin and separates the element from others, while margin surrounds the content and padding.||border sets the background color, while margin sets the foreground color.": {
+    "ans": "Border is inside the margin and surrounds the content and padding, while margin is outside the border and separates the element from others."
+  },
+  "mcq2|given the following css rule: * { color: hotpink; background-color: #eee; border: 1px solid blue; }, what will happen to the elements on the page?|every element will have hotpink text, #eee background, and a blue border.||only elements with a specific class will have the style applied.||only paragraph elements will have the style applied.||only the first element will have the style applied.": {
+    "ans": "Every element will have hotpink text, #eee background, and a blue border."
+  },
+  "mcq2|if you want to set all font properties in one css declaration, which property should you use?|font||font-family||font-size||font-style": {
+    "ans": "font"
+  },
+  "mcq2|which combination of css properties would you use to set the top border’s width, style, and color?|border-bottom-width, border-bottom-style, border-bottom-color||border-right-width, border-right-style, border-right-color||border-top-width, border-top-style, border-top-color||border-width, border-style, border-color": {
+    "ans": "border-top-width, border-top-style, border-top-color"
+  },
+  "mcq2|which css property would you use to control whether an element is displayed as a block, inline, or inline-block?|display||position||size||visibility": {
+    "ans": "display"
+  },
+  "mcq2|which of the following best describes the main purpose of cascading style sheets (css) in web development?|to control the appearance and layout of web pages||to create interactive elements on web pages||to provide the structure of web pages||to store data for web applications": {
+    "ans": "To control the appearance and layout of web pages"
+  },
+  "mcq2|which of the following best describes the role of a css selector?|it adds comments to the css code.||it determines which html element(s) the style will apply to.||it links an external css file to an html document.||it specifies the value for a css property.": {
+    "ans": "It determines which HTML element(s) the style will apply to."
+  },
+  "mcq2|which of the following is not a valid way to apply css to an html document?|embedded/internal css using a||external css using a tag to a separate css file.||inline css using the style attribute within an html tag.||using a tag": {
+    "ans": "Using a tag"
+  },
+  "mcq2|you need to set all the left border properties in one declaration. which property should you use?|border||border-bottom||border-color||border-left": {
+    "ans": "border-left"
+  },
+  "mcq2|when evaluating digital tools, which factor ensures that a tool can grow with an organization?|accessibility||functionality||scalability||security": {
+    "ans": "Scalability"
   }
 }
