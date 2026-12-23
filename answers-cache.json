@@ -461,5 +461,35 @@
   },
   "mcq2|what is the primary use of spreadsheet software?|creating slideshows||editing images||managing data and performing calculations||writing essays": {
     "ans": "Managing data and performing calculations"
+  },
+  "mcq2|which powerpoint feature adds movement between slides?|animation||effect option||layout||transition": {
+    "ans": "Transition"
+  },
+  "mcq2|which storage device is fastest for data access?|dvd||floppy disk||hdd||ssd": {
+    "ans": "SSD"
+  },
+  "mcq2|which shortcut opens windows settings?|alt + f4||ctrl + s||ctrl + shift + esc||windows + i": {
+    "ans": "Windows + I"
+  },
+  "mcq2|what is the function of the save as command?|deletes the document||exits the program||prints the document||saves the file under a new name or location": {
+    "ans": "Saves the file under a new name or location"
+  },
+  "mcq2|which of the following is not a type of software?|application software||electrical software||system software||utility software": {
+    "ans": "Electrical software"
+  },
+  "mcq2|why is productivity software important in the workplace?|it allows users to create, manage, and share professional documents efficiently||it only entertains users||it removes the need for digital devices||it replaces all communication tools": {
+    "ans": "It allows users to create, manage, and share professional documents efficiently"
+  },
+  "mcq2|which of these is an example of organizing file by category?|2025_projects||class9_science||january, february, march||photos, music, documents, videos": {
+    "ans": "Photos, Music, Documents, Videos"
+  },
+  "mcq2|what happens when you click on a column header (e.g., name, date) in file explorer?|files are renamed automatically||files are sorted by that attribute||the file is deleted||the file is opened": {
+    "ans": "Files are sorted by that attribute"
+  },
+  "mcq2|which sort option would you use to arrange files from smallest to largest size?|sort by date||sort by name||sort by size||sort by type": {
+    "ans": "Sort by Size"
+  },
+  "mcq2|which special character is allowed in file names in most operating systems?|*||/||:||_": {
+    "ans": "_"
   }
 }
