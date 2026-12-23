@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T18:43:04.375Z",
+  "updatedAt": "2026-12-23T18:43:05.891Z",
   "running": true,
   "currentStudent": "motta_sec1019_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -13,11 +13,10 @@
     "4"
   ],
   "totalStudents": 3,
-  "completedStudents": 2,
+  "completedStudents": 3,
   "cacheSize": 1476,
   "gitWarnings": [],
   "logs": [
-    "[18:24:01] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[18:24:05] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[18:24:09] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[18:24:12] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
@@ -266,7 +265,8 @@
     "[18:42:54] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[18:42:56] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[18:43:00] Submitted quiz: Final Assessment Quiz",
-    "[18:43:04] [Course 4] Certificate is OPEN!"
+    "[18:43:04] [Course 4] Certificate is OPEN!",
+    "[18:43:05] [OK] Pushed progress to main (motta_sec1019_@gmail.com-c4)"
   ],
   "results": [
     {
@@ -306,6 +306,27 @@
       "skipped": 0,
       "certs": {
         "2": "LOCKED",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "error": ""
+    },
+    {
+      "student": "motta_sec1019_@gmail.com",
+      "ok": true,
+      "durationSec": 8370,
+      "notesDone": 687,
+      "quizzesDone": 128,
+      "questionsAnswered": 2037,
+      "cacheHits": 1574,
+      "apiCalls": 0,
+      "ollamaCalls": 463,
+      "lastEngine": "OLLAMA (qwen2.5:1.5b)",
+      "fallbackGuesses": 0,
+      "unsupported": 7,
+      "skipped": 0,
+      "certs": {
+        "2": "OPEN",
         "3": "OPEN",
         "4": "OPEN"
       },
