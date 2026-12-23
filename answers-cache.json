@@ -2003,5 +2003,41 @@
   },
   "mcq2|which of the following tools can be used to merge text, images, audio, and video into one product?|adobe reader||canva or powerpoint||excel||notepad": {
     "ans": "Canva or PowerPoint"
+  },
+  "mcq2|which statement is true about publishing digital content?|it prepares your work for sharing in a usable format||it’s only necessary if you’re selling your work||it’s the same as integrating content||once published, you can never edit it again": {
+    "ans": "Once published, you can never edit it again"
+  },
+  "mcq2|why should digital content be evaluated for relevance and accuracy before integration?|to ensure correctness and appropriateness of materials||to make the file smaller||to make the project more colorful||to save time during editing": {
+    "ans": "To ensure correctness and appropriateness of materials"
+  },
+  "mcq2|what does copyright protect?|facts and numbers.||ideas||names and slogans only||original works of expression": {
+    "ans": "Facts and numbers."
+  },
+  "mcq2|what is the main purpose of a license?|to allow others to use a work under certain conditions||to delete old content||to hide ownership of a work||to increase file size": {
+    "ans": "To allow others to use a work under certain conditions"
+  },
+  "mcq2|what should content creators always do before publishing digital content?|avoid using tables or graphs||check the source and verify the facts||copy data from online sources||use as much data as possible": {
+    "ans": "Check the source and verify the facts"
+  },
+  "mcq2|what turns raw data into facts?|adding images and videos||collecting it from the internet||making it visually attractive||processing and verifying the data": {
+    "ans": "Processing and verifying the data"
+  },
+  "mcq2|when using data in digital content, which of the following is a best practice?|copying data without checking accuracy||ignoring data sources||presenting verified data clearly with proper context||relying on opinions rather than facts": {
+    "ans": "Presenting verified data clearly with proper context"
+  },
+  "mcq2|which creative commons license allows use only for non-commercial purposes?|cc by||cc by-nc||cc by-nd||cc by-sa": {
+    "ans": "CC BY-NC"
+  },
+  "mcq2|which of the following is an example of raw data?|a bar graph showing students’ scores||a paragraph analyzing students’ performance||a table listing names, ages, cities, and scores||“saba scored the highest with 90 points.”": {
+    "ans": "A table listing names, ages, cities, and scores"
+  },
+  "mcq2|which of the following is free for anyone to use?|a copyrighted image||an original infographic||facts and raw data||the creative design of a report": {
+    "ans": "Facts and raw data"
+  },
+  "mcq2|which of the following statements about raw data is true?|it already provides insights||it is always copyrighted||it must be processed to become meaningful||it tells a complete story": {
+    "ans": "It tells a complete story"
+  },
+  "mcq2|why is verifying data important in digital content creation?|to earn copyright protection||to improve computer performance||to make content look attractive||to prevent misinformation and maintain credibility": {
+    "ans": "To earn copyright protection"
   }
 }
