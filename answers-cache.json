@@ -3298,5 +3298,68 @@
   },
   "mcq2|a freelancer wants to work on both short-term tasks and long-term contracts, and prefers a uk-based platform. which platform should they choose and why?|fiverr, because it is easy to start and has strong focus on creative services.||freelancer, because it allows bidding on projects.||peopleperhour, because it offers the option to work on both short-term and long-term contracts and is uk-based.||upwork, because it is one of the largest professional platforms.": {
     "ans": "PeoplePerHour, because it offers the option to work on both short-term and long-term contracts and is UK-based."
+  },
+  "mcq2|a teacher wants to create a portfolio that includes teaching philosophy, sample lesson plans, and multimedia resources. which platform is recommended for this purpose?|canva||google sites||squarespace||wix": {
+    "ans": "Google Sites"
+  },
+  "mcq2|given the example introduction: hi, i m beza tesfaye, an instructional designer with a passion for inclusive digital learning. i specialize in creating accessible online courses that empower diverse learners. my goal is to leverage technology and education to expand opportunities for students in ethiopia and beyond. , which element is most important for showing your unique identity?|including only contact information.||listing only technical skills.||personal passions and career goals.||providing only project outcomes.": {
+    "ans": "Personal passions and career goals."
+  },
+  "mcq2|how can you make the \"skills / services\" section of your portfolio easy to scan?|avoid listing any skills.||include only one skill.||use icons or bullet points.||write long paragraphs.": {
+    "ans": "Use icons or bullet points."
+  },
+  "mcq2|if a freelancer has a highly in-demand skill, what is a likely outcome?|their skill will not matter||they can charge higher rates||they will earn less money||they will have fewer opportunities": {
+    "ans": "They can charge higher rates"
+  },
+  "mcq2|strategic thinking: if you are an advanced expert in software development, which platform could open doors to high-paying global clients, and why might this be the best choice for you?|fiverr, because it is ideal for beginners and offers easy entry.||peopleperhour, because it has a larger client pool than toptal.||toptal, because it provides access to top-tier clients and is designed for highly experienced professionals.||upwork, because it does not require any screening process.": {
+    "ans": "Toptal, because it provides access to top-tier clients and is designed for highly experienced professionals."
+  },
+  "mcq2|strategically, why is digital entrepreneurship considered to offer endless opportunities for individuals?|it allows individuals to leverage their skills, creativity, and digital tools to reach global audiences||it is limited to traditional office environments||it only benefits large corporations||it restricts creativity and skill development": {
+    "ans": "It allows individuals to leverage their skills, creativity, and digital tools to reach global audiences"
+  },
+  "mcq2|what is a digital portfolio?|a business card||a physical portfolio||a printed cv||an online collection of work": {
+    "ans": "An online collection of work"
+  },
+  "mcq2|what is a key advantage of mobile money systems like telebirr?|enables digital transactions, bill payments, and transfers without needing a bank account.||is less safe than carrying cash.||only works for international payments.||requires a bank account for every transaction.": {
+    "ans": "Enables digital transactions, bill payments, and transfers without needing a bank account."
+  },
+  "mcq2|what is a key advantage of using wix for building a digital portfolio?|it integrates with google drive for easy updates.||it is best for a long-term professional website.||it is best for simple, free, and collaborative portfolios.||it is best for visual storytelling and quick setup.": {
+    "ans": "It is best for a long-term professional website."
+  },
+  "mcq2|what is one key advantage of a digital portfolio over a printed cv?|it cannot be viewed by employers.||it is dynamic, easy to update, and accessible worldwide.||it is less professional.||it is more expensive to create.": {
+    "ans": "It is less professional."
+  },
+  "mcq2|when creating a gig title on fiverr, which format should you use?|\"best services available here.\"||\"contact me for more information.\"||\"hire me for your business.\"||\"i will [do this] for [client need].\"": {
+    "ans": "\"Hire me for your business.\""
+  },
+  "mcq2|which combination of payment systems and security practices is most suitable for an ethiopian freelancer to receive payments from international clients?|use an unsecured payment system and avoid linking to a bank account.||use only cash transactions and share your card number with clients.||use payoneer for global payments, link it to a secure bank account, enable 2fa, and keep financial details private.||use telebirr without any security measures.": {
+    "ans": "Use Payoneer for global payments, link it to a secure bank account, enable 2FA, and keep financial details private."
+  },
+  "mcq2|which feature of the gig economy allows freelancers to decide when, where, and how much they want to work?|competitive entry||flexibility||global reach||skill verification": {
+    "ans": "Flexibility"
+  },
+  "mcq2|which of the following factors increases a freelancer's chances of getting projects?|avoiding communication with clients||building a strong portfolio and client reviews||ignoring client feedback||limiting skills to only one area": {
+    "ans": "Building a strong portfolio and client reviews"
+  },
+  "mcq2|which of the following is not a reason why digital portfolios matter for freelancers?|builds credibility by demonstrating real results and testimonials.||makes you stand out in competitive platforms.||provides a space to highlight lesson plans.||showcases projects and services to attract new clients.": {
+    "ans": "Provides a space to highlight lesson plans."
+  },
+  "mcq2|which of the following is not a type of digital product mentioned in the material?|clothing||e-books||online courses||templates": {
+    "ans": "Clothing"
+  },
+  "mcq2|which of the following is not listed as a commonly used tool for building a digital portfolio in the material?|canva||google sites||linkedin||wix": {
+    "ans": "Canva"
+  },
+  "mcq2|which of the following is the correct first step to sign up as a freelancer on fiverr?|go to www.fiverr.com and choose \"buyer account\"||go to www.fiverr.com and choose \"seller account\"||go to www.fiverr.com and immediately create a gig||go to www.fiverr.com and upload your portfolio": {
+    "ans": "Go to www.fiverr.com and choose \"Buyer Account\""
+  },
+  "mcq2|which of the following outlines the correct steps for a freelancer to receive payments through payoneer and explains how it supports secure international transactions?|connect platforms, receive payments in cash, no online transfer; not secure for international transactions.||sign up, connect platforms, clients pay, payoneer transfers money, optionally order mastercard; ensures secure transfer from client to local bank.||sign up, connect platforms, receive payments via email, withdraw funds; does not support international transactions.||sign up, receive cash directly, no platform connection, no bank transfer; supports only local transactions.": {
+    "ans": "Sign up, connect platforms, clients pay, Payoneer transfers money, optionally order Mastercard; ensures secure transfer from client to local bank."
+  },
+  "mcq2|which payment method is most suitable for international clients in a tutoring business?|cbe birr||paypal||sponsored posts||telebirr": {
+    "ans": "Telebirr"
+  },
+  "mcq2|which platform is best for visual storytelling and quick setup when building a digital portfolio?|canva||google sites||wix||wordpress": {
+    "ans": "Canva"
   }
 }
