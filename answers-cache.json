@@ -4803,5 +4803,26 @@
   },
   "mcq2|you have a for loop: for ($i = 1; $i <= 5; $i++). inside, you have if ($i == 3) break;. what numbers are printed?|1, 2||1, 2, 3||1, 2, 3, 4, 5||1, 2, 4, 5": {
     "ans": "1, 2"
+  },
+  "mcq2|you want to add a \"contact us\" page with a form that sends an email. instead of coding php, you want a quick, non-coding solution. which wordpress approach is best?|create a custom pchapter three finalost type for contacts.||install a plugin like contact form 7 or wpforms, then add the shortcode to the page.||use the built-in wordpress email widget.||write a custom php script and include it in the page template.": {
+    "ans": "Install a plugin like Contact Form 7 or WPForms, then add the shortcode to the page."
+  },
+  "mcq2|you install xampp and save a php file test.php in c:\\xampp\\htdocs\\mysite\\. you open http://localhost/test.php in your browser, but the browser displays the raw php code instead of executing it. what is the most likely cause?|apache is not running or the file is not inside htdocs.||php is not installed.||the file contains html tags.||the file extension should be .html.": {
+    "ans": "Apache is not running or the file is not inside htdocs."
+  },
+  "mcq2|you have a products table with columns id, name, price. you run delete from products; without a where clause. what happens?|all rows are deleted, but the table structure remains.||an error occurs because where is mandatory.||only the first product is deleted.||the entire table is dropped.": {
+    "ans": "All rows are deleted, but the table structure remains."
+  },
+  "mcq2|a team cannot see updated files in a shared cloud folder. what is the likely issue?|broken keyboard||cloud synchronization failure||monitor issue||printer error": {
+    "ans": "Cloud synchronization failure"
+  },
+  "mcq2|a programmer uses map(int, input().split()). what is the purpose?|convert inputs to integers||remove duplicates||sort data||store strings": {
+    "ans": "Convert inputs to integers"
+  },
+  "mcq2|what does len() do?|adds values||counts elements||removes data||sorts data": {
+    "ans": "Counts elements"
+  },
+  "mcq2|what is numpy mainly used for?|file storage||networking||numerical computation||web design": {
+    "ans": "Numerical computation"
   }
 }
