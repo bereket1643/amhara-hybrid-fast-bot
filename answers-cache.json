@@ -835,5 +835,38 @@
   },
   "mcq2|“anyone with the link” means ________.|anyone who receives the link can access the file||only you can open it||the file cannot be shared||the file is locked": {
     "ans": "Anyone who receives the link can access the file"
+  },
+  "mcq2|which platform is most suitable for structured online classes with video, screen sharing, and breakout rooms?|instagram||tiktok||whatsapp||zoom or google meet": {
+    "ans": "Zoom or Google Meet"
+  },
+  "mcq2|which of the following is a safe digital practice?|adjusting privacy settings||clicking unknown links||downloading files from strangers||sharing passwords": {
+    "ans": "Adjusting privacy settings"
+  },
+  "mcq2|a good reason to choose email is because it ______.|cannot send attachments||creates a record of communication||sends only short messages||works without internet": {
+    "ans": "Cannot send attachments"
+  },
+  "mcq2|which file-sharing method allows multiple people to edit the same document in real time?|cloud storage||paper copy||screenshot||usb drive": {
+    "ans": "Paper copy"
+  },
+  "mcq2|when a file is too large to attach, the best solution is to ________.|delete the email||quit sending||restart the device||upload to google drive and share link": {
+    "ans": "Upload to Google Drive and share link"
+  },
+  "mcq2|before joining a video call, you must allow access to ________.|bluetooth||calendar only||camera and microphone||music player": {
+    "ans": "Camera and microphone"
+  },
+  "mcq2|screen sharing is useful when ________.|you want to print a document||you want to send a pdf||you want to show your screen live in a meeting||you want to upload to youtube": {
+    "ans": "You want to show your screen live in a meeting"
+  },
+  "mcq2|a respectful email should include ________.|a clear subject, polite message, and proper closing||all caps||insults||no greeting": {
+    "ans": "A clear subject, polite message, and proper closing"
+  },
+  "mcq2|cloud documents are helpful because they ________.|allow real-time collaboration||can only be used offline||cannot be shared||delete automatically": {
+    "ans": "Allow real-time collaboration"
+  },
+  "mcq2|one way to prevent cyberbullying is to ________.|delete your account permanently||engage with harmful comments||ignore harmful messages + use privacy settings||reply aggressively": {
+    "ans": "Ignore harmful messages + use privacy settings"
+  },
+  "mcq2|what is the first thing to consider before posting online?|how fast you can type||what device you use||your battery level||your emotions": {
+    "ans": "How fast you can type"
   }
 }
