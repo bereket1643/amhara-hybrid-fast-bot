@@ -2676,5 +2676,35 @@
   },
   "mcq2|a programmer is asked to develop a system to calculate student grades. they first break the task into smaller parts: input marks, calculate average, assign grade, and display results. which problem-solving technique are they using?|debugging||decomposition||pattern recognition||simulation": {
     "ans": "Simulation"
+  },
+  "mcq2|which command allows you to add or modify chart elements like titles or data labels?|add chart element||change chart type||chart style||quick layout": {
+    "ans": "Add Chart Element"
+  },
+  "mcq2|which excel tab contains the command to insert a new chart?|data||home||insert||view": {
+    "ans": "Insert"
+  },
+  "mcq2|which of the following statements about excel charts is true?|charts can only display numerical data||charts cannot be moved or resized||once inserted, charts cannot be modified||you can change the chart type after inserting it": {
+    "ans": "Once inserted, charts cannot be modified"
+  },
+  "mcq2|which option in the chart design tab lets you change the chart type (e.g., from column to line)?|add chart element||change chart type||quick layout||switch row/column": {
+    "ans": "Change Chart Type"
+  },
+  "mcq2|which step should you perform first when creating a chart in excel?|choose a chart layout||insert chart elements||select the chart style||select the data range to visualize": {
+    "ans": "Choose a chart layout"
+  },
+  "mcq2|disabling macros from untrusted sources helps prevent potential malware or data breaches.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|enabling multi-factor authentication (mfa) for your account helps to:|add an extra layer of security for account access||automatically remove personal information||share files with anyone||track document versions": {
+    "ans": "Add an extra layer of security for account access"
+  },
+  "mcq2|ignoring privacy settings does not pose any risk to your personal or work-related data.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|password-protecting files ensures that only users with the correct password can open or modify the document.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what does removing document properties and personal information do?|automatically encrypts the file||creates multiple copies||deletes the document||prevents unauthorized access by hiding author details and metadata": {
+    "ans": "Prevents unauthorized access by hiding author details and metadata"
   }
 }
