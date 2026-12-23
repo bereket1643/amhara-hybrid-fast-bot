@@ -491,5 +491,44 @@
   },
   "mcq2|which special character is allowed in file names in most operating systems?|*||/||:||_": {
     "ans": "_"
+  },
+  "mcq2|which file name follows the version control principle?|project_final.docx||project_last.docx||project_updated.docx||project_v2.docx": {
+    "ans": "Project_V2.docx"
+  },
+  "mcq2|what is the quickest way to find a file by name in file explorer?|rename all the files||restart the computer||scroll through every folder manually||search in the folder’s search bar": {
+    "ans": "Search in the folder’s search bar"
+  },
+  "mcq2|which column headers can be used for sorting in file explorer?|brand, color, weight, size||date created, folder name only||name, date modified, type, size||title, font, format, size": {
+    "ans": "Name, Date modified, Type, Size"
+  },
+  "mcq2|what tool in windows helps you find a file by name or type?|paint||recycle bin||search bar in file explorer||task manager": {
+    "ans": "Search bar in File Explorer"
+  },
+  "mcq2|which of the following is a good example of a clear and consistent file name?|doc1.docx||finalupdatedfile.doc||grade9_scienceproject_report.docx||my file version 2.docx": {
+    "ans": "doc1.docx"
+  },
+  "mcq2|which of the following helps with organizing files?|keeping duplicate files everywhere||naming folders based on subject or date||saving everything in downloads||using random file names": {
+    "ans": "Naming folders based on subject or date"
+  },
+  "mcq2|transferring a file from your computer to a usb drive is an example of:|cloud syncing||downloading||file backup||formatting": {
+    "ans": "Cloud syncing"
+  },
+  "mcq2|which action could cause permanent data loss if done incorrectly?|copying files||formatting a storage device||renaming files||uploading to cloud": {
+    "ans": "Formatting a storage device"
+  },
+  "mcq2|which device is commonly used for offline file backup?|bluetooth||cloud storage||dvd||usb": {
+    "ans": "USB"
+  },
+  "mcq2|which location should you check first when a file is accidentally deleted on windows?|control panel||downloads folder||my documents||recycle bin": {
+    "ans": "Recycle Bin"
+  },
+  "mcq2|which of the following is a reason to transfer files?|to clean the computer||to destroy data||to rename files||to share files or move them between devices": {
+    "ans": "To share files or move them between devices"
+  },
+  "mcq2|which of the following is not a backup method?|cloud storage||external hard drive||restarting the computer||usb flash drive": {
+    "ans": "Restarting the computer"
+  },
+  "mcq2|if you delete a file permanently using shift + delete, how can you restore it?|by renaming it||from recent documents||from the recycle bin||using a backup copy or recovery tool": {
+    "ans": "From the Recycle Bin"
   }
 }
