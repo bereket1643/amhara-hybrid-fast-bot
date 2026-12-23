@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T20:46:23.769Z",
-  "updatedAt": "2026-12-23T21:47:25.734Z",
+  "updatedAt": "2026-12-23T21:47:45.997Z",
   "running": true,
   "currentStudent": "motta_sec501_@gmail.com",
   "currentStep": "Course 3 (GEMINI)...",
@@ -17,8 +17,6 @@
   "cacheSize": 1553,
   "gitWarnings": [],
   "logs": [
-    "[21:33:28] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[21:33:28] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[21:33:28] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[21:33:28] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[21:33:28] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
@@ -266,7 +264,9 @@
     "[21:46:37] [Course 3] R1 Pass 7: 1 note(s) (x8)...",
     "[21:46:38] [Course 3] Quiz: Module 2 - Session 3 Self-check Quiz",
     "[21:47:13] Submitted quiz: Module 2 - Session 3 Self-check Quiz",
-    "[21:47:16] [Course 3] Quiz: Module 3 -Session 1 Self-check Quiz"
+    "[21:47:16] [Course 3] Quiz: Module 3 -Session 1 Self-check Quiz",
+    "[21:47:45] Submitted quiz: Module 3 -Session 1 Self-check Quiz",
+    "[21:47:45] [Course 3] Certificate is OPEN!"
   ],
   "results": []
 }
