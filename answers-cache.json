@@ -4354,5 +4354,14 @@
   },
   "mcq2|what type of chart is most appropriate for showing the distribution of a single numerical variable, such as age?|bar chart||histogram||line chart||scatter plot": {
     "ans": "Bar chart"
+  },
+  "mcq2|standardization transforms data to what characteristics?|all values positive||max value of 1||mean = 0 and standard deviation = 1||only integer values": {
+    "ans": "All values positive"
+  },
+  "mcq2|which technique scales data to the range of 0 to 1?|label encoding||normalization (min-max scaling)||standardization (z-score)||transformation": {
+    "ans": "Normalization (Min-Max Scaling)"
+  },
+  "mcq2|which library is mainly used for data manipulation and analysis in python?|matplotlib||openpyxl||pandas||requests": {
+    "ans": "Pandas"
   }
 }
