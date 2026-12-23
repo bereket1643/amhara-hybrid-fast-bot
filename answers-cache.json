@@ -4785,5 +4785,23 @@
   },
   "mcq2|which principle is essential for effective troubleshooting?|focus on symptoms without analysis||ignoring documentation for faster fixes||systematic problem-solving and documenting solutions||trial and error only": {
     "ans": "Systematic problem-solving and documenting solutions"
+  },
+  "mcq2|a user forgets to log out from a banking app on a shared computer. what is the potential consequence?|faster access next time||improved security||reduced risk||unauthorized access by other users": {
+    "ans": "Unauthorized access by other users"
+  },
+  "mcq2|a digital entrepreneur in ethiopia wants to use paypal for receiving payments from international clients. considering the limitations mentioned, what strategic actions should they take to ensure secure and convenient transactions? provide evidence and reasoning for your answer.|avoid digital payment systems altogether and rely on cash payments.||ignore the limitations and proceed with paypal for all transactions.||research alternative payment systems that offer full functionality in ethiopia and use paypal only where possible.||use paypal exclusively for local transactions.": {
+    "ans": "Research alternative payment systems that offer full functionality in Ethiopia and use PayPal only where possible."
+  },
+  "mcq2|suppose you are advising a friend who wants to quickly set up a visually appealing portfolio for a storytelling project. which platform would you recommend and what reasoning supports your choice?|canva, because it is best for visual storytelling and quick setup.||google sites, because it is best for simple, free, and collaborative portfolios.||wix, because it is best for a long-term professional website.||wix, because it offers customizable templates for personal websites.": {
+    "ans": "Canva, because it is best for visual storytelling and quick setup."
+  },
+  "mcq2|you are tasked with creating a simple online business plan for a new digital service. what are the key components you should include to ensure the plan is organized and testable?|a description of the service, target audience, monetization strategy, and a plan for secure transactions.||a focus on offline marketing strategies.||a random selection of digital tools.||only a list of services and a logo.": {
+    "ans": "A description of the service, target audience, monetization strategy, and a plan for secure transactions."
+  },
+  "mcq2|you are building a small business website. the owner wants a \"team\" section where each member's photo, name, and role appear side-by-side in a grid. you decide to use html tables. however, the owner later wants the layout to be responsive (stack vertically on mobile). what is the best approach?|convert the table into a csv file and link it.||keep the table but add style=\"overflow-x:auto;\" to make it scrollable.||replace the table with <div> containers and css grid or flexbox.||use nested tables for each team member.": {
+    "ans": "Replace the table with <div> containers and CSS Grid or Flexbox."
+  },
+  "mcq2|you have a for loop: for ($i = 1; $i <= 5; $i++). inside, you have if ($i == 3) break;. what numbers are printed?|1, 2||1, 2, 3||1, 2, 3, 4, 5||1, 2, 4, 5": {
+    "ans": "1, 2"
   }
 }
