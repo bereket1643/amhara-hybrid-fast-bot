@@ -1408,5 +1408,14 @@
   },
   "mcq2|what step should be taken after identifying a problem during troubleshooting?|apply a possible solution||delete all files||disconnect the power||ignore it": {
     "ans": "Apply a possible solution"
+  },
+  "mcq2|you connect to free public wi-fi, what risk exists?|better download||faster speed||free storage||security risk": {
+    "ans": "Free storage"
+  },
+  "mcq2|you are preparing slides and want to add a new slide. what should you click?|add file||insert page||new slide||slide edit": {
+    "ans": "New Slide"
+  },
+  "mcq2|you type full long questions and get poor results, what should you do for next search?|use caps||use keywords||use numbers||use symbols": {
+    "ans": "Use numbers"
   }
 }
