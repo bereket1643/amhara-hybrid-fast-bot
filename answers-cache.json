@@ -1742,5 +1742,47 @@
   },
   "mcq2|what is the main difference between zip and rar formats?|rar files are unopenable||rar has higher compression efficiency but needs special software||zip can’t compress text files||zip requires paid software only": {
     "ans": "RAR has higher compression efficiency but needs special software"
+  },
+  "mcq2|what is the main goal of file compression?|convert files between formats||delete unnecessary files||protect files from viruses||reduce file size for easier storage and transfer": {
+    "ans": "Reduce file size for easier storage and transfer"
+  },
+  "mcq2|what is the major risk of using online converters?|data privacy and security issues||long installation process||poor video quality||slower internet speed": {
+    "ans": "Data privacy and security issues"
+  },
+  "mcq2|when a compressed file is extracted, the original data:|becomes corrupted||is deleted permanently||is restored to its usable form||remains hidden": {
+    "ans": "Is restored to its usable form"
+  },
+  "mcq2|which built-in application can convert word files to pdf?|excel||notepad||paint||word 2013 or later": {
+    "ans": "Word 2013 or later"
+  },
+  "mcq2|which of the following best defines a local area network (lan)?|a mobile hotspot network||a network connecting computers globally||a network within a limited area like a school or office||a type of cloud storage": {
+    "ans": "A network within a limited area like a school or office"
+  },
+  "mcq2|which of the following is a good practice in managing cloud storage?|avoid updating backups regularly||organize files into folders and enable two-factor authentication||share all files publicly||use weak passwords for easy access": {
+    "ans": "Avoid updating backups regularly"
+  },
+  "mcq2|which of the following is a lossy compression example?|7z||gzip||mp3||zip": {
+    "ans": "MP3"
+  },
+  "mcq2|which of the following is an example of file conversion?|changing a word file (.docx) to pdf (.pdf)||compressing a folder into zip||copying a file from c drive to d drive||renaming a file extension manually": {
+    "ans": "Changing a Word file (.docx) to PDF (.pdf)"
+  },
+  "mcq2|which of the following is not a compression format?|7z||docx||rar||zip": {
+    "ans": "DOCX"
+  },
+  "mcq2|which of the following statements about decompression is true?|it deletes unwanted files permanently||it makes files smaller||it renames the file extension||it restores compressed files to their original state": {
+    "ans": "It restores compressed files to their original state"
+  },
+  "mcq2|which of the following statements about file conversion is incorrect?|it always increases file size||it can be done online or offline||it changes the file’s structure||it may affect quality depending on format": {
+    "ans": "It changes the file’s structure"
+  },
+  "mcq2|which of these compression formats is most common on windows systems?|.gz||.iso||.rar||.zip": {
+    "ans": ".rar"
+  },
+  "mcq2|which of these formats supports lossless compression?|jpeg||mp3||mp4||zip": {
+    "ans": "JPEG"
+  },
+  "mcq2|why is file conversion important in digital literacy?|it deletes unused files automatically||it enables compatibility and accessibility across devices||it helps install new software||it increases internet speed": {
+    "ans": "It enables compatibility and accessibility across devices"
   }
 }
