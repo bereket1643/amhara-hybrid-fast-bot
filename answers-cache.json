@@ -2310,5 +2310,74 @@
   },
   "mcq2|updating both software and network devices improves system reliability.|false||true": {
     "ans": "True"
+  },
+  "mcq2|compatibility checks are important before installing new software.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|corrupted system files can prevent the operating system from booting.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|network misconfigurations may prevent devices from connecting to the internet.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|insufficient storage does not affect software performance.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|resetting settings to default can fix misconfigured apps.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|pop-ups or strange apps always indicate hardware failure.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|how can you open a file that is corrupted or in an unsupported format?|delete the file||disable antivirus||restart the router||use file repair tools or compatible software": {
+    "ans": "Use file repair tools or compatible software"
+  },
+  "mcq2|router overheating can cause frequent network disconnections.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|if a wi-fi connection keeps dropping, what is a common solution?|clear browser history||delete all apps||restart the router and device||turn off device completely": {
+    "ans": "Restart the router and device"
+  },
+  "mcq2|printer problems may be caused by missing drivers or incorrect settings.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|blue screen errors are never caused by driver issues.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|network adapter problems can cause connectivity issues.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|an application keeps crashing on a smartphone. what should you try first?|change the wi-fi password||disable all network connections||reinstall the operating system||update or restart the application": {
+    "ans": "Update or restart the application"
+  },
+  "mcq2|updating drivers can resolve blue screen errors caused by incompatibility.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|clearing cache or temporary files can improve app performance.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|frequent software crashes can be caused by corrupted system files.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|checking physical connections is an important first step in troubleshooting.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|reinstalling an application is a recommended troubleshooting step for persistent crashes.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|restarting a device can sometimes resolve temporary software issues.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|limited storage can prevent installation of new apps.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|when a device cannot connect to a network, what is the first step?|check physical connections and cables||contact the isp immediately||reinstall all applications||update the operating system": {
+    "ans": "Update the operating system"
+  },
+  "mcq2|software incompatibility may occur after os updates.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|compatibility issues may cause apps not to function properly.|false||true": {
+    "ans": "True"
   }
 }
