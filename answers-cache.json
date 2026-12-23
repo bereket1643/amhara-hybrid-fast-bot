@@ -1718,5 +1718,29 @@
   },
   "mcq2|you want to delete a file you no longer need. what should you do?|delete it||move it||rename it||save it": {
     "ans": "Save it"
+  },
+  "mcq2|the best way to prevent data loss from hardware failure is to:|avoid connecting to a network||convert all files to pdf||delete unused files||perform regular backups to external or cloud storage": {
+    "ans": "Perform regular backups to external or cloud storage"
+  },
+  "mcq2|the main advantage of using cloud-based file storage is:|files are available anywhere with internet||files are deleted after upload||files can only be viewed offline||files can’t be shared": {
+    "ans": "Files are available anywhere with internet"
+  },
+  "mcq2|the shortcut ctrl + c and ctrl + v helps in:|compressing files||copying and pasting files for backup||deleting files||encrypting data": {
+    "ans": "Copying and pasting files for backup"
+  },
+  "mcq2|the term synchronization in cloud storage means:|compressing data for transport||deleting old versions of files||disconnecting from the internet||matching and updating files across multiple devices automatically": {
+    "ans": "Matching and updating files across multiple devices automatically"
+  },
+  "mcq2|to compress files in windows using built-in features, you should:|change file extensions manually||copy and paste into another folder||delete old files||right-click → send to → compressed (zipped) folder": {
+    "ans": "Right-click → Send to → Compressed (zipped) folder"
+  },
+  "mcq2|what does the term cross-platform compatibility mean?|files are stored locally only||files can be converted without internet||files can be opened on different devices or software systems||files can be viewed only on one device": {
+    "ans": "Files can be opened on different devices or software systems"
+  },
+  "mcq2|what is lossless compression?|compression only for images||compression that loses some data permanently||compression that preserves all original data||compression used only in videos": {
+    "ans": "Compression that preserves all original data"
+  },
+  "mcq2|what is the main difference between zip and rar formats?|rar files are unopenable||rar has higher compression efficiency but needs special software||zip can’t compress text files||zip requires paid software only": {
+    "ans": "RAR has higher compression efficiency but needs special software"
   }
 }
