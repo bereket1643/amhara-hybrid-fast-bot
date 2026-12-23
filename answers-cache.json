@@ -3736,5 +3736,38 @@
   },
   "mcq2|why is understanding the structure of an html document important for web development?|it helps in creating and organizing webpage content effectively||it is not required for building websites||it is only necessary for graphic designers||it is only used for server-side programming": {
     "ans": "It is only necessary for graphic designers"
+  },
+  "mcq2|the “5 whys” technique is primarily used to_______________|analyze security threats||collect system logs||identify the root cause of a problem||monitor network performance": {
+    "ans": "Identify the root cause of a problem"
+  },
+  "mcq2|security threats can include______________|antivirus updates||malware, phishing attacks, and unauthorized access||synchronization failures||task manager monitoring": {
+    "ans": "Malware, phishing attacks, and unauthorized access"
+  },
+  "mcq2|which of the following best describes a symptom in technical problem-solving?|a permanent fix to the system||a security vulnerability||the underlying cause of the problem||the visible sign of an issue": {
+    "ans": "The visible sign of an issue"
+  },
+  "mcq2|troubleshooting should focus on treating symptoms rather than identifying root causes.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what is the main difference between symptoms and root causes?|symptoms are easy to fix; root causes cannot be fixed||symptoms are temporary; root causes are permanent||symptoms occur in hardware; root causes occur in software||symptoms require tools; root causes require user reports": {
+    "ans": "Symptoms are temporary; root causes are permanent"
+  },
+  "mcq2|what is the first step in a structured troubleshooting methodology?|diagnose the root cause||implement the solution||observe and collect data||test multiple solutions": {
+    "ans": "Observe and collect data"
+  },
+  "mcq2|which of the following is an example of a system-level diagnostic tool?|antivirus||nagios||task manager||wireshark": {
+    "ans": "Antivirus"
+  },
+  "mcq2|which of the following is a common transaction error in ussd banking?|automatic internet connection||pin or authentication failure||real-time confirmation messages||unlimited transaction speed": {
+    "ans": "PIN or authentication failure"
+  },
+  "mcq2|sara, owns a small clothing shop in bahir dar.she recently started using telebirr and m-pesa to receive payments from customers. she also uses her awash birr mobile app to check her balance and transfer money to suppliers. to grow her business, she plans to apply for a digital loan using her bank's mobile app. based this scenario, what service is she using to transfer money and check her balance?|crowdfunding||digital lending||digital payments||mobile banking": {
+    "ans": "Digital Payments"
+  },
+  "mcq2|what is the purpose of entering a pin during a ussd transaction?|to check network status||to download transaction history||to select a menu option||to verify the customer’s identity and authenticate the transaction": {
+    "ans": "To verify the customer’s identity and authenticate the transaction"
+  },
+  "mcq2|which of the following is an example of a ussd code for a bank in ethiopia?|*123# for awash bank||*567# for abyssinia bank||*889# for commercial bank of ethiopia (cbe)||*901# for dashen bank": {
+    "ans": "*901# for Dashen Bank"
   }
 }
