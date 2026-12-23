@@ -4713,5 +4713,20 @@
   },
   "mcq2|what does software developers do?|designing, developing, testing, and maintaining software||installing applications only||repairing physical devices||writing only hardware instructions": {
     "ans": "Designing, developing, testing, and maintaining software"
+  },
+  "mcq2|which step involves separating symptoms from actual faults?|diagnosis||implementation||observation||reflection": {
+    "ans": "Diagnosis"
+  },
+  "mcq2|experimenting with new features in familiar tools promotes:|digital creativity||resistance to change||security gaps||workflow delays": {
+    "ans": "Digital creativity"
+  },
+  "mcq2|collaboration platforms like slack or teams are primarily for:|antivirus protection||data backup||hardware monitoring||team communication and coordination": {
+    "ans": "Team communication and coordination"
+  },
+  "mcq2|a delay caused by multiple approval steps is an example of:|cloud issue||collaboration gap||efficiency gap||security gap": {
+    "ans": "Efficiency gap"
+  },
+  "mcq2|digital creativity can improve workflow by _________________.|automating repetitive tasks||avoiding training||removing monitoring||slowing collaboration": {
+    "ans": "Automating repetitive tasks"
   }
 }
