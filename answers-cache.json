@@ -4138,5 +4138,44 @@
   },
   "mcq2|which of the following is used for creating permanent, static content on a wordpress website?|pages||plugins||posts||widgets": {
     "ans": "Pages"
+  },
+  "mcq2|which wordpress feature allows you to change the design and layout of your website?|menus||plugins||posts||themes": {
+    "ans": "Themes"
+  },
+  "mcq2|you have written a new blog entry about your company's recent event. where do you add it?|appearance > menus||media > add new||pages > add new||posts > add new": {
+    "ans": "Posts > Add New"
+  },
+  "mcq2|what is the shape of the following numpy array? import numpy as np arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])print(arr.shape)|(1, 9)||(2, 3)||(3, 2)||(3, 3)": {
+    "ans": "(3, 3)"
+  },
+  "mcq2|a small shop owner uses a mobile wallet to receive payments but does not track transactions regularly. after a month, they notice missing funds. what is the best practice they should have followed?|avoid using digital tools||disable notifications||regularly monitor transaction history and statements||share account access with employees": {
+    "ans": "Regularly monitor transaction history and statements"
+  },
+  "mcq2|a customer wants to add money to their mobile wallet safely. which method is most reliable?|send details via social media||share account credentials||transfer through authorized bank or agent||use unknown third-party links": {
+    "ans": "Share account credentials"
+  },
+  "mcq2|a user sets the same password for all financial apps. what is the main risk?|faster login||if one account is hacked, all accounts are compromised||improved security||reduced storage": {
+    "ans": "If one account is hacked, all accounts are compromised"
+  },
+  "mcq2|a customer uses public wi-fi to log into mobile banking without any protection. which security measure would best reduce risk?|disable password protection||share login details with friends||use a vpn or avoid public wi-fi for transactions||use shorter passwords": {
+    "ans": "Use a VPN or avoid public Wi-Fi for transactions"
+  },
+  "mcq2|a company wants to ensure secure access to its financial systems for employees. which method is most secure?|no password||shared passwords||simple pin only||two-factor authentication (2fa)": {
+    "ans": "Shared passwords"
+  },
+  "mcq2|imagine you are preparing an academic cv for a graduate program application. which of the following strategies would best demonstrate your ability to reason and plan the structure of your cv to highlight your academic strengths?|create sections such as education, academic projects, and coursework, and include research papers relevant to your field.||focus solely on your volunteer work outside of academics.||list only your hobbies and interests.||only list your work experience and ignore academic achievements.": {
+    "ans": "Create sections such as Education, Academic Projects, and Coursework, and include research papers relevant to your field."
+  },
+  "mcq2|when evaluating the design of a portfolio, what strategic approach should you take to ensure it meets professional standards and is accessible to a wide audience?|check if the layout is visually appealing, professional, easy to read, and if fonts, colors, and spacing are consistent and accessible.||focus only on the content and ignore the visual aspects.||only check for spelling and grammar errors.||use as many fonts and colors as possible to make it stand out.": {
+    "ans": "Check if the layout is visually appealing, professional, easy to read, and if fonts, colors, and spacing are consistent and accessible."
+  },
+  "mcq2|you are tasked with customizing a freelance resume for a client who has experience in web design and digital training. which approach would best showcase their skills and services in a way that requires strategic thinking and planning?|focus on unrelated part-time jobs.||highlight practical, creative, and client-oriented skills, include design and coding projects, and provide clear examples of services offered.||list only their educational background.||only mention awards and scholarships.": {
+    "ans": "Highlight practical, creative, and client-oriented skills, include design and coding projects, and provide clear examples of services offered."
+  },
+  "mcq2|when planning the contact information section of your portfolio, what strategic decisions should you make to ensure professionalism and accessibility, and what evidence supports these choices?|only include your phone number and ignore online platforms.||provide a professional email address, links to platforms like linkedin and github, and a contact form for easy communication.||use a casual email address and avoid including professional platform links.||use only a contact form and omit email and platform links.": {
+    "ans": "Provide a professional email address, links to platforms like LinkedIn and GitHub, and a contact form for easy communication."
+  },
+  "mcq2|when exporting a resume as a pdf or sharing a link, what strategic step should you take to ensure the intended recipients can access your document?|double-check that sharing permissions are set to anyone with the link can view.||ignore sharing permissions and send the link immediately.||only print a hard copy and avoid digital sharing.||share the document without reviewing its content.": {
+    "ans": "Double-check that sharing permissions are set to Anyone with the link can view."
   }
 }
