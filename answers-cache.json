@@ -3021,5 +3021,44 @@
   },
   "mcq2|what is the main purpose of network file management?|to access websites more quickly||to install software automatically||to make computers run faster||to organize, store, and protect files across connected devices": {
     "ans": "To organize, store, and protect files across connected devices"
+  },
+  "mcq2|what permission levels can be assigned when sharing a folder on a lan?|admin or guest||open or closed||read or read/write||view or edit": {
+    "ans": "View or Edit"
+  },
+  "mcq2|when managing files in the cloud, which action helps keep storage organized and efficient?|avoiding file version history features.||storing all files in the root directory||uploading files without folders||using clear folder names and regularly deleting unnecessary files": {
+    "ans": "Using clear folder names and regularly deleting unnecessary files"
+  },
+  "mcq2|which of the following best describes file sharing over a local area network (lan)?|allowing devices on the same network to access shared files or folders||storing files in the cloud for public download||transferring files using a usb drive||uploading files to a public website": {
+    "ans": "Allowing devices on the same network to access shared files or folders"
+  },
+  "mcq2|which of these is not an example of a cloud storage provider?|dropbox||file explorer||google drive||microsoft onedrive": {
+    "ans": "File Explorer"
+  },
+  "mcq2|which permission allows someone to edit, view, and delete a shared file in google drive?|commenter||editor||moderator||viewer": {
+    "ans": "Editor"
+  },
+  "mcq2|which type of network is typically used to share files within a home, school, or office?|lan||man||vpn||wan": {
+    "ans": "MAN"
+  },
+  "mcq2|during a zoom meeting, what is the best way to show active listening?|interrupt with your opinion immediately||keep your camera off and type messages in chat||multitask while the other person is speaking||nod occasionally and give short verbal confirmations": {
+    "ans": "Keep your camera off and type messages in chat"
+  },
+  "mcq2|in a virtual meeting, someone from another culture sends a very short reply that seems blunt to you. what should you do first?|ask politely for clarification||assume they are being rude||ignore their message completely||respond with an equally short message": {
+    "ans": "Ask politely for clarification"
+  },
+  "mcq2|which of the following is not a characteristic of asynchronous communication?|flexible timing||immediate real-time feedback||inclusive participation||time for reflection": {
+    "ans": "Time for reflection"
+  },
+  "mcq2|which of the following is not a key principle of effective online communication?|active listening||clarity||respect||speed": {
+    "ans": "Respect"
+  },
+  "mcq2|which of the following tools is commonly used for asynchronous communication?|google docs with comments||microsoft teams chat||phone calls||zoom": {
+    "ans": "Zoom"
+  },
+  "mcq2|which of these is a way to show respect in online communication?|acknowledging others’ contributions||ignoring opposing opinions||interrupting during calls||using all caps for emphasis": {
+    "ans": "Using all caps for emphasis"
+  },
+  "mcq2|which of these is not a tip for maintaining clarity in online communication?|avoid jargon unless everyone understands it||hide your key point in the middle of a long paragraph||start with the most important information||use bullet points for multiple ideas": {
+    "ans": "Start with the most important information"
   }
 }
