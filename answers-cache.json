@@ -4650,5 +4650,20 @@
   },
   "mcq2|which sdlc phase involves gathering detailed requirements?|analysis||deployment||planning||testing": {
     "ans": "Analysis"
+  },
+  "mcq2|which method promotes iterative development with user feedback?|agile||lean||none||waterfall": {
+    "ans": "Agile"
+  },
+  "mcq2|which tool supports code version history and branching?|calculator||clipboard||git||notebook": {
+    "ans": "Git"
+  },
+  "mcq2|which vcs stores all versions on a central server?|centralized||distributed||local||offline": {
+    "ans": "Centralized"
+  },
+  "mcq2|what is the main goal of software development?|to confuse users||to install more hardware||to make computers slower||to meet user needs and business objectives": {
+    "ans": "To meet user needs and business objectives"
+  },
+  "mcq2|the main purpose of algorithm design is to:|create slow programs||delete files||draw pictures||solve problems efficiently": {
+    "ans": "Solve problems efficiently"
   }
 }
