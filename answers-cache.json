@@ -4665,5 +4665,32 @@
   },
   "mcq2|the main purpose of algorithm design is to:|create slow programs||delete files||draw pictures||solve problems efficiently": {
     "ans": "Solve problems efficiently"
+  },
+  "mcq2|a user wants an automatic table of contents based on headings. what is required first?|apply heading styles||insert images||insert page numbers||use mail merge": {
+    "ans": "Use mail merge"
+  },
+  "mcq2|a teacher wants scores above 85 to appear in red automatically. which feature should be used?|conditional formatting||filter||pivot table||sort": {
+    "ans": "Conditional Formatting"
+  },
+  "mcq2|a user renames video.mp4 to video.mp3 without conversion software. what will most likely happen?|file becomes audio successfully||file becomes corrupted or unplayable||file plays faster||file size reduces automatically": {
+    "ans": "File size reduces automatically"
+  },
+  "mcq2|a student in a computer lab is required to upload a file to google drive using a web browser. what is the correct full step to upload files to google drive?|open control panel → change network settings → restart browser → delete file||open file explorer → copy file → paste into desktop → shut down computer||open https://drive.google.com → sign in → click “+ new” → select “file upload” → choose file → click “open” → wait for upload to complete||open paint → create document → print file → turn off computer": {
+    "ans": "Open https://drive.google.com → Sign in → Click “+ New” → Select “File upload” → Choose file → Click “Open” → Wait for upload to complete"
+  },
+  "mcq2|in a computer lab, a student is required to share a folder named “notes” so that other computers on the same lan can access it. which sequence of steps correctly enables file sharing?|open control panel → install printer → open paint → save file → restart computer||open internet browser → download software → delete folder → recreate folder||open task manager → end explorer process → format disk → reboot||system open file explorer → right-click folder → properties → sharing tab → click share → select users → set permission → click share": {
+    "ans": "system Open File Explorer → Right-click folder → Properties → Sharing tab → Click Share → Select users → Set permission → Click Share"
+  },
+  "mcq2|after selecting files, what is the correct next step to compress them?|copy files only||open paint||right-click → delete||right-click → send to → compressed (zipped) folder": {
+    "ans": "Right-click → Send to → Compressed (zipped) folder"
+  },
+  "mcq2|a group of professionals from bahir dar, addis ababa, and hawassa are jointly preparing a digital learning module using shared online tools without meeting physically. what concept does this scenario best describe?|data backup||digital collaboration||file compression||offline communication": {
+    "ans": "Data Backup"
+  },
+  "mcq2|you created a folder in google drive and shared it with your team as “viewer,” then assigned a task in trello and asked a member to edit a file. however, the member is unable to complete the task. what is the root problem in this situation?|internet issue||meeting issue||permission issue||trello issue": {
+    "ans": "Permission issue"
+  },
+  "mcq2|when is the best time to post content for maximum engagement?|anytime without planning||late at night only||when you are busy||when your audience is most active": {
+    "ans": "When your audience is most active"
   }
 }
