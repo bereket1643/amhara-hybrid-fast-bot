@@ -350,5 +350,44 @@
   },
   "mcq2|which of the following steps is not a valid way to open microsoft word 2016?|click start → all programs → microsoft office → word 2016||click start → search word 2016 → click||double-click the word 2016 icon on the desktop||right-click the taskbar and select \"close word\"": {
     "ans": "Right-click the taskbar and select \"Close Word\""
+  },
+  "mcq2|what does excel use to organize data?|cells||folders||paragraphs||slides": {
+    "ans": "Cells"
+  },
+  "mcq2|which of the following steps is not a valid way to open microsoft word 2016?|click start → all programs → microsoft office → word 2016||click start → search word 2016 → click||double-click the word 2016 icon on the desktop||right-click the taskbar and select “close word”": {
+    "ans": "Right-click the taskbar and select “Close Word”"
+  },
+  "mcq2|what formula sums the numbers in cells a1 to a5?|=add(a1:a5)||=count(a1:a5)||=sum(a1:a5)||=total(a1 to a5)": {
+    "ans": "=SUM(A1:A5)"
+  },
+  "mcq2|which of the following tasks can be completed using microsoft excel?|designing a website||editing digital photos||managing numerical data and creating charts||writing essays and stories": {
+    "ans": "Managing numerical data and creating charts"
+  },
+  "mcq2|what is the primary purpose of word processing software?|to browse the internet||to create, edit, and format text-based documents||to design websites||to store and sort data": {
+    "ans": "To create, edit, and format text-based documents"
+  },
+  "mcq2|what is the name of a horizontal group of cells in microsoft excel?|column||page||row||table": {
+    "ans": "Table"
+  },
+  "mcq2|which feature allows you to add effects between powerpoint slides?|animations||charts||page breaks||transitions": {
+    "ans": "Transitions"
+  },
+  "mcq2|which tool in microsoft excel can be used to quickly add up a range of numbers?|autosum||data sort||format painter||merge cells": {
+    "ans": "Data Sort"
+  },
+  "mcq2|what is the name of a horizontal group of cells?|column||page||row||table": {
+    "ans": "Table"
+  },
+  "mcq2|in microsoft word, which shortcut key combination is used to copy selected text?|ctrl + a||ctrl + c||ctrl + v||ctrl + x": {
+    "ans": "Ctrl + V"
+  },
+  "mcq2|in powerpoint, which view allows you to organize and rearrange slides easily?|notes page view||outline view||reading view||slide sorter view": {
+    "ans": "Slide Sorter View"
+  },
+  "mcq2|which command do you use to print your document in microsoft word?|file → print||file → save||home → print||insert → print": {
+    "ans": "Insert → Print"
+  },
+  "mcq2|which microsoft office program is most suitable for preparing visual presentations?|microsoft access||microsoft excel||microsoft powerpoint||microsoft word": {
+    "ans": "Microsoft Access"
   }
 }
