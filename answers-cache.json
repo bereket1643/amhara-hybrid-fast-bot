@@ -2039,5 +2039,20 @@
   },
   "mcq2|why is verifying data important in digital content creation?|to earn copyright protection||to improve computer performance||to make content look attractive||to prevent misinformation and maintain credibility": {
     "ans": "To earn copyright protection"
+  },
+  "mcq2|why should you create folders for different subjects or projects?|to confuse other users .||to find files quickly and stay organized .||to save space on your computer.||to slow down your device .": {
+    "ans": "To find files quickly and stay organized ."
+  },
+  "mcq2|which of the following actions creates a new file?|clicking the start menu.||deleting an old file .||opening the file explorer .||right-clicking and selecting new > text document.": {
+    "ans": "Right-clicking and selecting New > Text Document."
+  },
+  "mcq2|which file type is most likely to be a picture?|.docx.||.jpg.||.pdf.||.txt.": {
+    "ans": ".jpg."
+  },
+  "mcq2|which keyboard shortcut permanently deletes a file?|ctrl + d||ctrl + shift + n||delete||shift + delete": {
+    "ans": "Delete"
+  },
+  "mcq2|how can you quickly identify a file type?|by its extension.||by its size .||by the date modified .||by the folder color.": {
+    "ans": "By its extension."
   }
 }
