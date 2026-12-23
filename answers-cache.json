@@ -1524,5 +1524,50 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|images in digital content are used to:|enhance comprehension and grab attention||increase file size||reduce readability||replace all text": {
+    "ans": "Increase file size"
+  },
+  "mcq2|after creating a publication, the next step is:|close publisher immediately||edit and refine layout||ignore alignment||save as jpg only": {
+    "ans": "Save as JPG only"
+  },
+  "mcq2|which file format is best for sharing and printing a publication?|.docx||.jpg||.pdf||.pub": {
+    "ans": ".pdf"
+  },
+  "mcq2|which of the following is considered interactive media?|blog post||photograph||podcast||quiz or game": {
+    "ans": "Quiz or game"
+  },
+  "mcq2|you can use any online image freely without checking copyright.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what does the cc by license allow?|restrict personal use||sell content without acknowledgment||use and modify content with credit to the creator||use content without credit": {
+    "ans": "Use and modify content with credit to the creator"
+  },
+  "mcq2|which principle improves clarity in digital content?|avoid headings||keep messages short and clear||use different styles on every page||use long paragraphs": {
+    "ans": "Keep messages short and clear"
+  },
+  "mcq2|which wrap text option follows the shape of the image closely?|behind text||square||through||tight": {
+    "ans": "Tight"
+  },
+  "mcq2|which of these is an everyday example of a text-based publication?|audio podcast||digital artwork||flyer for a school event||online video tutorial": {
+    "ans": "Flyer for a school event"
+  },
+  "mcq2|publisher is better than word for creating detailed layout designs.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which file format allows future editing in publisher?|.jpg||.pdf||.png||.pub": {
+    "ans": ".pub"
+  },
+  "mcq2|text-based content includes blogs, social media posts, and emails.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|to rotate an image, you use:|corner handles||green rotation handle||insert tab only||wrap text options": {
+    "ans": "Green rotation handle"
+  },
+  "mcq2|exporting a pdf preserves the layout and allows easy sharing.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what is the main purpose of microsoft publisher?|creating professional-looking publications with text and images||programming||sending emails||writing essays and reports": {
+    "ans": "Creating professional-looking publications with text and images"
   }
 }
