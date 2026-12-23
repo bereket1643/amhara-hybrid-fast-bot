@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T16:22:21.359Z",
+  "updatedAt": "2026-12-23T16:23:05.368Z",
   "running": true,
   "currentStudent": "motta_sec800_@gmail.com",
-  "currentStep": "Course 3 (AI)...",
+  "currentStep": "Course 4 (AI)...",
   "aiPreflightSec": 2.1,
   "courses": [
     "2",
@@ -17,13 +17,6 @@
   "cacheSize": 1013,
   "gitWarnings": [],
   "logs": [
-    "[16:07:08] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[16:07:13] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[16:07:13] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[16:07:13] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[16:07:13] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[16:07:17] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[16:07:20] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[16:07:24] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[16:07:28] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[16:07:31] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
@@ -266,7 +259,14 @@
     "[16:22:13] [Course 3] Quiz: Module 7 - Session 3 Self-check Quiz",
     "[16:22:15] [Course 3] Quiz: Module 7 Knowledge Assessment Quiz",
     "[16:22:17] [Course 3] Quiz: Final Assessment Quiz",
-    "[16:22:21] [Course 3] Certificate is OPEN!"
+    "[16:22:21] [Course 3] Certificate is OPEN!",
+    "[16:22:22] [OK] Pushed progress to main (motta_sec800_@gmail.com-c3)",
+    "[16:22:25] [Course 4] R1 Pass 1: 95 note(s) (x8)...",
+    "[16:23:00] [Course 4] Quiz: M1-Session1 Self Check 1 Quiz",
+    "[16:23:01] [Course 4] Quiz: M1 Session 2 Self Check 1 Quiz",
+    "[16:23:02] [Course 4] Quiz: M1-Session 3 Self Check 1 Quiz",
+    "[16:23:03] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz",
+    "[16:23:04] [Course 4] Quiz: M2-Session 1 Self Check1 Quiz"
   ],
   "results": [
     {
