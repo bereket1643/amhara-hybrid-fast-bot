@@ -4509,5 +4509,23 @@
   },
   "mcq2|what is a key benefit of integrating content before publishing?|avoids formatting||creates a coherent, professional project||makes editing optional||reduces word count": {
     "ans": "Creates a coherent, professional project"
+  },
+  "mcq2|which feature of canva helps enhance an image visually?|file sorting||filters and effects||text formatting||voice recording": {
+    "ans": "Filters and effects"
+  },
+  "mcq2|what is the purpose of adding captions to videos?|to add background music||to ensure accessibility||to make the video longer||to remove audio": {
+    "ans": "To ensure accessibility"
+  },
+  "mcq2|which tool is used to record and edit audio content?|audacity||canva||clipchamp||google docs": {
+    "ans": "Audacity"
+  },
+  "mcq2|which step comes after merging media for final project?|add a filter||choose font style||export and publish||record audio": {
+    "ans": "Export and publish"
+  },
+  "mcq2|what is the primary purpose of text-based digital content?|to decorate a website||to entertain only||to inform or educate||to track user behavior": {
+    "ans": "To inform or educate"
+  },
+  "mcq2|which step ensures proper credit is given to media sources?|attribution and citations||designing layout||exporting||merging media": {
+    "ans": "Attribution and citations"
   }
 }
