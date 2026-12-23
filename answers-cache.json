@@ -55,5 +55,44 @@
   },
   "mcq2|what makes ai different from traditional software?|it can learn and improve from data||it is always faster than humans||it requires no electricity to function||it works only when connected to the internet": {
     "ans": "It is always faster than humans"
+  },
+  "mcq2|which tab in google classroom shows teachers and classmates?|assignments||dashboard||people||stream": {
+    "ans": "People"
+  },
+  "mcq2|how does ai support education?|assigns homework automatically||only grades multiple-choice tests||provides personalized quizzes and feedback||replaces teachers entirely": {
+    "ans": "Provides personalized quizzes and feedback"
+  },
+  "mcq2|how does ai learn?|by analyzing data and recognizing patterns||by being installed on a computer||by following pre-set rules only||by using a calculator": {
+    "ans": "By analyzing data and recognizing patterns"
+  },
+  "mcq2|which is a key step when accessing a specialized web-based tool?|create a backup||log in with a username and password||open excel||open photoshop offline": {
+    "ans": "Log in with a username and password"
+  },
+  "mcq2|what is one reason professionals in different fields rely on digital tools?|to create entertainment content||to perform tasks efficiently and accurately||to play games||to reduce need for teamwork": {
+    "ans": "To perform tasks efficiently and accurately"
+  },
+  "mcq2|how can ai be used in agriculture?|to create music playlists||to design buildings||to monitor crop health using drones||to recommend movies": {
+    "ans": "To design buildings"
+  },
+  "mcq2|which digital tool helps shop owners record sales and check best-selling products?|autocad||google classroom||photoshop||quickbooks or pos systems": {
+    "ans": "QuickBooks or POS systems"
+  },
+  "mcq2|how does ai assist in healthcare?|by cleaning hospital rooms||by cooking meals||by detecting diseases from medical images||by playing music for patients": {
+    "ans": "By detecting diseases from medical images"
+  },
+  "mcq2|how can desktop-based tools like excel help business decision-making?|by delivering online lessons||by editing images and videos||by managing large amounts of data and calculations efficiently||by tracking weather patterns": {
+    "ans": "By tracking weather patterns"
+  },
+  "mcq2|which of the following is a security practice recommended for specialized tools?|disable security features for convenience||save passwords in shared folders||share your password with colleagues||use a strong password with letters, numbers, and symbols": {
+    "ans": "Use a strong password with letters, numbers, and symbols"
+  },
+  "mcq2|which ai tool can assist with grammar and writing improvement?|chatgpt||google maps||google translate||grammarly": {
+    "ans": "ChatGPT"
+  },
+  "mcq2|which specialized tool would help a sales analyst track weekly product sales?|autocad||google classroom||microsoft excel||weather app": {
+    "ans": "Microsoft Excel"
+  },
+  "mcq2|which of these is an example of a desktop-based specialized tool?|google classroom||microsoft excel||moodle||weather apps": {
+    "ans": "Microsoft Excel"
   }
 }
