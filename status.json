@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T20:46:23.769Z",
-  "updatedAt": "2026-12-23T21:29:25.726Z",
+  "updatedAt": "2026-12-23T21:30:25.727Z",
   "running": true,
   "currentStudent": "motta_sec501_@gmail.com",
   "currentStep": "Course 3 (GEMINI)...",
@@ -14,7 +14,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 1484,
+  "cacheSize": 1485,
   "gitWarnings": [],
   "logs": [
     "[20:46:20] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
@@ -241,7 +241,24 @@
     "[21:28:51] [Course 3] R1 Pass 1: 133 note(s) (x8)...",
     "[21:29:04] [Course 3] Quiz: Module1 Session 1 Self-check Quiz",
     "[21:29:19] Submitted quiz: Module1 Session 1 Self-check Quiz",
-    "[21:29:19] [Course 3] Quiz: Module 2 Knowledge Assessment Quiz"
+    "[21:29:19] [Course 3] Quiz: Module 2 Knowledge Assessment Quiz",
+    "[21:30:08] Submitted quiz: Module 2 Knowledge Assessment Quiz",
+    "[21:30:08] [Course 3] Quiz: Module 4 Knowledge Assessment Quiz",
+    "[21:30:10] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[21:30:10] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[21:30:11] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[21:30:11] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[21:30:11] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[21:30:11] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
+    "[21:30:11] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
+    "[21:30:11] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:30:11] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:30:11] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:30:11] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:30:11] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:30:12] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:30:12] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[21:30:12] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or"
   ],
   "results": []
 }
