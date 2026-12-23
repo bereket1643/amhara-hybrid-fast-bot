@@ -4054,5 +4054,44 @@
   },
   "mcq2|what will be the output of the following code: print(type(3.14))?|<class 'double'>||<class 'float'>||<class 'int'>||<class 'str'>": {
     "ans": "<class 'int'>"
+  },
+  "mcq2|a \"foreign key\" is used to establish a connection between which two elements?|a column in one table and the primary key in another table||the database name and the server name||two columns within the same table||two unrelated tables that do not share common data": {
+    "ans": "Two columns within the same table"
+  },
+  "mcq2|according to the text, what is a database primarily described as?|a collection of programming scripts||a set of random text files||a single large spreadsheet file||an organized collection of data that is easily accessed and managed": {
+    "ans": "An organized collection of data that is easily accessed and managed"
+  },
+  "mcq2|in the basic structure of a database, what does a \"row\" (or record) represent?|a collection of related data within a table||a single entry or set of details for one item||a specific attribute of an entity||the overall name of the dataset": {
+    "ans": "A single entry or set of details for one item"
+  },
+  "mcq2|sql stands for:|server-side querying link||standard questioning library||structured query language||system query logic": {
+    "ans": "Structured Query Language"
+  },
+  "mcq2|the sql command `insert into students (name, email, course) values ('sara ali', 'sara@gmail.com', 'php');` is an example of which sql category's function?|data control language (dcl)||data definition language (ddl)||data manipulation language (dml)||data query language (dql)": {
+    "ans": "Data Manipulation Language (DML)"
+  },
+  "mcq2|what is the main purpose of a \"primary key\" in a database table?|to allow records to be empty or null||to link records to a different table||to store non-unique descriptive information||to uniquely identify each record in a table": {
+    "ans": "To uniquely identify each record in a table"
+  },
+  "mcq2|what is the primary function of a database in web development, as mentioned in the introduction?|to design user interfaces||to directly control server hardware||to generate random code snippets||to store and manage application data efficiently": {
+    "ans": "To store and manage application data efficiently"
+  },
+  "mcq2|which of the following is given as an example of a popular open-source dbms often used for web development?|mysql||oracle database||postgresql||sqlite": {
+    "ans": "SQLite"
+  },
+  "mcq2|which of the following is listed as a benefit of using databases in the provided text?|ability to store large amounts of information efficiently||increased complexity in data handling||reduced need for programming||slower data retrieval times": {
+    "ans": "Slower data retrieval times"
+  },
+  "mcq2|which tool is described as a web-based application that allows users to manage mysql databases through a graphical user interface (gui) without writing sql commands manually?|apache||mysql workbench||phpmyadmin||xampp control panel": {
+    "ans": "MySQL Workbench"
+  },
+  "mcq2|what will be the output? def greet(name): return f\"hi {name}\" print(greet(\"sam\"))|greet(\"sam\")||hi||hi name||hi sam": {
+    "ans": "Hi name"
+  },
+  "mcq2|which method is used to read all lines of a file into a list of strings?|getlines()||read()||readline()||readlines()": {
+    "ans": "getlines()"
+  },
+  "mcq2|what is the output of this code? assume a file example.txt contains: hello digital literacy with open(\"example.txt\", \"r\") as file: print(file.read())|error||hello digital literacy||hello world||sample.txt": {
+    "ans": "Hello World"
   }
 }
