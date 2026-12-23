@@ -2745,5 +2745,35 @@
   },
   "mcq2|when an app fails to install or update, one possible cause is:|full battery charge||incorrect wi-fi password||insufficient storage or compatibility issues||missing antivirus": {
     "ans": "Missing antivirus"
+  },
+  "mcq2|which of the following best describes a common cause of “incorrect ip configuration”?|dhcp server error or static ip conflict||expired antivirus software||power failure||weak wi-fi signal": {
+    "ans": "DHCP server error or static IP conflict"
+  },
+  "mcq2|which solution is appropriate when the wi-fi connection says “limited or no internet access”?|check for isp outage or dns configuration error||disable wi-fi password protection||restart the device repeatedly||use airplane mode permanently": {
+    "ans": "Disable Wi-Fi password protection"
+  },
+  "mcq2|charts in excel help primarily to:|convert text to tables||delete unnecessary data||protect the worksheet||simplify and visualize numerical data": {
+    "ans": "Simplify and visualize numerical data"
+  },
+  "mcq2|for screen mirroring between a phone and a smart tv, which feature is commonly used?|bluetooth pairing||cloud sync||hotspot||miracast": {
+    "ans": "Miracast"
+  },
+  "mcq2|how can you insert page numbers in ms word?|home → insert page number||insert → page number||layout → page setup||review → word count": {
+    "ans": "Layout → Page Setup"
+  },
+  "mcq2|the “restrict editing” feature in ms word is used to:|change text to uppercase||change the file format||delete hidden text||prevent others from editing or modifying a document *": {
+    "ans": "Prevent others from editing or modifying a document *"
+  },
+  "mcq2|the formula =max(a1:a5) returns:|the average value||the largest number||the smallest number||the total of all numbers": {
+    "ans": "The average value"
+  },
+  "mcq2|the main advantage of ethernet over wi-fi is:|lower cost||more security and speed||portability||wireless connection": {
+    "ans": "Lower cost"
+  },
+  "mcq2|the shortcut key to make selected text bold is:|ctrl + b||ctrl + i||ctrl + p||ctrl + u": {
+    "ans": "Ctrl + I"
+  },
+  "mcq2|what does the “autofill” feature in excel do?|changes color automatically||copies formulas or values automatically to adjacent cells||deletes empty cells||locks cells": {
+    "ans": "Copies formulas or values automatically to adjacent cells"
   }
 }
