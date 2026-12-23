@@ -4572,5 +4572,29 @@
   },
   "mcq2|phishing is a method of system hardware failure.|false||true": {
     "ans": "False"
+  },
+  "mcq2|a firewall’s main function is to:|block all internet access||filter and control network traffic||increase download speed||manage printer settings": {
+    "ans": "Filter and control network traffic"
+  },
+  "mcq2|file-level privacy means controlling who can access your entire system.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|encryption converts data into a secure unreadable format.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|ip address conflicts can prevent devices from accessing the network.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what is a preventive practice to avoid network and application problems?|avoid using wi-fi entirely||only use one device for everything||regularly update software, clear cache, and maintain storage||turn off the device for one week": {
+    "ans": "Regularly update software, clear cache, and maintain storage"
+  },
+  "mcq2|what should you do if pop-ups or strange apps appear unexpectedly?|disable wi-fi permanently||ignore them||restart device without scanning||run antivirus/antimalware scan and uninstall unknown apps": {
+    "ans": "Run antivirus/antimalware scan and uninstall unknown apps"
+  },
+  "mcq2|application crashes can occur due to outdated versions or insufficient memory.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|updating applications regularly prevents compatibility issues.|false||true": {
+    "ans": "True"
   }
 }
