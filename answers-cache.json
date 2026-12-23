@@ -2136,5 +2136,56 @@
   },
   "mcq2|the advantage of using 7-zip over winrar is that it:|doesn’t support zip files||is open-source and free||reduces image quality||works only online": {
     "ans": "Reduces image quality"
+  },
+  "mcq2|which of the following is a fact derived from raw data?|a blank spreadsheet||a photo of a student||raw numbers only||“saba scored the highest with 90 points.”": {
+    "ans": "A photo of a student"
+  },
+  "mcq2|integrating content reduces the need for planning.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|cc by-nd allows modifications to the original work.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|you must always pay for using images online.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|public domain works can be used freely without permission.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which factor improves engagement of digital content?|avoiding media||clear title, visuals, interactivity||only using text||reducing file size": {
+    "ans": "Avoiding media"
+  },
+  "mcq2|why is it important to check copyright before using digital content?|to avoid legal and ethical issues||to change font||to increase file size||to make content shorter": {
+    "ans": "To avoid legal and ethical issues"
+  },
+  "mcq2|what should you do when in doubt about using someone else’s digital content?|compress the file||create your own original content||remove attribution||use it freely": {
+    "ans": "Compress the file"
+  },
+  "mcq2|which of the following best describes interactive media?|audio podcasts||images with captions||quizzes and simulations||text-based articles": {
+    "ans": "Quizzes and simulations"
+  },
+  "mcq2|which of the following is a key reflection question for content promotion?|did i export the file?||how many fonts did i use?||what resolution did i use?||which platforms worked best for reaching the audience?": {
+    "ans": "Which platforms worked best for reaching the audience?"
+  },
+  "mcq2|what should you always check before publishing content?|audience, purpose, format, copyright||audio format only||font style only||image size only": {
+    "ans": "Audience, purpose, format, copyright"
+  },
+  "mcq2|which factor is important when planning digital content?|file format only||number of pages||only colors and fonts||purpose and target audience": {
+    "ans": "Purpose and target audience"
+  },
+  "mcq2|which of the following is public domain?|cc by-nc image||creative work with copyright||facts and numbers with no copyright||software under proprietary license": {
+    "ans": "Software under proprietary license"
+  },
+  "mcq2|which step ensures your content is usable by people with different abilities?|accessibility||distribution||exporting||publishing": {
+    "ans": "Accessibility"
+  },
+  "mcq2|which digital content principle ensures that your content matches audience interests?|clarity||consistency||engagement||relevance": {
+    "ans": "Relevance"
+  },
+  "mcq2|why is combining text, images, audio, and video effective?|engages multiple senses and enhances understanding||increases file size||makes editing harder||reduces quality": {
+    "ans": "Engages multiple senses and enhances understanding"
+  },
+  "mcq2|why is editing digital content important?|to hide errors from users||to improve clarity, accuracy, and engagement||to make it expensive||to reduce file size": {
+    "ans": "To make it expensive"
   }
 }
