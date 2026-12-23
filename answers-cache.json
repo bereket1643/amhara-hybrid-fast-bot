@@ -1611,5 +1611,8 @@
   },
   "mcq2|digital content is defined as:|any type of information created and shared using a digital device||handwritten documents scanned for storage||only images and text||only videos and music shared online": {
     "ans": "Handwritten documents scanned for storage"
+  },
+  "mcq2|what is the purpose of page guides in publisher?|to add sound||to convert text to video||to delete templates||to help align objects": {
+    "ans": "To help align objects"
   }
 }
