@@ -3937,5 +3937,44 @@
   },
   "mcq2|why might a web developer use comments in their javascript code?|to execute additional code during runtime.||to explain code, making it easier to understand, while being ignored by the browser.||to increase the speed of the webpage.||to prevent the code from being saved.": {
     "ans": "To explain code, making it easier to understand, while being ignored by the browser."
+  },
+  "mcq2|a programmer wants to compare two string values in php. which type of operator should they use?|arithmetic operator||assignment operator||comparison operator||logical operator": {
+    "ans": "Arithmetic operator"
+  },
+  "mcq2|given the code below, what will be the output of the given code? what will be the output? <?php for ($i = 10; $i >0; $i--) { if($i%2==0) { if ($i==8 || $i==6) { continue; } echo ($i . \" \\t\"); } } ?>|1, 2, 3, 4, 5, 6, 7, 8, 9, 10,||10, 4, 2||10, 9, 8, 7, 6, 5, 4, 3, 2, 1,||2, 4, 6, 8, 10": {
+    "ans": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10,"
+  },
+  "mcq2|given the function, what will be the output of the given function code? <?php function array_nums() {$var = array('hale','mahlet','belete','endalew'); $arrayreverse = array_reverse ($var); print_r ( $arrayreverse); } array_nums(); ?>|array ( [0] => endalew [1] => belete [2] => mahlet [3] => hale)||array ( [0] => hale [1] => mahlet [2] => belete [3] => endalew)||array ( endalew, belete, mahlet, hale)||array ( hale, mahlet, belete, endalew)": {
+    "ans": "Array ( [0] => Endalew [1] => Belete [2] => Mahlet [3] => Hale)"
+  },
+  "mcq2|suppose you have installed xampp and want to create a new database for your wordpress site. which tool would you use and what url would you visit in your browser?|apache; http://localhost/apache||mysql workbench; http://localhost/mysqlworkbench||php; http://localhost/php||phpmyadmin; http://localhost/phpmyadmin": {
+    "ans": "phpMyAdmin; http://localhost/phpmyadmin"
+  },
+  "mcq2|what is the correct way to create a function in php?|create myfunction()||function myfunction()||new_function function();||this_is function()": {
+    "ans": "Create myfunction()"
+  },
+  "mcq2|which of the following components is responsible for processing requests and serving web pages in a typical php environment setup using xampp?|apache||mysql||php||phpmyadmin": {
+    "ans": "phpMyAdmin"
+  },
+  "mcq2|which one of the following shows the surrounding delimiters of php server scripts?|<?php. . . ?>||<?script . . script?>||<php>. . . </php>||<style> . . . </style>": {
+    "ans": "<php>. . . </php>"
+  },
+  "mcq2|which php logical operator returns true only if both $x and $y are true?|and||or||xor||||": {
+    "ans": "||"
+  },
+  "mcq2|which tags must a php script start and end with?|<? . . .?>||<?php . . . .?>||<html> . . . </html>||<style> . . . .</stule>": {
+    "ans": "<HTML> . . . </HTML>"
+  },
+  "mcq2|you need to store and retrieve data for your php website. which component is most relevant?|code editor||database system||pre-configured package||web server": {
+    "ans": "Pre-configured Package"
+  },
+  "mcq2|self-assessment and competence mapping help identify where learning efforts should be focused.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|how can project management apps like trello or asana be used creatively?|automating reminders and notifications||avoiding team collaboration||only for creating tasks||restricting user access": {
+    "ans": "Avoiding team collaboration"
+  },
+  "mcq2|which of the following is a strategy to enhance digital skills?|avoiding reflection||ignoring workflow improvements||skipping peer feedback||targeted training and learning": {
+    "ans": "Targeted training and learning"
   }
 }
