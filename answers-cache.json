@@ -2106,5 +2106,35 @@
   },
   "mcq2|what is the purpose of the initial setup wizard on a new device?|to check for viruses||to configure basic settings like language, accounts, and wi-fi||to install games||to test device speed": {
     "ans": "To configure basic settings like language, accounts, and Wi-Fi"
+  },
+  "mcq2|which connector is an older analog standard for connecting monitors?|displayport||hdmi||usb-c||vga": {
+    "ans": "HDMI"
+  },
+  "mcq2|which port is most commonly used today to connect a pc to a modern monitor?|hdmi||ps/2||serial||vga": {
+    "ans": "Serial"
+  },
+  "mcq2|a backup is best described as:|a system update process||copy of files stored separately for recovery purposes||file conversion method||temporary storage": {
+    "ans": "Copy of files stored separately for recovery purposes"
+  },
+  "mcq2|cloud storage allows users to:|delete local backups automatically||save, access, and share files online||store files only on one computer||work offline without synchronization": {
+    "ans": "Save, access, and share files online"
+  },
+  "mcq2|compressing files before sending them via email helps because:|it adds more details to the document||it blocks malware||it increases the number of attachments||it reduces total attachment size": {
+    "ans": "It blocks malware"
+  },
+  "mcq2|converting a file to a universal format helps to:|encrypt content||ensure it opens on different operating systems||make the file larger||restrict sharing": {
+    "ans": "Ensure it opens on different operating systems"
+  },
+  "mcq2|file conversion is the process of:|changing a file from one format to another||changing a file’s location||copying files between devices||renaming a file for sharing": {
+    "ans": "Changing a file from one format to another"
+  },
+  "mcq2|storing important data both locally and online is called:|automatic compression||hybrid backup||manual backup||remote access": {
+    "ans": "Hybrid backup"
+  },
+  "mcq2|the “public” folder in windows is used for:|private file storage only||sharing files with other users or computers||software installation||system files": {
+    "ans": "Sharing files with other users or computers"
+  },
+  "mcq2|the advantage of using 7-zip over winrar is that it:|doesn’t support zip files||is open-source and free||reduces image quality||works only online": {
+    "ans": "Reduces image quality"
   }
 }
