@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T20:46:23.769Z",
-  "updatedAt": "2026-12-23T21:49:25.735Z",
+  "updatedAt": "2026-12-23T21:50:25.736Z",
   "running": true,
   "currentStudent": "motta_sec501_@gmail.com",
   "currentStep": "Course 4 (GEMINI)...",
@@ -17,8 +17,6 @@
   "cacheSize": 1553,
   "gitWarnings": [],
   "logs": [
-    "[21:33:43] Submitted quiz: Module 5 Knowledge Assessment Quiz",
-    "[21:33:43] [Course 3] Quiz: Module 6 Knowledge Assessment Quiz",
     "[21:33:49] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[21:33:49] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[21:33:49] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
@@ -266,7 +264,9 @@
     "[21:48:17] Submitted quiz: M1-Session1 Self Check 1 Quiz",
     "[21:48:17] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz",
     "[21:49:06] Submitted quiz: Module 1 Knowledge Assessment Question Quiz",
-    "[21:49:06] [Course 4] Quiz: Module 2 Knowledge Assesment Quiz"
+    "[21:49:06] [Course 4] Quiz: Module 2 Knowledge Assesment Quiz",
+    "[21:49:55] Submitted quiz: Module 2 Knowledge Assesment Quiz",
+    "[21:49:55] [Course 4] Quiz: Module 3 Knowldge Assesment Quiz"
   ],
   "results": []
 }
