@@ -746,5 +746,52 @@
   },
   "mcq2|which of the following is the main advantage of digital file sharing?|enables instant access, collaboration, and secure sharing||files can only be shared offline||files cannot be tracked once shared||only one person can edit at a time": {
     "ans": "Enables instant access, collaboration, and secure sharing"
+  },
+  "mcq2|why is naming files clearly important when sharing digitally?|it automatically edits the file||it helps recipients easily identify the content||it makes the file bigger||it prevents emails from being sent": {
+    "ans": "It prevents emails from being sent"
+  },
+  "mcq2|before sending a file, you must ________.|check if the correct file is attached||copy the entire inbox||delete the email||turn off internet": {
+    "ans": "Turn off internet"
+  },
+  "mcq2|email attachments work best for ________.|large videos||small files||video conferencing||website creation": {
+    "ans": "Small files"
+  },
+  "mcq2|which is a common cloud storage platform?|google drive||tiktok||whatsapp||zoom": {
+    "ans": "Google Drive"
+  },
+  "mcq2|which permission allows full editing rights?|editor||printer||viewer||watcher": {
+    "ans": "Editor"
+  },
+  "mcq2|a good example of digital etiquette is ________.|posting offensive jokes||respecting others’ opinions||sharing private info||starting arguments": {
+    "ans": "Respecting others’ opinions"
+  },
+  "mcq2|a polite online message should be ________.|clear and respectful||full of insults||long and confusing||written in all caps": {
+    "ans": "Clear and respectful"
+  },
+  "mcq2|before sending a message, you should ________.|delete it||not read it again||send it to everyone||think about how others may interpret it": {
+    "ans": "Think about how others may interpret it"
+  },
+  "mcq2|one way to prevent cyberbullying is to ________.|delete your account permanently||engage with harmful comments||ignore harmful messages and use privacy settings||reply aggressively": {
+    "ans": "Ignore harmful messages and use privacy settings"
+  },
+  "mcq2|what is a polite way to disagree online?|“i respect your view, but i think…”||“shut up!”||“this is nonsense!!!”||“you’re stupid!”": {
+    "ans": "“I respect your view, but I think…”"
+  },
+  "mcq2|what is netiquette?|a computer virus||a new social media platform||rules for face-to-face meetings||rules for polite and respectful online behavior": {
+    "ans": "A new social media platform"
+  },
+  "mcq2|which action shows respect for privacy?|asking before sharing someone’s details||posting private photos without permission||reading others’ messages||sharing someone’s personal information": {
+    "ans": "Posting private photos without permission"
+  },
+  "mcq2|which of these is not good netiquette?|giving credit to authors||respecting group rules||using all caps to shout||using polite tone": {
+    "ans": "Using all caps to shout"
+  },
+  "mcq2|writing in all caps usually means ________.|being shy||shouting or being rude||singing||whispering": {
+    "ans": "Being shy"
+  },
+  "chk2|classify each scenario as good or bad netiquette. match each item to the correct category.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
