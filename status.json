@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T16:17:44.283Z",
+  "updatedAt": "2026-12-23T16:18:05.357Z",
   "running": true,
-  "currentStudent": "motta_sec721_@gmail.com",
-  "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
+  "currentStudent": "motta_sec800_@gmail.com",
+  "currentStep": "Course 2 (AI)...",
   "aiPreflightSec": 2.1,
   "courses": [
     "2",
@@ -17,10 +17,6 @@
   "cacheSize": 1013,
   "gitWarnings": [],
   "logs": [
-    "[16:05:10] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[16:05:10] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[16:05:10] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[16:05:14] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[16:05:17] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[16:05:20] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[16:05:24] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
@@ -266,7 +262,11 @@
     "[16:17:37] [Course 4] Quiz: Module 5 Knowledge Assessment Quiz",
     "[16:17:38] [Course 4] Quiz: Final Assessment Quiz",
     "[16:17:42] [Course 4] Certificate is OPEN!",
-    "[16:17:44] [OK] Pushed progress to main (motta_sec721_@gmail.com-c4)"
+    "[16:17:44] [OK] Pushed progress to main (motta_sec721_@gmail.com-c4)",
+    "[16:17:45] [OK] Pushed progress to main (motta_sec721_@gmail.com)",
+    "[16:17:45] === S2/3 (motta_sec800_@gmail.com) ===",
+    "[16:17:51] Login OK (sesskey: found)",
+    "[16:17:58] [Course 2] R1 Pass 1: 121 note(s) (x8)..."
   ],
   "results": [
     {
