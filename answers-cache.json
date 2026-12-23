@@ -2244,5 +2244,71 @@
   },
   "mcq2|device privacy manages permissions for camera and location access.|false||true": {
     "ans": "True"
+  },
+  "mcq2|which option helps limit malicious macros?|disable all macros||disable macros from untrusted sources||enable all macros||install more add-ins": {
+    "ans": "Disable all macros"
+  },
+  "mcq2|secure practices are unnecessary for personal data.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which of the following best defines account management?|creating and maintaining secure user accounts||designing websites||installing new software||managing online games": {
+    "ans": "Creating and maintaining secure user accounts"
+  },
+  "mcq2|the safest way to close an unused account is to:|backup data, then permanently delete the account||keep the account active||post a farewell message||share login credentials": {
+    "ans": "Backup data, then permanently delete the account"
+  },
+  "mcq2|a digital threat refers to:|a danger that targets systems or data||a password generator||a software update||a website feature": {
+    "ans": "A danger that targets systems or data"
+  },
+  "mcq2|the main goal of an apt (advanced persistent threat) is:|long-term, undetected data theft||password recovery||quick system crash||system updates": {
+    "ans": "Long-term, undetected data theft"
+  },
+  "mcq2|a botnet is:|a group of compromised computers used for attacks||a secure network||a website firewall||an antivirus system": {
+    "ans": "A group of compromised computers used for attacks"
+  },
+  "mcq2|a digital signature in a document is used to:|change file names||save templates||track grammar errors||verify document authenticity": {
+    "ans": "Verify document authenticity"
+  },
+  "mcq2|when should passwords be updated?|never||only when installing new software||regularly or after a suspected breach||when the computer slows down": {
+    "ans": "Never"
+  },
+  "mcq2|malware can slow down or crash your computer.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which of the following is not a factor in mfa?|something you are||something you forgot||something you have||something you know": {
+    "ans": "Something you forgot"
+  },
+  "mcq2|which is not a secure practice?|encrypting data||restricting editing||setting strong passwords||sharing unprotected files over public wi-fi": {
+    "ans": "Restricting editing"
+  },
+  "mcq2|password managers help users by:|hiding files||removing all passwords||saving and organizing passwords securely||sharing passwords publicly": {
+    "ans": "Saving and organizing passwords securely"
+  },
+  "mcq2|which feature removes personal information in microsoft word?|grammar check||inspect document||spell check||track changes": {
+    "ans": "Track Changes"
+  },
+  "mcq2|one sign of a malware infection is:|clean interface||fast performance||high internet speed||strange pop-ups or system crashes": {
+    "ans": "Strange pop-ups or system crashes"
+  },
+  "mcq2|password-protecting files means:|anyone can access the file||it deletes automatically||only users with a password can open or modify it||the file becomes public": {
+    "ans": "Only users with a password can open or modify it"
+  },
+  "mcq2|in onedrive or sharepoint, sharing permissions can be set to:|delete, print, or copy||hide, encrypt, or download||move, rename, or merge||view, edit, or share": {
+    "ans": "View, Edit, or Share"
+  },
+  "mcq2|privacy settings determine who can view and edit your files.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|password managers can help generate strong passwords.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|multi-factor authentication (mfa) enhances security by:|adding an extra verification step||allowing multiple users per account||disabling passwords||using short passwords": {
+    "ans": "Adding an extra verification step"
+  },
+  "mcq2|antivirus software may conflict with other apps causing freezes.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|updating both software and network devices improves system reliability.|false||true": {
+    "ans": "True"
   }
 }
