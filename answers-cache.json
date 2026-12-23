@@ -1288,5 +1288,35 @@
   },
   "mcq2|what is the main goal of preventive maintenance on digital devices?|to fix problems only after they occur||to prevent hardware and software issues before they happen||to replace all components regularly||to slow down the system intentionally": {
     "ans": "To prevent hardware and software issues before they happen"
+  },
+  "mcq2|what should you do if a software application is not responding or has frozen?|forcefully shut down the computer||uninstall the application||use the task manager to end the application process||wait for it to respond": {
+    "ans": "Forcefully shut down the computer"
+  },
+  "mcq2|if your computer's display is flickering or distorted, what component might be causing the issue?|hard drive||keyboard||monitor||power supply": {
+    "ans": "Keyboard"
+  },
+  "mcq2|troubleshooting can be best defined as _____.|a simple way of diagnosing a complex problem||a systematic way of diagnosing a complex problem||checking connections and reviewing error messages||responding to questions posed by tech support": {
+    "ans": "a systematic way of diagnosing a complex problem"
+  },
+  "mcq2|when performing troubleshooting, why is it important to document each step taken?|to confuse other users||to delete evidence of previous errors||to make the process longer||to track actions and identify which solutions worked or failed": {
+    "ans": "To track actions and identify which solutions worked or failed"
+  },
+  "mcq2|you are on a tablet and can't connect to the network. what is the first thing you should do?|check that the wireless switch is in the on position.||none of these||press and hold the power button||restart the computer": {
+    "ans": "Check that the wireless switch is in the on position."
+  },
+  "mcq2|what should you do if your computer's sound is not working?|check the monitor settings||replace the graphics card||update the keyboard drivers||verify the speakers or headphones are properly connected": {
+    "ans": "Verify the speakers or headphones are properly connected"
+  },
+  "mcq2|the desktop computer won't turn on; what is the first thing you should do?|change ram||disconnect and reconnect the cpu||disconnect and reconnect the monitor||make sure both monitor and cpu are connected and receiving power.": {
+    "ans": "Disconnect and reconnect the CPU"
+  },
+  "mcq2|what is the first step you should take when troubleshooting a computer problem?|call technical support||check for error messages||disconnect all peripherals||restart the computer": {
+    "ans": "Restart the computer"
+  },
+  "mcq2|when troubleshooting network connectivity issues, what should you check first?|ethernet or wi-fi connection||internet service provider (isp) status||keyboard and mouse||monitor settings": {
+    "ans": "Ethernet or Wi-Fi connection"
+  },
+  "mcq2|what is \"driver compatibility\" in the context of software troubleshooting?|the ability of a device driver to work with a specific operating system and hardware||the ability to run multiple software applications simultaneously||the ease of use of a software application||the speed of a software application": {
+    "ans": "The ability of a device driver to work with a specific operating system and hardware"
   }
 }
