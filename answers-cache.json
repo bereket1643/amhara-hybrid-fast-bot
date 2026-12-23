@@ -260,5 +260,20 @@
   },
   "mcq2|your computer makes unusual noise from inside. what should you do?|check hardware components||delete files||ignore it||install software": {
     "ans": "Check hardware components"
+  },
+  "mcq2|what is the purpose of the “sleep” option on a computer?|deletes temporary files||logs off all users||puts the computer into a low-power state without closing programs||shuts down the computer completely": {
+    "ans": "Puts the computer into a low-power state without closing programs"
+  },
+  "mcq2|what is the purpose of the “recycle bin” in windows?|to clean the hard drive automatically||to delete files permanently||to store backup copies||to temporarily store deleted files for recovery": {
+    "ans": "To temporarily store deleted files for recovery"
+  },
+  "mcq2|why is it important to shut down a computer properly?|to close browser tabs||to log out of the internet||to prevent data loss and system damage||to save electricity": {
+    "ans": "To prevent data loss and system damage"
+  },
+  "mcq2|which of the following actions helps prevent unauthorized access to your computer?|disabling the screen lock feature||leaving your computer unlocked||sharing your login details with a friend||using a strong password or pin": {
+    "ans": "Disabling the screen lock feature"
+  },
+  "mcq2|which key combination is commonly used to open the task manager in windows?|alt + tab||ctrl + p||ctrl + shift + esc||windows + d": {
+    "ans": "Ctrl + P"
   }
 }
