@@ -1183,5 +1183,41 @@
   },
   "mcq2|what is the purpose of occupational health and safety (ohs) standards in ict workplaces?|to ensure employee comfort, safety, and health while using technology||to increase online sales||to make computers run faster||to train staff on programming": {
     "ans": "To ensure employee comfort, safety, and health while using technology"
+  },
+  "mcq2|what is the role of a firewall?|cool down the processor||increase storage space||prevent unauthorized access to a computer or network||speed up downloads": {
+    "ans": "Prevent unauthorized access to a computer or network"
+  },
+  "mcq2|what should you always check before entering personal data on a website?|the number of images||the url starts with “https://”||the website background color||the website design": {
+    "ans": "The URL starts with “https://”"
+  },
+  "mcq2|what should you do if you receive an email from an unknown sender asking for your password?|delete it or mark it as spam||open all attachments||reply with your details||share it with your friends": {
+    "ans": "Share it with your friends"
+  },
+  "mcq2|which action demonstrates ethical behavior online?|copying someone else’s assignment||respecting copyright when using online materials||sharing others’ private photos||spreading false information": {
+    "ans": "Respecting copyright when using online materials"
+  },
+  "mcq2|which is not an example of good ergonomic practice?|adjusting your chair height||keeping the monitor at eye level||using proper lighting||working long hours without breaks": {
+    "ans": "Working long hours without breaks"
+  },
+  "mcq2|which of the following best describes digital ethics?|a method for improving wi-fi signal||computer speed regulations||software installation laws||the rules for using technology responsibly and respectfully": {
+    "ans": "The rules for using technology responsibly and respectfully"
+  },
+  "mcq2|which of the following describes a correct sitting posture while using a computer?|crossing legs on the chair||leaning forward with wrists bent||looking down at the keyboard constantly||sitting upright with feet flat on the floor": {
+    "ans": "Sitting upright with feet flat on the floor"
+  },
+  "mcq2|which of the following helps reduce the environmental impact of technology?|leaving devices on overnight||printing unnecessarily||throwing away batteries in trash bins||using energy-efficient devices": {
+    "ans": "Using energy-efficient devices"
+  },
+  "mcq2|which of the following is a safe electrical practice in ict environments?|overloading sockets||placing cables under carpets||unplugging devices before maintenance||using damaged power cords": {
+    "ans": "Unplugging devices before maintenance"
+  },
+  "mcq2|which of the following is an example of a strong password?|123456||ab!7k#9zp||password||yourname2020": {
+    "ans": "yourname2020"
+  },
+  "mcq2|which of the following is not a digital threat?|malware||phishing||screen brightness||virus": {
+    "ans": "Screen brightness"
+  },
+  "mcq2|which of the following passwords is weak?|12345||mypass#2025||p@ssword!23||qz@8tyu&": {
+    "ans": "MyPass#2025"
   }
 }
