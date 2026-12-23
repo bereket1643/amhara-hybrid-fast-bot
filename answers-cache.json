@@ -793,5 +793,47 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|what is the purpose of changing permissions on a shared file?|to control who can view or edit||to delete comments||to make the file bigger||to rename the file": {
+    "ans": "To make the file bigger"
+  },
+  "mcq2|what should you check if your email “bounces”?|inbox background||internet bill||phone battery||recipient’s email spelling": {
+    "ans": "Phone battery"
+  },
+  "mcq2|which communication tool helps organize long-term projects with shared documents and chat?|cloud document + chat||phone calls||sms||social media": {
+    "ans": "Cloud document + chat"
+  },
+  "mcq2|during online meetings, you should sit in a ______ place.|dark and noisy||empty room without lights||loud street||quiet and well-lit": {
+    "ans": "Quiet and well-lit"
+  },
+  "mcq2|which permission allows people to only read the file?|commenter||creator||editor||viewer": {
+    "ans": "Editor"
+  },
+  "mcq2|a best practice for sharing files is to ________.|include private data||send random files||share without checking||use clear file names": {
+    "ans": "Send random files"
+  },
+  "mcq2|which option in google drive allows you to control who can view, comment, or edit a file?|delete||download||rename||share": {
+    "ans": "Share"
+  },
+  "mcq2|why is cloud storage helpful?|allows access from anywhere||cannot share files||makes files disappear||works only offline": {
+    "ans": "Cannot share files"
+  },
+  "mcq2|digital file sharing means ________.|making files available online for others to access||printing documents||saving files to a usb only||sending files by regular mail": {
+    "ans": "Making files available online for others to access"
+  },
+  "mcq2|being an upstander means ________.|ignoring bullying||recording bullying for fun||supporting the bully||supporting victims and discouraging bullying": {
+    "ans": "Ignoring bullying"
+  },
+  "mcq2|before sharing your screen, you should ________.|close private or unrelated files||open all personal files||restart the meeting||turn off your camera": {
+    "ans": "Close private or unrelated files"
+  },
+  "mcq2|which platform is mainly used for video sharing?|email||file storage||mobile payment||youtube": {
+    "ans": "YouTube"
+  },
+  "mcq2|if you experience cyberbullying, you should ________.|join the bullying||keep replying||report it to the platform||stay silent": {
+    "ans": "Keep replying"
+  },
+  "mcq2|“anyone with the link” means ________.|anyone who receives the link can access the file||only you can open it||the file cannot be shared||the file is locked": {
+    "ans": "Anyone who receives the link can access the file"
   }
 }
