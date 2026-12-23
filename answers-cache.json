@@ -680,5 +680,41 @@
   },
   "mcq2|which backup device offers large storage capacity for entire system backups?|bluetooth||cd-rom||external hard drive||flash drive": {
     "ans": "CD-ROM"
+  },
+  "mcq2|which domain is most likely reliable for academic research?|.com||.edu||.info||.net": {
+    "ans": ".edu"
+  },
+  "mcq2|which of the following is a good file name example?|doc1.docx||grade9_scienceproject_report.docx||my file.doc||untitled1.doc": {
+    "ans": "doc1.docx"
+  },
+  "mcq2|which of the following is an example of cloud backup?|copying files between usb drives||copying files to a dvd||moving files to recycle bin||using onedrive to sync desktop files": {
+    "ans": "Using OneDrive to sync desktop files"
+  },
+  "mcq2|which of the following is not part of the 5-point credibility checklist?|author||bias||color of website||source": {
+    "ans": "Bias"
+  },
+  "mcq2|which of the following statements is true?|backup is not needed if files are transferred.||both transfer and backup remove files from storage.||file transfer deletes files permanently.||file transfer means copying files, while backup means protecting them.": {
+    "ans": "Both transfer and backup remove files from storage."
+  },
+  "mcq2|which of these best describes critical evaluation?|accepting all online content as true||avoiding all online sources||questioning, checking, and comparing information||reading without thinking": {
+    "ans": "Questioning, checking, and comparing information"
+  },
+  "mcq2|which of these is an example of a search engine?|chrome||firefox||google||safari": {
+    "ans": "Google"
+  },
+  "mcq2|which of the following is not a benefit of digital communication?|delayed delivery||easy file sharing||instant messaging||long-distance communication": {
+    "ans": "Long-distance communication"
+  },
+  "mcq2|if you want to quickly send a short message to a friend, which tool is most appropriate?|blog post||email||messaging app (e.g., whatsapp)||video conferencing": {
+    "ans": "Email"
+  },
+  "mcq2|which tool is best for a real-time group discussion?|blogs||email||sms||video conferencing": {
+    "ans": "Video conferencing"
+  },
+  "mcq2|which of the following is a formal method of digital communication?|email||instagram||telegram||whatsapp": {
+    "ans": "Telegram"
+  },
+  "mcq2|you want to share photos and updates from a vacation with friends publicly. which platform is most suitable?|facebook or instagram||gmail||microsoft teams||whatsapp chat": {
+    "ans": "Facebook or Instagram"
   }
 }
