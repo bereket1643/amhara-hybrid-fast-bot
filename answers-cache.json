@@ -1108,5 +1108,38 @@
   },
   "mcq2|which of the following is a good ergonomic practice when typing for long periods?|hold your breath while concentrating||keep your wrists straight and relaxed above the keyboard||rest your wrists on the edge of the desk while typing||type with your arms lifted high above your shoulders": {
     "ans": "Keep your wrists straight and relaxed above the keyboard"
+  },
+  "mcq2|your laptop is running slowly. what is the greener choice?|replace it with a new one immediately||try cleaning up files and upgrading ram before replacing it": {
+    "ans": "Replace it with a new one immediately"
+  },
+  "mcq2|which of the following best describes “e-waste”?|old or discarded electronic devices and components||packaging materials from online shopping||recyclable paper used in offices||wastewater from factories": {
+    "ans": "Old or discarded electronic devices and components"
+  },
+  "mcq2|what is one way organizations can reduce their digital carbon footprint?|avoiding system updates||increasing screen brightness to maximum||leaving office computers powered on overnight||using energy-efficient servers and cloud storage practices": {
+    "ans": "Using energy-efficient servers and cloud storage practices"
+  },
+  "mcq2|you want to watch a movie that you might watch several times over the next year. which is more eco-friendly?|download it once and watch offline||stream it every time you want to watch it": {
+    "ans": "Download it once and watch offline"
+  },
+  "mcq2|you need to store large files for a long period. which method uses less ongoing energy?|store them in cloud services that sync constantly||store them on an external hard drive you plug in only when needed": {
+    "ans": "Store them on an external hard drive you plug in only when needed"
+  },
+  "mcq2|which of the following is a sustainable habit when printing documents?|printing drafts to check errors||printing in color every time||printing only when necessary and using double-sided printing||using large font sizes for every document": {
+    "ans": "Printing only when necessary and using double-sided printing"
+  },
+  "mcq2|why is recycling electronic devices important?|it allows recovery of valuable materials and reduces pollution||it creates more landfill waste||it helps slow down internet connections||it increases production of new devices": {
+    "ans": "It allows recovery of valuable materials and reduces pollution"
+  },
+  "mcq2|which of the following actions helps extend the life of a digital device?|ignoring software updates||overcharging the battery regularly||storing the device in humid areas||using the device carefully and keeping it clean": {
+    "ans": "Using the device carefully and keeping it clean"
+  },
+  "mcq2|which habit reduces the environmental impact of digital technology?|frequently replacing devices||storing all files in the cloud without cleaning||streaming high-definition videos repeatedly||unplugging chargers when not in use": {
+    "ans": "Unplugging chargers when not in use"
+  },
+  "mcq2|what should you do before disposing of an old computer or smartphone?|delete personal data and send it to an e-waste recycling center||keep it plugged in and running||store it indefinitely at home||throw it directly in the trash bin": {
+    "ans": "Delete personal data and send it to an e-waste recycling center"
+  },
+  "mcq2|how can you protect your eyes when working on screens for long hours?|follow the 20-20-20 rule (look 20 feet away every 20 minutes for 20 seconds)||keep lights off||sit closer to the monitor||use very bright light": {
+    "ans": "Use very bright light"
   }
 }
