@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T20:46:23.769Z",
-  "updatedAt": "2026-12-23T22:17:25.747Z",
+  "updatedAt": "2026-12-23T22:17:28.174Z",
   "running": true,
   "currentStudent": "motta_sec501_@gmail.com",
   "currentStep": "Course 4 (GEMINI)...",
@@ -17,7 +17,6 @@
   "cacheSize": 1590,
   "gitWarnings": [],
   "logs": [
-    "[21:54:55] [Course 4] Quiz: M4-Session 2 Self check 1 Quiz",
     "[21:55:24] Submitted quiz: M4-Session 2 Self check 1 Quiz",
     "[21:55:29] [Course 4] Quiz: M2-Session 3 Self Check 1 Quiz",
     "[21:55:55] Submitted quiz: M2-Session 3 Self Check 1 Quiz",
@@ -266,7 +265,8 @@
     "[22:16:51] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[22:16:51] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[22:17:00] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[22:17:24] Submitted quiz: Final Assessment Quiz"
+    "[22:17:24] Submitted quiz: Final Assessment Quiz",
+    "[22:17:28] [Course 4] Certificate is OPEN!"
   ],
   "results": []
 }
