@@ -1363,5 +1363,50 @@
   },
   "mcq2|which of the following can cause an internet connection error?|incorrect wi-fi password or disconnected cable||properly configured router||stable power supply||updated driver software": {
     "ans": "Incorrect Wi-Fi password or disconnected cable"
+  },
+  "mcq2|which of the following tools helps restore your system to a previous working state?|disk cleanup||file explorer||system restore||task manager": {
+    "ans": "System Restore"
+  },
+  "mcq2|which maintenance practice helps prevent overheating?|blocking air vents||cleaning the cooling fan regularly||keeping the device always on||using the computer on soft surfaces": {
+    "ans": "Cleaning the cooling fan regularly"
+  },
+  "mcq2|how can dust affect a computer?|causes overheating and damage||cleans the motherboard||improves cooling||increases speed": {
+    "ans": "Improves cooling"
+  },
+  "mcq2|why is it important to document troubleshooting steps?|to confuse other users||to delete system files||to slow down the repair process||to track what worked and prevent repeated issues": {
+    "ans": "To confuse other users"
+  },
+  "mcq2|what should you do if your mobile phone apps keep crashing?|break the screen||delete all photos||restart the phone or update the app||turn off wi-fi permanently": {
+    "ans": "Break the screen"
+  },
+  "mcq2|how can you protect your device from electrical damage?|overload the power sockets||plug into unsafe outlets||use a surge protector or ups||use damaged cables": {
+    "ans": "Use a surge protector or UPS"
+  },
+  "mcq2|what should you check if a usb device is not detected?|change wallpaper||delete the usb drivers||ensure it’s properly connected and try another port||reset all passwords": {
+    "ans": "Ensure it’s properly connected and try another port"
+  },
+  "mcq2|what is the purpose of a flowchart in troubleshooting?|to decorate presentations||to draw pictures||to manage files||to visualize steps in solving a problem": {
+    "ans": "To visualize steps in solving a problem"
+  },
+  "mcq2|what does the “blue screen of death (bsod)” usually indicate?|a full hard drive||a serious system or hardware failure||display brightness issue||low internet speed": {
+    "ans": "A serious system or hardware failure"
+  },
+  "mcq2|when your computer has no sound, what should you check first?|the monitor brightness||the mouse settings||the sound volume and output device||the wallpaper settings": {
+    "ans": "The sound volume and output device"
+  },
+  "mcq2|what is the main goal of data backup as part of maintenance?|to delete unnecessary files||to keep a copy of important files in case of data loss||to make storage smaller||to reset the computer": {
+    "ans": "To keep a copy of important files in case of data loss"
+  },
+  "mcq2|which of the following is a software maintenance task?|adjusting the monitor height||cleaning the keyboard||installing antivirus updates||removing dust from cpu": {
+    "ans": "Installing antivirus updates"
+  },
+  "mcq2|which of the following is a symptom of an overheating computer?|clear screen display||faster internet connection||faster performance||the computer shuts down unexpectedly": {
+    "ans": "Faster internet connection"
+  },
+  "mcq2|why is a systematic troubleshooting process important?|it deletes your data||it makes problems worse||it saves time and prevents unnecessary repairs||it slows down the device": {
+    "ans": "It saves time and prevents unnecessary repairs"
+  },
+  "mcq2|what step should be taken after identifying a problem during troubleshooting?|apply a possible solution||delete all files||disconnect the power||ignore it": {
+    "ans": "Apply a possible solution"
   }
 }
