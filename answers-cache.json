@@ -4306,5 +4306,53 @@
   },
   "mcq2|peer learning and mentorship mainly contribute to:|accelerated skill development||cloud synchronization||monitoring systems||optimizing hardware": {
     "ans": "Monitoring systems"
+  },
+  "mcq2|what is the output of this code? import numpy as nparr = np.array([1, 2, 3, 4])print(arr[1:4:2])|[1, 2]||[1, 3]||[2, 3, 4]||[2, 4]": {
+    "ans": "[2, 4]"
+  },
+  "mcq2|what is the output of the code below?|2||3||5||6": {
+    "ans": "6"
+  },
+  "mcq2|what will be printed? import numpy as nparr = np.array([1, 2, 3, 4])print(np.sum(arr))|10||12||24||6": {
+    "ans": "12"
+  },
+  "mcq2|what is the output of the following? import numpy as nparr = np.array([1, 2, 3])print(np.square(arr))|[1, 2, 3]||[1, 4, 9]||[1, 8, 27]||[1.0, 1.41, 1.73]": {
+    "ans": "[1, 4, 9]"
+  },
+  "mcq2|what is the output of the following code? import numpy as nparr = np.array([1, 2, 3, 4])print(np.max(arr))|0||1||2||4": {
+    "ans": "4"
+  },
+  "mcq2|what will be printed by this code? import numpy as nparr = np.array([1, 2, 3, 4])print(np.mean(arr))|10||2||2.5||4": {
+    "ans": "2.5"
+  },
+  "mcq2|what is numpy primarily used for in python?|image editing||numerical and scientific computing||text processing||web development": {
+    "ans": "Numerical and scientific computing"
+  },
+  "mcq2|what will be the output of the following code? import numpy as nparr = np.array([40, 30, 20, 60, 50])print(arr[2])|20||30||40||60": {
+    "ans": "40"
+  },
+  "mcq2|what will be the output of this code? import numpy as np arr = np.array([10, 20, 30, 40]) print(arr[::-1])|[10, 20, 30, 40]||[30, 20, 10]||[40, 10]||[40, 30, 20, 10]": {
+    "ans": "[40, 30, 20, 10]"
+  },
+  "mcq2|which visualization library is known for advanced statistical graphs like heatmaps and boxplots?|matplotlib||pandas||requests||seaborn": {
+    "ans": "Seaborn"
+  },
+  "mcq2|what is the main purpose of the data acquisition phase?|cleaning missing data||gathering and importing relevant data||training machine learning models||visualizing datasets": {
+    "ans": "Gathering and importing relevant data"
+  },
+  "mcq2|what is the process of filling missing values with the mean, median, or mode called?|aggregation||encoding||imputation||scaling": {
+    "ans": "Imputation"
+  },
+  "mcq2|removing duplicate rows from a dataset helps ensure what?|data uniqueness||faster visualization||larger dataset size||more features": {
+    "ans": "Data uniqueness"
+  },
+  "mcq2|which python library is primarily used for numerical operations and array processing?|numpy||pandas||seaborn||statsmodels": {
+    "ans": "NumPy"
+  },
+  "mcq2|which function is commonly used to read a csv file in python?|csv.import()||numpy.read()||pandas.load_csv()||pandas.read_csv()": {
+    "ans": "pandas.load_csv()"
+  },
+  "mcq2|what type of chart is most appropriate for showing the distribution of a single numerical variable, such as age?|bar chart||histogram||line chart||scatter plot": {
+    "ans": "Bar chart"
   }
 }
