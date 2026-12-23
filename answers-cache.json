@@ -1219,5 +1219,44 @@
   },
   "mcq2|which of the following passwords is weak?|12345||mypass#2025||p@ssword!23||qz@8tyu&": {
     "ans": "MyPass#2025"
+  },
+  "mcq2|which of the following reduces wrist strain when using a mouse?|holding the mouse tightly||keeping your wrist bent at an angle||placing the mouse too far away||using a flat desk and resting wrists comfortably": {
+    "ans": "Placing the mouse too far away"
+  },
+  "mcq2|why is it important to practice sustainable digital habits?|to increase device prices||to make technology harder to use||to reduce energy consumption and protect the environment||to slow down computers": {
+    "ans": "To reduce energy consumption and protect the environment"
+  },
+  "mcq2|why should you avoid using public wi-fi for banking or payments?|it can expose sensitive data to hackers||it is too slow||it may not connect properly||it uses too much battery": {
+    "ans": "It may not connect properly"
+  },
+  "mcq2|if you experience slow internet speeds, what should you check first?|the computer's power supply||the keyboard functionality||the monitor settings||the wi-fi signal strength and router configuration": {
+    "ans": "The Wi-Fi signal strength and router configuration"
+  },
+  "mcq2|recognizing symptoms of device problems is important because:|it causes hardware damage||it helps troubleshoot and extend device lifespan||it makes devices slower||it prevents users from using the device": {
+    "ans": "It causes hardware damage"
+  },
+  "mcq2|which of the following problems might occur if your device’s fan is blocked by dust?|the battery charges faster||the device overheats and may shut down unexpectedly||the keyboard types automatically||the screen becomes brighter": {
+    "ans": "The device overheats and may shut down unexpectedly"
+  },
+  "mcq2|what is the first thing you should check when your wired microphone isn't working?|battery level||microphone settings||physical connection (cable, port, etc.)||sound driver": {
+    "ans": "Physical connection (cable, port, etc.)"
+  },
+  "mcq2|which of the following can cause physical damage to a device?|dropping the device or spilling liquids||incorrect network settings||malware infection||running multiple applications": {
+    "ans": "Dropping the device or spilling liquids"
+  },
+  "mcq2|which of the following is a common cause of sudden computer shutdowns?|incorrect mouse setting||low battery||overheating||slow internet connection": {
+    "ans": "Low battery"
+  },
+  "mcq2|what is a common cause of digital device overheating?|corrupted application files||incorrect bios settings||loose network cables||poor ventilation and dust accumulation": {
+    "ans": "Corrupted application files"
+  },
+  "mcq2|if a sudden shutdown is caused by a hardware failure, what is the most likely next step?|consult with a technician to diagnose and repair the faulty hardware||ignore the problem and hope it resolves itself||replace the computer with a new one||run a system restore": {
+    "ans": "Consult with a technician to diagnose and repair the faulty hardware"
+  },
+  "mcq2|low memory in a device may cause:|blank startup screen||faint screen display||loud fan noise||system slowdown and freezing": {
+    "ans": "Blank startup screen"
+  },
+  "mcq2|what do you have to do if your computer is overheating?|continue using it until it shuts down completely||increase the fan speed manually||open more applications to distract it||turn off the computer and let it cool down": {
+    "ans": "Turn off the computer and let it cool down"
   }
 }
