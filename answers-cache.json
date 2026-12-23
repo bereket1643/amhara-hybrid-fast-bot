@@ -2484,5 +2484,47 @@
   },
   "mcq2|a document theme consists of three main components—theme colors, theme fonts, and theme effects.|false||true": {
     "ans": "True"
+  },
+  "mcq2|footnotes and endnotes are used to:|add supplemental information||adjust spacing||create summaries||edit citations": {
+    "ans": "Edit citations"
+  },
+  "mcq2|how do you use the compare documents feature in word?|compare changes between two versions of a document||edit text automatically||remove all formatting||view multiple documents side-by-side": {
+    "ans": "Compare changes between two versions of a document"
+  },
+  "mcq2|the purpose of using styles in word is to:|change document margins||control printing layout||ensure consistency in formatting||insert images and shapes": {
+    "ans": "Insert images and shapes"
+  },
+  "mcq2|what feature in ms word helps you automatically correct common spelling mistakes?|autocorrect||grammar check||thesaurus||word count": {
+    "ans": "AutoCorrect"
+  },
+  "mcq2|what is ms word mail merge?|a feature that merges different file formats into one||a feature to combine multiple word documents into one||a feature used to create mailing labels, envelopes, and form letters||a feature used to send personalized emails to a group": {
+    "ans": "A feature used to create mailing labels, envelopes, and form letters"
+  },
+  "mcq2|what is the “thesaurus” feature in word used for?|change document themes||highlight text automatically||insert text boxes||provide synonyms and antonyms for words": {
+    "ans": "Provide synonyms and antonyms for words"
+  },
+  "mcq2|which option is used to skip numbering on the first page?|different first page||hide page number||remove footer||remove header": {
+    "ans": "Different First Page"
+  },
+  "mcq2|which tab is used to apply or customize a theme?|design||insert||layout||references": {
+    "ans": "Design"
+  },
+  "mcq2|which tab is used to insert citations and bibliographies?|insert||layout||references||review": {
+    "ans": "References"
+  },
+  "mcq2|accounts provide a unique identity for each user, helping the system track activities and manage access rights.|both||false||neither||true": {
+    "ans": "Both"
+  },
+  "mcq2|monitoring account activity for suspicious logins is part of account maintenance.|false||not required||optional||true": {
+    "ans": "True"
+  },
+  "mcq2|recovery options such as email and phone numbers should be updated only once when creating the account and never changed.|false||not necessary||sometimes||true": {
+    "ans": "True"
+  },
+  "mcq2|what does multi-factor authentication (mfa) primarily do?|adds extra verification layers to protect access||changes passwords automatically||deletes unused accounts automatically||tracks user online activity": {
+    "ans": "Adds extra verification layers to protect access"
+  },
+  "mcq2|what is the main purpose of account management in digital systems?|to create, secure, maintain, and optimize user accounts||to delete old files||to install applications||to upgrade hardware": {
+    "ans": "To create, secure, maintain, and optimize user accounts"
   }
 }
