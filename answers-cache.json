@@ -4617,5 +4617,38 @@
   },
   "mcq2|clearing unnecessary apps and processes can improve device speed.|false||true": {
     "ans": "False"
+  },
+  "mcq2|which of the following is open-source?|ios||linux||microsoft office||windows": {
+    "ans": "Linux"
+  },
+  "mcq2|one advantage of collaborative development is:|multiple developers can work without overwriting code||no need for communication||only one person edits the project||work is never shared": {
+    "ans": "Multiple developers can work without overwriting code"
+  },
+  "mcq2|which symbol represents the start or end of a flowchart?|arrow||circle||oval||square": {
+    "ans": "Square"
+  },
+  "mcq2|which sdlc stage includes releasing software to users?|analysis||deployment||planning||testing": {
+    "ans": "Testing"
+  },
+  "mcq2|which skill helps programmers fix errors in code?|arguing||debugging||guessing||sleeping": {
+    "ans": "Debugging"
+  },
+  "mcq2|which soft skill helps developers generate innovative solutions?|avoiding teamwork||creativity||laziness||shutting down ideas": {
+    "ans": "Creativity"
+  },
+  "mcq2|which sdlc phase includes writing the actual code?|analysis||implementation||maintenance||planning": {
+    "ans": "Implementation"
+  },
+  "mcq2|which tool represents algorithms visually?|flowchart||map||painting||song": {
+    "ans": "Flowchart"
+  },
+  "mcq2|open-source software is:|always offline||always paid||free to use, modify, and share||sold only by big companies": {
+    "ans": "Free to use, modify, and share"
+  },
+  "mcq2|which sdlc step ensures the software is free of bugs?|deployment||design||planning||testing": {
+    "ans": "Testing"
+  },
+  "mcq2|which sdlc phase involves gathering detailed requirements?|analysis||deployment||planning||testing": {
+    "ans": "Analysis"
   }
 }
