@@ -94,5 +94,44 @@
   },
   "mcq2|which of these is an example of a desktop-based specialized tool?|google classroom||microsoft excel||moodle||weather apps": {
     "ans": "Microsoft Excel"
+  },
+  "mcq2|which of these ai features helps recommend youtube videos?|fixed programming rules||manual input by users||random selection||user behavior and viewing patterns": {
+    "ans": "Manual input by users"
+  },
+  "mcq2|which component of web-based tools usually displays an overview of tasks or classes?|dashboard/home screen||menus & navigation bar||search bar||settings tab": {
+    "ans": "Dashboard/Home Screen"
+  },
+  "mcq2|which of the following tools can be accessed offline?|autocad desktop version||google classroom||moodle||web-based farm apps": {
+    "ans": "AutoCAD Desktop version"
+  },
+  "mcq2|which tab in google classroom allows viewing announcements and materials?|dashboard||grades||people||stream": {
+    "ans": "Dashboard"
+  },
+  "mcq2|which tool would a teacher use to share lessons, assignments, and grades online?|google classroom||photoshop||quickbooks||solidworks": {
+    "ans": "Google Classroom"
+  },
+  "mcq2|which of the following is not an example of specialized tools in the content?|autocad||google classroom||microsoft word||quickbooks": {
+    "ans": "Google Classroom"
+  },
+  "mcq2|which of the following is an example of ai in smartphones?|alarm clock||calculator||face unlock||word processor": {
+    "ans": "Alarm Clock"
+  },
+  "mcq2|which of the following is a way to access web-based tools?|accessing them via usb drives only||installing them from a cd only||opening a browser and typing the url||using offline shortcuts exclusively": {
+    "ans": "Opening a browser and typing the URL"
+  },
+  "mcq2|which of these ai applications helps with navigation?|chatgpt||google maps||grammarly||youtube": {
+    "ans": "Google Maps"
+  },
+  "mcq2|what is the main function of ai-powered digital tools?|follow fixed instructions only||learn from data and provide intelligent suggestions||provide entertainment||replace human workers completely": {
+    "ans": "Learn from data and provide intelligent suggestions"
+  },
+  "mcq2|why do engineers use cad software?|to design blueprints and 3d models accurately||to edit videos||to manage classroom assignments||to track crops": {
+    "ans": "To design blueprints and 3D models accurately"
+  },
+  "mcq2|what should you do if ai output seems incomplete or unclear?|accept it as correct||rephrase your request or provide more details||share personal info for better results||stop using ai": {
+    "ans": "Rephrase your request or provide more details"
+  },
+  "mcq2|which of the following is an ai-powered digital tool?|calculator||google translate||microsoft word||vlc media player": {
+    "ans": "Google Translate"
   }
 }
