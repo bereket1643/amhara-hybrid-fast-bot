@@ -4093,5 +4093,50 @@
   },
   "mcq2|what is the output of this code? assume a file example.txt contains: hello digital literacy with open(\"example.txt\", \"r\") as file: print(file.read())|error||hello digital literacy||hello world||sample.txt": {
     "ans": "Hello World"
+  },
+  "mcq2|which function is used to write a line to a file?|print()||write()||writefile()||writeline()": {
+    "ans": "write()"
+  },
+  "mcq2|what is the output of the following code? my_list = [1, 2, 3,6] print(len(my_list))|2||3||4||error": {
+    "ans": "Error"
+  },
+  "mcq2|what is the output of this code? fruits = [\"mango\", \"banana\", \"juice\"] fruits.append(\"date\") print(fruits[-1])|\"date\"||\"juice\"||\"mango\"||error": {
+    "ans": "\"juice\""
+  },
+  "mcq2|what happens if you try to open a file in read mode ('r') and the file does not exist?|a new empty file is created.||an ioerror or filenotfounderror is raised.||the program continues without opening a file.||the program prompts the user to create the file.": {
+    "ans": "An IOError or FileNotFoundError is raised."
+  },
+  "mcq2|which mode should you use to open a file for writing and remove its existing content?|'a'||'r'||'w'||'x'": {
+    "ans": "'x'"
+  },
+  "mcq2|what is returned by a python function if no return statement is explicitly used?|0||an arbitrary value||an empty string \"\"||none": {
+    "ans": "None"
+  },
+  "mcq2|what is the correct way to define a function in python?|def myfunc():||define myfunc():||func myfunc():||function myfunc():": {
+    "ans": "def myFunc():"
+  },
+  "mcq2|after creating your \"home,\" \"about,\" and \"contact\" pages, where do you go to add them to your website's main navigation menu?|appearance > menus||pages > all pages||posts > categories||tools > import": {
+    "ans": "Appearance > Menus"
+  },
+  "mcq2|what is the main purpose of a menu in wordpress?|to add images and videos||to create blog posts||to install plugins||to navigate visitors easily across different pages": {
+    "ans": "To create blog posts"
+  },
+  "mcq2|what is the primary purpose of the \"appearance > customize\" section?|to create a new blog post||to install new plugins||to make real-time changes to your theme's settings and preview them||to manage user comments": {
+    "ans": "To make real-time changes to your theme's settings and preview them"
+  },
+  "mcq2|what is wordpress?|a content management system (cms) that is used to create websites||a programming language for building websites||a social media platform||a type of web hosting service": {
+    "ans": "A content management system (CMS) that is used to create websites"
+  },
+  "mcq2|when you are editing a page and want to change its background color or typography, you will most likely find these options in the:|appearance > customize||posts > add new||settings > reading||users > all users": {
+    "ans": "Posts > Add New"
+  },
+  "mcq2|which of the following correctly describes the difference between a post and a page in wordpress?|pages are only used for plugins.||pages are static content; posts are for blogs or news updates.||posts and pages are the same and used interchangeably.||posts are static content; pages are for blogs or news updates.": {
+    "ans": "Posts are static content; Pages are for blogs or news updates."
+  },
+  "mcq2|which of the following is a common setting you can modify under \"appearance > customize\"?|the password for your database||the php memory limit||the site title and tagline||the username of the site administrator": {
+    "ans": "The username of the site administrator"
+  },
+  "mcq2|which of the following is used for creating permanent, static content on a wordpress website?|pages||plugins||posts||widgets": {
+    "ans": "Pages"
   }
 }
