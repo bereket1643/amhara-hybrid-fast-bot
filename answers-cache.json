@@ -3850,5 +3850,47 @@
   },
   "mcq2|when evaluating digital tools, which factor ensures that a tool can grow with an organization?|accessibility||functionality||scalability||security": {
     "ans": "Scalability"
+  },
+  "mcq2|which of the following is an example of a cloud solution?|amazon cloud||ifttt||slack||trello": {
+    "ans": "Amazon Cloud"
+  },
+  "mcq2|which tool helps prevent data management issues?|antivirus programs||cloud storage solutions||instant messaging apps||video conferencing software": {
+    "ans": "Cloud storage solutions"
+  },
+  "mcq2|which digital tool is most appropriate for addressing communication gaps?|automation tools||collaboration platforms||encryption software||file backup systems": {
+    "ans": "Collaboration platforms"
+  },
+  "mcq2|customization ensures that digital tools fit actual workflows rather than forcing employees to adapt.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|optimization of digital tools includes_____________.|avoiding automation||ignoring user feedback||monitoring performance and refining workflows||restricting accessibility": {
+    "ans": "Avoiding automation"
+  },
+  "mcq2|what does swot stand for in organizational analysis?|security, workflow, operations, tools||software, workflow, optimization, technology||strengths, weaknesses, opportunities, threats||systems, weaknesses, options, targets": {
+    "ans": "Systems, Weaknesses, Options, Targets"
+  },
+  "mcq2|customizing digital tools is important because _________________|it ensures tools fit the organization’s workflows and culture||it forces employees to adapt to rigid processes||it prevents scalability||it removes the need for monitoring": {
+    "ans": "It removes the need for monitoring"
+  },
+  "mcq2|regular monitoring and training are unnecessary once a digital tool is implemented.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which strategy supports the continuous effectiveness of digital solutions?|avoiding workflow mapping||ignoring employee training||limiting integrations with other systems||regular reviews and updates": {
+    "ans": "Regular reviews and updates"
+  },
+  "mcq2|a key advantage of online income opportunities is:|global access to customers||high entry costs||inflexible working hours||limited market reach": {
+    "ans": "Global access to customers"
+  },
+  "mcq2|digital entrepreneurship refers to:|investing only in stock markets||selling physical goods in a local store||using digital technologies to create and grow businesses online||working only in traditional office jobs": {
+    "ans": "Using digital technologies to create and grow businesses online"
+  },
+  "mcq2|in the context of e-commerce, what can entrepreneurs sell online?|both physical products and digital items||only digital items||only physical products||only services": {
+    "ans": "Only digital items"
+  },
+  "mcq2|what is a common way content creators earn money online?|buying and reselling products||doing data entry jobs||monetizing through ads, sponsorships, or donations||teaching in physical classrooms": {
+    "ans": "Monetizing through ads, sponsorships, or donations"
+  },
+  "mcq2|what monetization method fits a learner who enjoys teaching and wants to build a youtube audience?|offering private lessons only||posting tutorials and monetizing with ads||selling crafts on instagram||writing blog articles only": {
+    "ans": "Writing blog articles only"
   }
 }
