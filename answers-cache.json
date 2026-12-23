@@ -4764,5 +4764,8 @@
   },
   "mcq2|a developer gets an error due to using an undefined variable. what type of error is this?|logical error||name error||runtime error||syntax error": {
     "ans": "Name error"
+  },
+  "mcq2|a student uses an online python environment without installing software. which platform are they likely using?|google colab||idle||notepad||pycharm": {
+    "ans": "Google Colab"
   }
 }
