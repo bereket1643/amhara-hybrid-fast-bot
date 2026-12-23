@@ -3535,5 +3535,65 @@
   },
   "mcq2|identifying the root cause of a problem ensures long-term stability.|false||true": {
     "ans": "False"
+  },
+  "mcq2|interactive dashboards for reporting primarily enhance__________________.|communication gaps||hardware performance||information management and visualization||security": {
+    "ans": "Hardware performance"
+  },
+  "mcq2|what is the main purpose of monitoring systems like nagios or zabbix?|installing software updates automatically||providing real-time visibility, alerts, and performance tracking||replacing it staff||writing code for applications": {
+    "ans": "Providing real-time visibility, alerts, and performance tracking"
+  },
+  "mcq2|encryption of sensitive data addresses which gap?|communication||efficiency||security||workflow": {
+    "ans": "Communication"
+  },
+  "mcq2|what should you do after implementing a solution?|change unrelated settings||forget about the problem||monitor, document, and share results||only restart devices": {
+    "ans": "Monitor, document, and share results"
+  },
+  "mcq2|creative technology use emphasizes:|avoiding experimentation||exploration, problem-solving, flexibility, and collaboration||memorizing software features||strictly following default settings": {
+    "ans": "Strictly following default settings"
+  },
+  "mcq2|why is mapping digital competence important?|to identify strengths and gaps for skill development||to learn one tool only||to reduce collaboration||to replace existing workflows": {
+    "ans": "To replace existing workflows"
+  },
+  "mcq2|after diagnosing a root cause, what is the next step?|develop and test potential solutions||ignore the problem||implement blindly||restart all systems": {
+    "ans": "Develop and test potential solutions"
+  },
+  "mcq2|what is the output of the following code: array_samp = np.array([[5, 2, 6], [9, 3, 7]]); print(array_samp[0, 1])|2||3||5||6": {
+    "ans": "3"
+  },
+  "mcq2|which of the following is not a use of pandas?|creating animated plots||data cleaning||handling missing values||joining datasets": {
+    "ans": "Creating animated plots"
+  },
+  "mcq2|suppose you are tasked with automating repetitive tasks in your workplace. how would you justify the use of python for this purpose?|python cannot interact with other software||python is only used for web development||python is too complex for beginners||python's clean and readable syntax makes it ideal for automating repetitive tasks efficiently": {
+    "ans": "Python's clean and readable syntax makes it ideal for automating repetitive tasks efficiently"
+  },
+  "mcq2|given arr = np.array([10, 20, 30, 40, 50]), what is the output of print(arr[-1])?|10||20||40||50": {
+    "ans": "20"
+  },
+  "mcq2|what is the correct output when converting the list [5, 6, 7, 8, 2] using np.array()?|(5, 6, 7, 8, 2)||[5 6 7 8 2]||[5, 6, 7, 8, 2]||{5, 6, 7, 8, 2}": {
+    "ans": "[5, 6, 7, 8, 2]"
+  },
+  "mcq2|suppose you want to print all numbers in the set x={1,2,3,4,5,6,7} using a loop. which code would you use?|for i in x: print(i)||for x in i: print(i)||if i in x: print(i)||print(x)": {
+    "ans": "for x in i: print(i)"
+  },
+  "mcq2|which python data type would you use to store the value \"alice\"?|boolean||integer||string||tuple": {
+    "ans": "String"
+  },
+  "mcq2|suppose you have a list: my_list = [1, 2, 3, 'list', 3.132, 10, 30]. after executing del my_list[5], what will be the new list?|[1, 2, 3, 'list', 10, 30]||[1, 2, 3, 'list', 3.132, 10]||[1, 2, 3, 'list', 3.132, 30]||[1, 2, 3, 'list', 3.132]": {
+    "ans": "[1, 2, 3, 'list', 3.132, 30]"
+  },
+  "mcq2|what is the main goal of the data acquisition phase?|to create charts||to delete irrelevant data||to import the data efficiently and correctly||to visualize the data": {
+    "ans": "To import the data efficiently and correctly"
+  },
+  "mcq2|what is the output of the following code: fruits = [\"mango\", \"banana\", \"apple\"]; print(fruits[1])|apple||banana||mango||orange": {
+    "ans": "apple"
+  },
+  "mcq2|what is the output of the following code: fruits = [\"apple\", \"banana\", \"mango\"]; print(fruit)|apple banana mango||apple, banana, mango||fruits||print(fruit)": {
+    "ans": "apple, banana, mango"
+  },
+  "mcq2|which function is used to read a csv file in pandas?|pd.import_csv()||pd.load_csv()||pd.read_csv()||pd.write_csv()": {
+    "ans": "pd.read_csv()"
+  },
+  "mcq2|given a = np.array([1,2,3]) and b = np.array([4,5,6]), what is the output of print(a + b)?|[1 2 3]||[3 7 9]||[4 5 6]||[5 7 9]": {
+    "ans": "[5 7 9]"
   }
 }
