@@ -614,5 +614,71 @@
   },
   "mcq2|why is it important to evaluate information found online?|anyone can publish anything online||because evaluation is optional||only experts post online content||the internet blocks all false information": {
     "ans": "The internet blocks all false information"
+  },
+  "mcq2|organizing files into folders and subfolders helps to:|maintain easy access and avoid clutter||make them hidden||reduce storage space only||rename them automatically": {
+    "ans": "Maintain easy access and avoid clutter"
+  },
+  "mcq2|which of these represents a bad file naming practice?|adding version numbers||including the date in yyyy-mm-dd format||using descriptive and consistent words||using special characters like * or ?": {
+    "ans": "Adding version numbers"
+  },
+  "mcq2|which protocol is used for accessing secure websites?|ftp||https||pop3||smtp": {
+    "ans": "HTTPS"
+  },
+  "mcq2|which software is used to open and view websites?|modem||search engine||vpn||web browser": {
+    "ans": "Web Browser"
+  },
+  "mcq2|which windows feature helps recover previous versions of documents?|control panel||file history||paint||task manager": {
+    "ans": "Paint"
+  },
+  "mcq2|why is file and folder management important?|it deletes unnecessary data||it hides private information||it keeps data organized and easy to find||it slows down the computer": {
+    "ans": "It hides private information"
+  },
+  "mcq2|why is file backup important?|it deletes temporary files||it helps organize the desktop||it makes computers faster||it prevents data loss due to accidents or failures": {
+    "ans": "It deletes temporary files"
+  },
+  "mcq2|why is file naming important?|it helps identify the file’s content and purpose easily||it hides files from other users||it makes files run faster||it shortens storage time": {
+    "ans": "It helps identify the file’s content and purpose easily"
+  },
+  "mcq2|why is it important to organize files in folders?|to delete them faster||to hide them from other users||to make it easier to find and manage them||to reduce computer performance": {
+    "ans": "To hide them from other users"
+  },
+  "mcq2|why is sorting files important?|it helps locate and manage content more efficiently||it hides older files||it makes the computer slower||it permanently deletes unused files": {
+    "ans": "It helps locate and manage content more efficiently"
+  },
+  "mcq2|why is the date of publication important?|to compare website designs||to find email contacts||to know the author’s age||to see if the information is current or outdated": {
+    "ans": "To know the author’s age"
+  },
+  "mcq2|using quotes in a search, like \"emperor menelik ii reforms\", helps to:|filter by date||open multiple websites||search for exact phrase||translate web pages": {
+    "ans": "Search for exact phrase"
+  },
+  "mcq2|websites ending in which domain are generally more trustworthy?|.com, .net||.fun, .xyz||.gov, .edu||.tv, .info": {
+    "ans": ".tv, .info"
+  },
+  "mcq2|what can happen if you rely on unreliable digital content?|accurate knowledge||better decision-making||faster research results||misinformation and poor judgments": {
+    "ans": "Faster research results"
+  },
+  "mcq2|what does a file extension indicate?|the file’s color||the file’s creator||the folder name||the program that can open the file": {
+    "ans": "The program that can open the file"
+  },
+  "mcq2|what is bias in digital content?|a balanced view||a one-sided or persuasive opinion||neutral information||verified evidence": {
+    "ans": "A one-sided or persuasive opinion"
+  },
+  "mcq2|what is meant by consistency in file naming?|avoiding capital letters||following the same naming format for similar files||using different styles for every file||using random file names": {
+    "ans": "Following the same naming format for similar files"
+  },
+  "mcq2|what is the main function of a router?|print documents||send data between your network and the internet||store files||translate ip addresses into domain names": {
+    "ans": "Send data between your network and the internet"
+  },
+  "mcq2|what is the main purpose of file transfer?|to change file names||to erase data||to share or store files between devices||to slow down a computer": {
+    "ans": "To share or store files between devices"
+  },
+  "mcq2|when should you perform a file backup?|never||only after deleting files||only once a year||regularly, especially for important documents": {
+    "ans": "Only after deleting files"
+  },
+  "mcq2|when using file explorer, you can search by:|computer brand||file name, extension, or keyword||folder color||shortcut icons": {
+    "ans": "File name, extension, or keyword"
+  },
+  "mcq2|which backup device offers large storage capacity for entire system backups?|bluetooth||cd-rom||external hard drive||flash drive": {
+    "ans": "CD-ROM"
   }
 }
