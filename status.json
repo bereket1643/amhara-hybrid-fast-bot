@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T13:33:12.006Z",
-  "updatedAt": "2026-12-23T14:42:12.040Z",
+  "updatedAt": "2026-12-23T14:43:12.041Z",
   "running": true,
   "currentStudent": "motta_sec1072_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -14,15 +14,9 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 530,
+  "cacheSize": 531,
   "gitWarnings": [],
   "logs": [
-    "[14:09:34] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[14:09:39] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[14:09:44] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[14:09:44] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[14:09:44] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[14:09:44] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[14:09:49] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[14:09:55] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[14:10:00] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
@@ -266,7 +260,13 @@
     "[14:40:56] Submitted quiz: M7 Session 1 Self-check Quiz",
     "[14:40:56] [Course 2] Quiz: M7 Session 2 Self-Check Quiz",
     "[14:41:32] Submitted quiz: M7 Session 2 Self-Check Quiz",
-    "[14:41:32] [Course 2] Quiz: Module 7 Knowledge Assessment Quiz"
+    "[14:41:32] [Course 2] Quiz: Module 7 Knowledge Assessment Quiz",
+    "[14:43:05] Submitted quiz: Module 7 Knowledge Assessment Quiz",
+    "[14:43:05] [Course 2] Quiz: Final Assessment Quiz",
+    "[14:43:10] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[14:43:10] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[14:43:10] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[14:43:10] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)"
   ],
   "results": []
 }
