@@ -4728,5 +4728,17 @@
   },
   "mcq2|digital creativity can improve workflow by _________________.|automating repetitive tasks||avoiding training||removing monitoring||slowing collaboration": {
     "ans": "Automating repetitive tasks"
+  },
+  "mcq2|combining digital creativity with competence mapping enables______________.|better innovation and adaptability||ignoring gaps||reduced technology adoption||rigid adherence to software manuals": {
+    "ans": "Better innovation and adaptability"
+  },
+  "mcq2|integrating new digital tools without customization may lead to______________.|automatic optimization||improved security automatically||inefficiencies and resistance to adoption||perfect workflows": {
+    "ans": "Inefficiencies and resistance to adoption"
+  },
+  "mcq2|which tool is primarily used for monitoring system-level performance on windows?|event viewer||nagios||splunk||wireshark": {
+    "ans": "Event Viewer"
+  },
+  "mcq2|when selecting digital tools, which factor ensures the tool grows with organizational needs?|accessibility||interoperability||scalability||security": {
+    "ans": "Scalability"
   }
 }
