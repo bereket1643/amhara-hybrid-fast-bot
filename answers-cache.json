@@ -311,5 +311,44 @@
   },
   "mcq2|before installing a new application, what should you always check first?|how many ads it has||if your friends use it||the app’s color theme||whether the source is safe and verified": {
     "ans": "Whether the source is safe and verified"
+  },
+  "mcq2|which of the following is not recommended when installing apps?|checking app permissions||downloading apps from unknown sources||installing from official app stores||reading user reviews": {
+    "ans": "Downloading apps from unknown sources"
+  },
+  "mcq2|which of the following may indicate that an application installation failed?|the app icon appears on the desktop||the app updates automatically||the computer restarts normally||the program does not open or shows an error message": {
+    "ans": "The program does not open or shows an error message"
+  },
+  "mcq2|what is the main purpose of uninstalling an application?|to download it again||to remove it and free up space||to restart the device||to update it": {
+    "ans": "To remove it and free up space"
+  },
+  "mcq2|why should you restart your computer after installing or uninstalling software?|to allow the system to apply changes correctly||to delete temporary files||to disconnect from the internet||to make the desktop look different": {
+    "ans": "To allow the system to apply changes correctly"
+  },
+  "mcq2|which of the following is a sign that software might be unsafe or malicious?|it asks for unnecessary permissions or personal information||it comes from a verified source||it is available in the microsoft store||it is regularly updated": {
+    "ans": "It asks for unnecessary permissions or personal information"
+  },
+  "mcq2|which of the following is the safest place to install apps on an android phone?|any website||email attachments||file-sharing apps||google play store": {
+    "ans": "Google Play Store"
+  },
+  "mcq2|why is it important to remove unused or outdated software from a computer?|it disables antivirus protection||it frees up storage space and improves system performance||it makes the device heavier||it reduces internet speed": {
+    "ans": "It frees up storage space and improves system performance"
+  },
+  "mcq2|what tool in windows allows users to uninstall a program manually?|control + alt + delete||file explorer||settings → apps||task manager": {
+    "ans": "Settings → Apps"
+  },
+  "mcq2|which file extension is commonly used for windows installation files?|.docx||.exe||.jpg||.pdf": {
+    "ans": ".exe"
+  },
+  "mcq2|where is the safest place to download and install applications on a windows computer?|microsoft store||random websites||shared usb drives||social media links": {
+    "ans": "Microsoft Store"
+  },
+  "mcq2|what happens when you uninstall an application properly?|the computer deletes all personal data||the program updates automatically||the software and its files are removed from the system||the system shuts down immediately": {
+    "ans": "The software and its files are removed from the system"
+  },
+  "mcq2|what should you do if an application freezes during installation?|delete system files||start multiple installations at once||unplug the computer immediately||wait patiently, or end the task and restart the setup": {
+    "ans": "Start multiple installations at once"
+  },
+  "mcq2|which of the following steps is not a valid way to open microsoft word 2016?|click start → all programs → microsoft office → word 2016||click start → search word 2016 → click||double-click the word 2016 icon on the desktop||right-click the taskbar and select \"close word\"": {
+    "ans": "Right-click the taskbar and select \"Close Word\""
   }
 }
