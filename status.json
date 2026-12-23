@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T18:59:45.096Z",
-  "updatedAt": "2026-12-23T19:37:47.066Z",
+  "updatedAt": "2026-12-23T19:39:47.067Z",
   "running": true,
   "currentStudent": "motta_sec590_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -177,7 +177,13 @@
     "[19:36:54] Submitted quiz: M6 Session 2 Self Check Quiz",
     "[19:36:54] [Course 2] Quiz: M6 Session 3 Self Check Quiz",
     "[19:37:26] Submitted quiz: M6 Session 3 Self Check Quiz",
-    "[19:37:26] [Course 2] Quiz: Module 6 Knowledge Assessment Quiz"
+    "[19:37:26] [Course 2] Quiz: Module 6 Knowledge Assessment Quiz",
+    "[19:38:47] Submitted quiz: Module 6 Knowledge Assessment Quiz",
+    "[19:38:47] [Course 2] Quiz: M7 Session 1 Self-check Quiz",
+    "[19:39:16] Submitted quiz: M7 Session 1 Self-check Quiz",
+    "[19:39:16] [Course 2] Quiz: M7 Session 2 Self-Check Quiz",
+    "[19:39:46] Submitted quiz: M7 Session 2 Self-Check Quiz",
+    "[19:39:46] [Course 2] Quiz: Module 7 Knowledge Assessment Quiz"
   ],
   "results": []
 }
