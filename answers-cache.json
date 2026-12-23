@@ -3060,5 +3060,14 @@
   },
   "mcq2|which of these is not a tip for maintaining clarity in online communication?|avoid jargon unless everyone understands it||hide your key point in the middle of a long paragraph||start with the most important information||use bullet points for multiple ideas": {
     "ans": "Start with the most important information"
+  },
+  "mcq2|which principle ensures that a message is easy to read, understand, and act on?|active listening||clarity||respect||tone": {
+    "ans": "Clarity"
+  },
+  "mcq2|you are working with a team spread across three time zones. the task requires thoughtful review of a proposal. which tool is most suitable?|email with attached document||instant messaging chat||live brainstorming call||phone call": {
+    "ans": "Instant messaging chat"
+  },
+  "mcq2|you need urgent clarification from your teammate about a client issue. which communication method is best?|email||recorded video message||shared google doc with comments||video call": {
+    "ans": "Shared Google Doc with comments"
   }
 }
