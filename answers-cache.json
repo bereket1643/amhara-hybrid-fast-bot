@@ -2949,5 +2949,41 @@
   },
   "mcq2|which practice ensures that collaborators cannot accidentally edit critical sections of a document?|autosave||hiding comments||restricted editing||tracking changes": {
     "ans": "Restricted editing"
+  },
+  "mcq2|what happens during lossy compression?|only the file name is shortened||some data is permanently removed to reduce size||the file is converted to a zip folder||the original file is perfectly preserved": {
+    "ans": "Only the file name is shortened"
+  },
+  "mcq2|what is the difference between lossless and lossy decompression?|both remove extra data during decompression||both restore files exactly without any loss||lossless restores exactly original data; lossy may lose some data||lossy restores exactly original data; lossless may lose some data": {
+    "ans": "Both restore files exactly without any loss"
+  },
+  "mcq2|what is the main purpose of file compression?|to change a file from one format to another||to delete unnecessary files automatically||to encrypt a file for security||to reduce the file size for easier storage and transfer": {
+    "ans": "To reduce the file size for easier storage and transfer"
+  },
+  "mcq2|which of the following is an example of a lossless compression format?|jpeg||mp3||mp4||png": {
+    "ans": "JPEG"
+  },
+  "mcq2|which of the following is not a benefit of file compression?|faster file transfer over the internet||improving file compatibility with certain software||increasing the file’s original size for higher quality||saving storage space on devices and cloud": {
+    "ans": "Increasing the file’s original size for higher quality"
+  },
+  "mcq2|which of these is a common compressed file format?|.docx||.mp3||.txt||.zip": {
+    "ans": ".ZIP"
+  },
+  "mcq2|which tool is widely used to create and extract zip files in windows?|adobe photoshop||microsoft excel||vlc media player||winrar": {
+    "ans": "WinRAR"
+  },
+  "mcq2|which type of file compression permanently removes some data to reduce size?|compressed||encrypted||lossless||lossy": {
+    "ans": "Lossy"
+  },
+  "mcq2|why does someone compress files before sending them via email?|to bypass email attachment size limits||to convert them to a different format automatically||to make them look more professional||to prevent them from being opened by others": {
+    "ans": "To prevent them from being opened by others"
+  },
+  "mcq2|why is file decompression important?|to delete unnecessary files||to encrypt files for cloud storage||to permanently reduce file size||to restore compressed files to their original state": {
+    "ans": "To permanently reduce file size"
+  },
+  "mcq2|computer programming is also known as coding.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|debugging refers to writing new code from scratch.|false||true": {
+    "ans": "True"
   }
 }
