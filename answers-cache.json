@@ -3697,5 +3697,44 @@
   },
   "mcq2|what is a key component of a digital portfolio?|about me section||cover letter||references||salary expectations": {
     "ans": "About Me section"
+  },
+  "mcq2|what is a key feature of canva when creating a cv?|automatic grammar correction||built-in plagiarism checker||drag-and-drop design interface||step-by-step cv builder with guided prompts": {
+    "ans": "Step-by-step CV builder with guided prompts"
+  },
+  "mcq2|what should be avoided in a professional email address?|casual names||company domain||full name||professional title": {
+    "ans": "Professional title"
+  },
+  "mcq2|what should be included in the 'work samples' section?|family photos||favorite books||personal hobbies||project descriptions": {
+    "ans": "Project descriptions"
+  },
+  "mcq2|suppose you want to make a web page interactive and allow users to submit information. based on the session objectives, which html feature would you most likely use?|css stylesheets||html forms||javascript libraries||php scripts": {
+    "ans": "HTML forms"
+  },
+  "mcq2|what does the <img> tag require to display an image?|alt only||href||src||title": {
+    "ans": "src"
+  },
+  "mcq2|what is the correct sequence of steps that occur when you open a web page in your browser?|browser renders the page ? browser sends a request ? server processes the request ? you see the web page||browser sends a request ? server processes the request ? browser renders the page ? you see the web page||server processes the request ? browser sends a request ? browser renders the page ? you see the web page||you see the web page ? browser sends a request ? server processes the request ? browser renders the page": {
+    "ans": "Browser renders the page ? Browser sends a request ? Server processes the request ? You see the web page"
+  },
+  "mcq2|which html tag is used to create a hyperlink?|<a>||<h1>||<img>||<p>": {
+    "ans": "<a>"
+  },
+  "mcq2|which html tag is used to define the largest heading on a webpage?|<h1>. . . .</h1>||<h2>. . . .</h2>||<h4>. . . .</h4>||<h5>. . . </h5>": {
+    "ans": "<h5>. . . </h5>"
+  },
+  "mcq2|which is the correct order of basic structure in an html file?|<!doctype>, <head>, <body>, <html>||<!doctype>, <html>, <head>, <body>||<head>, <html>, <body>||<html>, <body>, <head>": {
+    "ans": "<head>, <html>, <body>"
+  },
+  "mcq2|which of the following is the basic building block of a web page?|css||html||javascript||php": {
+    "ans": "JavaScript"
+  },
+  "mcq2|which tag contains metadata like the page title and styles?|<body>||<head>||<html>||<title>": {
+    "ans": "<title>"
+  },
+  "mcq2|why is it important to save your html file with a .html extension before opening it in a browser?|so that the browser recognizes and renders it as a web page.||so that the file can be opened in a text editor.||so that the file can be printed.||so that the file is protected from viruses.": {
+    "ans": "So that the browser recognizes and renders it as a web page."
+  },
+  "mcq2|why is understanding the structure of an html document important for web development?|it helps in creating and organizing webpage content effectively||it is not required for building websites||it is only necessary for graphic designers||it is only used for server-side programming": {
+    "ans": "It is only necessary for graphic designers"
   }
 }
