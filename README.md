@@ -1,1 +1,0 @@
-# amhara-hybrid-fast-bot
