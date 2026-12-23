@@ -4261,5 +4261,38 @@
   },
   "mcq2|monitoring systems like nagios or zabbix primarily help with:|editing system files||installing hardware||real-time visibility of it infrastructure||running antivirus scans": {
     "ans": "Real-time visibility of IT infrastructure"
+  },
+  "mcq2|what is the purpose of the 5 whys technique?|to document errors||to identify the root cause of a problem||to monitor networks||to update software": {
+    "ans": "To identify the root cause of a problem"
+  },
+  "mcq2|which of the following is not a common organizational gap?|communication||efficiency||marketing strategy||security": {
+    "ans": "Marketing strategy"
+  },
+  "mcq2|which of the following is a common hardware issue?|cpu overheating||malware infection||phishing attack||synchronization failure": {
+    "ans": "Phishing attack"
+  },
+  "mcq2|regular updates and user training are part of which strategy?|initial implementation only||needs analysis||optimization of digital tools||workflow mapping": {
+    "ans": "Optimization of digital tools"
+  },
+  "mcq2|which strategy is part of optimizing digital tools after implementation?|continuous monitoring, updates, and training||ignoring user feedback||only installing new tools||reducing workflow documentation": {
+    "ans": "Continuous monitoring, updates, and training"
+  },
+  "mcq2|task automation helps address which organizational gap?|communication||efficiency||marketing||security": {
+    "ans": "Security"
+  },
+  "mcq2|planning digital skill growth should include:|avoiding reflection||clear goals, resources, practice, and timeline||ignoring current gaps||using one tool repeatedly": {
+    "ans": "Clear goals, resources, practice, and timeline"
+  },
+  "mcq2|cloud solutions are used for:|centralized storage and remote access||malware detection||task automation only||visualizing workflow inefficiencies": {
+    "ans": "Malware detection"
+  },
+  "mcq2|automation in digital workflows primarily helps:|ignore communication gaps||increase security risks||reduce repetitive manual effort||replace employees": {
+    "ans": "Replace employees"
+  },
+  "mcq2|which siem platform helps monitor security threats?|event viewer||splunk||task manager||zabbix": {
+    "ans": "Splunk"
+  },
+  "mcq2|root cause analysis (rca) is best for:|complex or recurring problems||minor issues only||simple network troubleshooting||updating hardware": {
+    "ans": "Minor issues only"
   }
 }
