@@ -4692,5 +4692,26 @@
   },
   "mcq2|when is the best time to post content for maximum engagement?|anytime without planning||late at night only||when you are busy||when your audience is most active": {
     "ans": "When your audience is most active"
+  },
+  "mcq2|you want to include your own photo in a canva design. what should you do?|click “download”||close canva||use text tool||use “upload” and drag the image into the design": {
+    "ans": "Use “Upload” and drag the image into the design"
+  },
+  "mcq2|after publishing your video, you want more people to watch it. what is the best action?|delete and re-upload||keep the link private||share it on social media platforms||turn off comments": {
+    "ans": "Keep the link private"
+  },
+  "mcq2|before publishing your project, you notice spelling errors and low-quality images. what should you do?|change the platform||ignore errors and upload||publish immediately to save time||revise and improve the final version": {
+    "ans": "Revise and improve the final version"
+  },
+  "mcq2|which networking term refers to the name of a wi-fi network?|dns||ip address||mac address||ssid": {
+    "ans": "SSID"
+  },
+  "mcq2|which troubleshooting step involves restoring a system to a previous working state?|network reset||reinstalling drivers||system back up||system restore": {
+    "ans": "System Restore"
+  },
+  "mcq2|which soft skill is essential for working effectively in a team?|coding skill||hardware repair||teamwork and collaboration||typing speed": {
+    "ans": "Teamwork and collaboration"
+  },
+  "mcq2|what does software developers do?|designing, developing, testing, and maintaining software||installing applications only||repairing physical devices||writing only hardware instructions": {
+    "ans": "Designing, developing, testing, and maintaining software"
   }
 }
