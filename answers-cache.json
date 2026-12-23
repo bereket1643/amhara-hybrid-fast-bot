@@ -2706,5 +2706,44 @@
   },
   "mcq2|what does removing document properties and personal information do?|automatically encrypts the file||creates multiple copies||deletes the document||prevents unauthorized access by hiding author details and metadata": {
     "ans": "Prevents unauthorized access by hiding author details and metadata"
+  },
+  "mcq2|which of the following is a best practice for maintaining privacy?|leaving documents unlocked||regularly reviewing privacy preferences||share passwords with colleagues||using the same password for all accounts": {
+    "ans": "Regularly reviewing privacy preferences"
+  },
+  "mcq2|which of the following is a risk of ignoring privacy settings?|accidental sharing of confidential information||automatic password creation||faster document loading||improved collaboration": {
+    "ans": "Accidental sharing of confidential information"
+  },
+  "mcq2|which option limits what collaborators can do in shared documents?|“copy and share” mode||“edit freely” mode||“full control” mode||“view only” or “restricted access” mode": {
+    "ans": "“View only” or “Restricted Access” mode"
+  },
+  "mcq2|which type of privacy setting controls who can open, edit, or copy a specific document?|account-level privacy||collaboration privacy||device privacy||file-level privacy": {
+    "ans": "Account-Level Privacy"
+  },
+  "mcq2|why are privacy settings important in productivity software like word, excel, and powerpoint?|to allow everyone to edit documents freely||to make documents colorful||to protect sensitive data and maintain confidentiality||to share files on social media": {
+    "ans": "To protect sensitive data and maintain confidentiality"
+  },
+  "mcq2|a user reports “dns configuration errors.” what does this mean?|the device cannot translate domain names into ip addresses||the firewall is disabled||the router has overheated||the wi-fi password is incorrect": {
+    "ans": "The device cannot translate domain names into IP addresses"
+  },
+  "mcq2|application freezing or crashing is commonly caused by:|a strong wi-fi signal||an updated operating system||high screen brightness||outdated version, low memory, or corrupted files": {
+    "ans": "Outdated version, low memory, or corrupted files"
+  },
+  "mcq2|if a router frequently disconnects from the internet, which action is most appropriate?|change the power cable frequently||connect more devices to test it||disable wi-fi security||update router firmware and keep it in a cool, ventilated place": {
+    "ans": "Update router firmware and keep it in a cool, ventilated place"
+  },
+  "mcq2|network problems never result from incorrect settings or outdated drivers.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|restarting a device or clearing cache can help fix app performance issues.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|updating router firmware and relocating the router can help improve wi-fi signal strength.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what is the most likely reason a user’s device cannot detect any wi-fi network?|corrupted driver||incorrect ip address||router turned off or out of range||wrong password": {
+    "ans": "Wrong password"
+  },
+  "mcq2|when an app fails to install or update, one possible cause is:|full battery charge||incorrect wi-fi password||insufficient storage or compatibility issues||missing antivirus": {
+    "ans": "Missing antivirus"
   }
 }
