@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T15:10:03.848Z",
-  "updatedAt": "2026-12-23T15:38:05.334Z",
+  "updatedAt": "2026-12-23T15:39:05.334Z",
   "running": true,
   "currentStudent": "motta_sec721_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -159,7 +159,11 @@
     "[15:37:49] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[15:37:49] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[15:37:56] Submitted quiz: M2 Session 4 Self-check Quiz",
-    "[15:37:56] [Course 2] Quiz: M2 Session 5 Self-check Quiz"
+    "[15:37:56] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
+    "[15:38:20] Submitted quiz: M2 Session 5 Self-check Quiz",
+    "[15:38:20] [Course 2] Quiz: Module Two Knowledge Assesment Quiz",
+    "[15:39:01] Submitted quiz: Module Two Knowledge Assesment Quiz",
+    "[15:39:01] [Course 2] Quiz: M3 Session 1 Self-check Quiz"
   ],
   "results": []
 }
