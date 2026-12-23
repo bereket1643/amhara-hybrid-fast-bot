@@ -2820,5 +2820,32 @@
   },
   "mcq2|which option allows a printer to be accessed by multiple users on the same network?|airplane mode||bluetooth pairing||file encryption||printer sharing": {
     "ans": "Printer sharing"
+  },
+  "mcq2|which tab is used to manage paragraph alignment and line spacing?|home||insert||layout||review": {
+    "ans": "Layout"
+  },
+  "mcq2|which view is best for reading documents without editing tools visible?|outline||print layout||read mode||web layout": {
+    "ans": "Read Mode"
+  },
+  "mcq2|which wireless technology is primarily used for connecting headphones and keyboards?|bluetooth||nfc||wi-fi||wi-fi direct": {
+    "ans": "Wi-Fi Direct"
+  },
+  "mcq2|a ddos attack floods a website with traffic to make it inaccessible.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|disconnecting a device from the internet is unnecessary when a cyber threat is detected.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|sql injection (sqli) attacks target poorly designed websites to steal sensitive data.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what does a denial-of-service (dos) attack do?|deletes all your files||floods a target server with traffic, making it offline||sends phishing emails||steals passwords from your computer": {
+    "ans": "Floods a target server with traffic, making it offline"
+  },
+  "mcq2|what is the main purpose of multi-factor authentication (mfa/2fa)?|to automatically back up files||to block malware||to require two proofs of identity for account access||to speed up login times": {
+    "ans": "To require two proofs of identity for account access"
+  },
+  "mcq2|which of the following is a recommended step after detecting a cyber threat?|all of the above||change passwords on a clean device||disconnect from the internet||scan for malware": {
+    "ans": "All of the above"
   }
 }
