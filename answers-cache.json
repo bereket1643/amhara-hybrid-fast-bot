@@ -389,5 +389,41 @@
   },
   "mcq2|which microsoft office program is most suitable for preparing visual presentations?|microsoft access||microsoft excel||microsoft powerpoint||microsoft word": {
     "ans": "Microsoft Access"
+  },
+  "mcq2|what is the correct order when booting a computer?|load os → power on → log in||log in → power on → load os||power on → load os → log in||power on → log in → load os": {
+    "ans": "Power on → Load OS → Log in"
+  },
+  "mcq2|which of the following is an example of productivity software?|facebook||google chrome||microsoft excel||tiktok": {
+    "ans": "Microsoft Excel"
+  },
+  "mcq2|what is the purpose of logging off?|to delete temporary files||to disconnect your account securely||to restart the system||to turn off the computer": {
+    "ans": "To turn off the computer"
+  },
+  "mcq2|in excel, what is a cell?|a folder location||a paragraph of text||a slide in a presentation||the intersection of a row and a column": {
+    "ans": "The intersection of a row and a column"
+  },
+  "mcq2|which of the following is a safe source for installing software on windows?|microsoft store||random blogs||social media links||unknown email attachments": {
+    "ans": "Microsoft Store"
+  },
+  "mcq2|which of the following devices is mainly used for data input?|keyboard||monitor||printer||speaker": {
+    "ans": "Keyboard"
+  },
+  "mcq2|what is a digital device?|a battery-powered radio||a manual calculator||a mechanical tool that runs without electricity||an electronic machine that processes and stores digital data": {
+    "ans": "An electronic machine that processes and stores digital data"
+  },
+  "mcq2|which component displays visual output to the user?|cpu||keyboard||monitor||usb drive": {
+    "ans": "Monitor"
+  },
+  "mcq2|which key combination makes selected text bold in microsoft word?|ctrl + b||ctrl + i||ctrl + l||ctrl + u": {
+    "ans": "Ctrl + U"
+  },
+  "mcq2|which device is not a computing device?|laptop||refrigerator||smartphone||tablet": {
+    "ans": "Refrigerator"
+  },
+  "mcq2|what file type is commonly used for windows installers?|.exe||.jpg||.mp3||.txt": {
+    "ans": ".exe"
+  },
+  "mcq2|what does an operating system do?|designs websites||manages hardware and software resources||plays music only||transfers data between users": {
+    "ans": "Manages hardware and software resources"
   }
 }
