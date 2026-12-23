@@ -1709,5 +1709,14 @@
   },
   "mcq2|which of this tools is desktop-based?|gmail||google classroom||microsoft excel||moodle": {
     "ans": "Microsoft Excel"
+  },
+  "mcq2|you are using social media. which behavior is ethical?|copying posts without credit||cyberbullying others||respecting others online||sharing fake news": {
+    "ans": "Respecting others online"
+  },
+  "mcq2|you want to share files between two computers without internet, what device can you use to transfer files offline?|monitor||printer||speaker||usb drive": {
+    "ans": "USB drive"
+  },
+  "mcq2|you want to delete a file you no longer need. what should you do?|delete it||move it||rename it||save it": {
+    "ans": "Save it"
   }
 }
