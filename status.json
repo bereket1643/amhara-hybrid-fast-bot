@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T20:46:23.769Z",
-  "updatedAt": "2026-12-23T21:27:25.724Z",
+  "updatedAt": "2026-12-23T21:28:48.191Z",
   "running": true,
   "currentStudent": "motta_sec501_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -233,7 +233,10 @@
     "[21:25:53] Submitted quiz: M7 Session 2 Self-Check Quiz",
     "[21:25:53] [Course 2] Quiz: Module 7 Knowledge Assessment Quiz",
     "[21:27:13] Submitted quiz: Module 7 Knowledge Assessment Quiz",
-    "[21:27:13] [Course 2] Quiz: Final Assessment Quiz"
+    "[21:27:13] [Course 2] Quiz: Final Assessment Quiz",
+    "[21:28:42] Submitted quiz: Final Assessment Quiz",
+    "[21:28:45] [Course 2] R3 Pass 2: 1 note(s) (x8)...",
+    "[21:28:48] [Course 2] Certificate is OPEN!"
   ],
   "results": []
 }
