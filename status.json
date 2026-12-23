@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-23T20:46:23.769Z",
-  "updatedAt": "2026-12-23T22:07:25.742Z",
+  "updatedAt": "2026-12-23T22:08:25.743Z",
   "running": true,
   "currentStudent": "motta_sec501_@gmail.com",
   "currentStep": "Course 4 (GEMINI)...",
@@ -17,12 +17,6 @@
   "cacheSize": 1571,
   "gitWarnings": [],
   "logs": [
-    "[21:39:02] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[21:39:02] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[21:39:06] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[21:39:09] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[21:39:14] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[21:39:22] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[21:39:22] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[21:39:22] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[21:39:22] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
@@ -266,7 +260,13 @@
     "[22:07:03] Submitted quiz: M3-Session 1 Self Check 1 Quiz",
     "[22:07:03] [Course 4] Quiz: M3-Session 2 Self Check 1 Quiz",
     "[22:07:22] Submitted quiz: M3-Session 2 Self Check 1 Quiz",
-    "[22:07:22] [Course 4] Quiz: M3-Session 3 Self Check 1 Quiz"
+    "[22:07:22] [Course 4] Quiz: M3-Session 3 Self Check 1 Quiz",
+    "[22:07:43] Submitted quiz: M3-Session 3 Self Check 1 Quiz",
+    "[22:07:43] [Course 4] Quiz: M3-Session 4 Self Check 1 Quiz",
+    "[22:08:02] Submitted quiz: M3-Session 4 Self Check 1 Quiz",
+    "[22:08:02] [Course 4] Quiz: M3-Session 5 Self Check 1 Quiz",
+    "[22:08:20] Submitted quiz: M3-Session 5 Self Check 1 Quiz",
+    "[22:08:20] [Course 4] Quiz: M3-Session 6 Self Check 1 Quiz"
   ],
   "results": []
 }
