@@ -202,5 +202,45 @@
   },
   "mcq2|correct sequence for using chatgpt:|open tool → response → type prompt → refine||open tool → type prompt → get response → refine||refine → open tool → type prompt → response||type prompt → open tool → get response → refine": {
     "ans": "Refine → Open tool → Type prompt → Response"
+  },
+  "mcq2|what is the main function of a dashboard?|delete files||print documents||send emails||show overview": {
+    "ans": "Show overview"
+  },
+  "mcq2|you compare two sources before using them, what skill is this?|copying||deleting||evaluating||sorting": {
+    "ans": "Sorting"
+  },
+  "chk2|1. arrange the steps for sharing file via google drive click share open google drive copy link set permission select file|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|you want to make text bold in word. which shortcut do you use?|ctrl + b||ctrl + i||ctrl + p||ctrl + u": {
+    "ans": "Ctrl + B"
+  },
+  "chk2|word excel powerpoint|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|which of the following is a cybercrime?|hacking accounts without permission||posting photos||sending emails||using search engines": {
+    "ans": "Hacking accounts without permission"
+  },
+  "mcq2|you accidentally spilled water on your laptop. what should you do immediately?|continue using||install antivirus||restart device||turn off device": {
+    "ans": "Turn off device"
+  },
+  "mcq2|you type www.google.com, what is this?|app||file||folder||url": {
+    "ans": "Folder"
+  },
+  "mcq2|you need to present your project to the class. what should you use?|excel||notepad||powerpoint||word": {
+    "ans": "PowerPoint"
+  },
+  "mcq2|you receive a message from a friend asking for money urgently. what should you do?|ignore all messages forever||send immediately||share password first||verify through another channel": {
+    "ans": "Send immediately"
+  },
+  "mcq2|your application keeps crashing when opened. what is the likely cause?|broken screen||low battery||network cable||software error": {
+    "ans": "Software error"
+  },
+  "mcq2|you need a record of communication for future reference. what should you use?|chat||email||phone call||video": {
+    "ans": "Email"
   }
 }
