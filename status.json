@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T04:04:42.698Z",
-  "updatedAt": "2026-12-24T04:31:48.698Z",
+  "updatedAt": "2026-12-24T04:31:50.288Z",
   "running": true,
   "currentStudent": "motta_sec800_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -11,7 +11,7 @@
     "2"
   ],
   "totalStudents": 1,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 1592,
   "gitWarnings": [],
   "logs": [
@@ -153,7 +153,28 @@
     "[04:31:05] [Course 2] Quiz: M6 Session 2 Self Check Quiz",
     "[04:31:24] Submitted quiz: M6 Session 2 Self Check Quiz",
     "[04:31:27] [Course 2] Quiz: M6 Session 3 Self Check Quiz",
-    "[04:31:48] Submitted quiz: M6 Session 3 Self Check Quiz"
+    "[04:31:48] Submitted quiz: M6 Session 3 Self Check Quiz",
+    "[04:31:50] [OK] Pushed progress to main (motta_sec800_@gmail.com-c2)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec800_@gmail.com",
+      "ok": true,
+      "durationSec": 1626,
+      "notesDone": 363,
+      "quizzesDone": 51,
+      "questionsAnswered": 748,
+      "cacheHits": 745,
+      "apiCalls": 3,
+      "ollamaCalls": 0,
+      "lastEngine": "GEMINI",
+      "fallbackGuesses": 1,
+      "unsupported": 6,
+      "skipped": 0,
+      "certs": {
+        "2": "LOCKED"
+      },
+      "error": ""
+    }
+  ]
 }
