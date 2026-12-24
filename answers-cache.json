@@ -5073,5 +5073,20 @@
   },
   "mcq2|multiple authors are collaborating on a shared microsoft word document. they need to monitor every change made by each contributor, give feedback without directly changing the original content, compare different versions of the document, and decide whether to accept or reject specific edits. which set of microsoft word tools best supports these requirements?|design tab options like themes and document formatting||insert tab features such as text box, object, and header/footer||mail merge with preview results and finish & merge||review tab tools including track changes, comments, compare, and accept/reject changes": {
     "ans": "Review tab tools including Track Changes, Comments, Compare, and Accept/Reject Changes"
+  },
+  "mcq2|before compressing files, what should the student do?|delete all files||open internet browser||rename the computer||select the required files or folder": {
+    "ans": "Select the required files or folder"
+  },
+  "mcq2|you want to discuss a sensitive organizational issue safely. which method is best?|blog post||open twitter thread||private message or closed group||public facebook post": {
+    "ans": "Private message or closed group"
+  },
+  "mcq2|in capcut, you want to remove a section in the middle of a video. what should you do first?|add music||export video||resize video||split the clip": {
+    "ans": "Split the clip"
+  },
+  "mcq2|a company employee logs into a public wi-fi network at a café and accesses the company’s internal system without using any protection. later, unauthorized access to company data is detected. what is the most likely security failure?|lack of vpn usage on public networks||outdated hardware||poor file naming||weak password policy": {
+    "ans": "Lack of VPN usage on public networks"
+  },
+  "mcq2|what does a dns configuration error prevent?|connecting to wi-fi signal||running applications||translating domain names into ip addresses||updating drivers": {
+    "ans": "Translating domain names into IP addresses"
   }
 }
