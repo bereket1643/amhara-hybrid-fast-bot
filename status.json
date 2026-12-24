@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T10:22:27.839Z",
-  "updatedAt": "2026-12-24T10:51:29.623Z",
+  "updatedAt": "2026-12-24T10:52:29.624Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -171,7 +171,13 @@
     "[10:50:34] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3405459&cmid=683&page=9 -> UND_ERR_CONNECT_TIMEOUT",
     "[10:50:46] [WARN] [Retry 2/5 in 3s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3405459&cmid=683&page=9 -> UND_ERR_CONNECT_TIMEOUT",
     "[10:50:59] [WARN] [Retry 3/5 in 4.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3405459&cmid=683&page=9 -> UND_ERR_CONNECT_TIMEOUT",
-    "[10:51:14] [WARN] [Retry 4/5 in 6s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3405459&cmid=683&page=9 -> UND_ERR_CONNECT_TIMEOUT"
+    "[10:51:14] [WARN] [Retry 4/5 in 6s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3405459&cmid=683&page=9 -> UND_ERR_CONNECT_TIMEOUT",
+    "[10:51:32] [WARN] Quiz error (M5 Session 2 Self Check Quiz): fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3405459&cmid=683&page=9",
+    "[10:51:32] [Course 2] Quiz: M5 Session 3 Self Checck Quiz",
+    "[10:51:45] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3406055&cmid=682 -> UND_ERR_CONNECT_TIMEOUT",
+    "[10:51:59] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3406055&cmid=682&page=1 -> UND_ERR_CONNECT_TIMEOUT",
+    "[10:52:13] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3406055&cmid=682&page=2 -> UND_ERR_CONNECT_TIMEOUT",
+    "[10:52:27] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3406055&cmid=682&page=3 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
