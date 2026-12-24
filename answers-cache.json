@@ -4940,5 +4940,20 @@
   },
   "mcq2|corrupted files may prevent apps from opening.|false||true": {
     "ans": "True"
+  },
+  "mcq2|which is a common feature of proprietary software?|community driven||free modification||requires license||source code is public": {
+    "ans": "Requires license"
+  },
+  "mcq2|which step involves creating your own copy of a github repository?|deploying||eliminating||forking||testing": {
+    "ans": "Forking"
+  },
+  "mcq2|which sdlc method is sequential and step-by-step?|agile||devops||scrum||waterfall": {
+    "ans": "Waterfall"
+  },
+  "mcq2|which platform integrates devops features?|facebook||gitlab||ms word||vlc": {
+    "ans": "GitLab"
+  },
+  "mcq2|which type of developer creates the user interface?|back-end developer||database admin||front-end developer||network engineer": {
+    "ans": "Front-end developer"
   }
 }
