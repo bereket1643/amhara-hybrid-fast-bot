@@ -5169,5 +5169,8 @@
   },
   "mcq2|a team is working on a large software project. different developers accidentally overwrite each other's code changes, causing conflicts. which tool would best solve this problem?|file compression tool||image editing software||version control system||word processor": {
     "ans": "Version control system"
+  },
+  "mcq2|a user notices repeated small unauthorized transactions. what is the best action?|delete transaction history||ignore them||immediately report to the bank and block the account if necessary||share account details online": {
+    "ans": "Share account details online"
   }
 }
