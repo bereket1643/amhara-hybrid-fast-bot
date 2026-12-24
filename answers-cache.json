@@ -5184,5 +5184,11 @@
   },
   "mcq2|a teacher wants to create a digital portfolio to apply for a new teaching position. based on the information provided, which combination of elements would most strategically strengthen their application and demonstrate their professional growth?|focusing solely on student testimonials and classroom photos.||highlighting lesson plans, digital resources, and teaching philosophy, while also including evidence of professional growth and commitment.||including unrelated personal hobbies and interests.||only listing previous job titles and years of experience.": {
     "ans": "Highlighting lesson plans, digital resources, and teaching philosophy, while also including evidence of professional growth and commitment."
+  },
+  "mcq2|a form has a field \"age\". the validation script should ensure the age is a number between 1 and 120. which validation order is most logical?|check if empty ? check if numeric ? check range.||check numeric first, then empty, then range.||check range ? check numeric ? check empty.||only check range; empty will automatically fail.": {
+    "ans": "Check if empty ? Check if numeric ? Check range."
+  },
+  "mcq2|a client wants a \"news\" section on their homepage where the most recent three blog posts automatically appear, with title and excerpt. they do not want to manually update this section each time. which wordpress feature should you use?|create static pages for each news item.||install an e-commerce plugin.||set the homepage to display a \"posts page\" and use a wp_query loop or a recent posts widget.||use a custom menu and add links manually.": {
+    "ans": "Set the homepage to display a \"Posts page\" and use a WP_Query loop or a recent posts widget."
   }
 }
