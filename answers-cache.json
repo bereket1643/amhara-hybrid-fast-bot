@@ -5031,5 +5031,11 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|which best describes promotion in digital content?|actively increasing awareness and engagement||backing up files||compressing images||editing your video before publishing": {
+    "ans": "Actively increasing awareness and engagement"
+  },
+  "mcq2|which tool can be used to combine multiple media types?|audacity||canva||google docs||microsoft word": {
+    "ans": "Canva"
   }
 }
