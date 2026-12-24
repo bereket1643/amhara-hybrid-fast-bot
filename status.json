@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T07:27:50.395Z",
-  "updatedAt": "2026-12-24T09:48:52.202Z",
+  "updatedAt": "2026-12-24T09:49:52.203Z",
   "running": true,
   "currentStudent": "motta_sec775_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,12 +17,6 @@
   "cacheSize": 1675,
   "gitWarnings": [],
   "logs": [
-    "[09:06:36] Submitted quiz: M1 Session 4 Self Check Quiz",
-    "[09:06:36] [Course 2] Quiz: Module 1 Knowledge Assessment Quiz",
-    "[09:07:54] Submitted quiz: Module 1 Knowledge Assessment Quiz",
-    "[09:07:54] [Course 2] Quiz: M2 Session 1 Self-check Quiz",
-    "[09:08:23] Submitted quiz: M2 Session 1 Self-check Quiz",
-    "[09:08:23] [Course 2] Quiz: M2 Session 2 Self-check Quiz",
     "[09:08:51] Submitted quiz: M2 Session 2 Self-check Quiz",
     "[09:08:51] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
     "[09:09:21] Submitted quiz: M2 Session 3 Self-check Quiz",
@@ -266,7 +260,13 @@
     "[09:48:30] Submitted quiz: Final Assessment Quiz",
     "[09:48:30] [Course 4] Certificate still locked — recovery round 2/3...",
     "[09:48:31] [Course 4] R2 Pass 1: 95 note(s) (x8)...",
-    "[09:48:43] [Course 4] Quiz: M1-Session1 Self Check 1 Quiz"
+    "[09:48:43] [Course 4] Quiz: M1-Session1 Self Check 1 Quiz",
+    "[09:49:04] Submitted quiz: M1-Session1 Self Check 1 Quiz",
+    "[09:49:04] [Course 4] Quiz: M1 Session 2 Self Check 1 Quiz",
+    "[09:49:22] Submitted quiz: M1 Session 2 Self Check 1 Quiz",
+    "[09:49:22] [Course 4] Quiz: M1-Session 3 Self Check 1 Quiz",
+    "[09:49:41] Submitted quiz: M1-Session 3 Self Check 1 Quiz",
+    "[09:49:41] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz"
   ],
   "results": [
     {
