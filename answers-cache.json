@@ -4907,5 +4907,14 @@
   },
   "mcq2|which of the following is an example of distributing content via email?|adding images to canva||posting on instagram||sending a newsletter with project link||uploading video to youtube": {
     "ans": "Sending a newsletter with project link"
+  },
+  "mcq2|account management helps identify and authenticate users.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|the best password example is:|123456||mihretu1990||password123||sun!river#93": {
+    "ans": "Sun!River#93"
+  },
+  "mcq2|ddos attacks aim to overload systems and make them unavailable.|false||true": {
+    "ans": "True"
   }
 }
