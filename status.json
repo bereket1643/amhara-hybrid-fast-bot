@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T10:22:27.839Z",
-  "updatedAt": "2026-12-24T11:22:29.637Z",
+  "updatedAt": "2026-12-24T11:23:29.637Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -15,8 +15,6 @@
   "cacheSize": 1682,
   "gitWarnings": [],
   "logs": [
-    "[10:22:58] [Course 2] Quiz: M1 Session 3 Self Check Quiz",
-    "[10:22:59] [Course 2] Quiz: M1 Session 4 Self Check Quiz",
     "[10:22:59] [Course 2] Quiz: Module 1 Knowledge Assessment Quiz",
     "[10:23:00] [Course 2] Quiz: M2 Session 1 Self-check Quiz",
     "[10:23:01] [Course 2] Quiz: M2 Session 2 Self-check Quiz",
@@ -264,7 +262,9 @@
     "[11:20:57] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/course/view.php?id=2&section=40 -> UND_ERR_CONNECT_TIMEOUT",
     "[11:21:01] [Course 2] R3 Pass 1: 121 note(s) (x8)...",
     "[11:21:12] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/page/view.php?id=3 -> UND_ERR_CONNECT_TIMEOUT",
-    "[11:21:48] [Course 2] Quiz: M1 Session 2 Self Check Quiz"
+    "[11:21:48] [Course 2] Quiz: M1 Session 2 Self Check Quiz",
+    "[11:23:09] Submitted quiz: M1 Session 2 Self Check Quiz",
+    "[11:23:09] [Course 2] Quiz: M1 Session 3 Self Check Quiz"
   ],
   "results": []
 }
