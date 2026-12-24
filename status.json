@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T07:27:50.395Z",
-  "updatedAt": "2026-12-24T09:37:52.201Z",
+  "updatedAt": "2026-12-24T09:38:52.200Z",
   "running": true,
   "currentStudent": "motta_sec775_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,10 +17,6 @@
   "cacheSize": 1674,
   "gitWarnings": [],
   "logs": [
-    "[08:56:23] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[08:56:23] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[08:56:23] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[08:56:24] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[08:56:24] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[08:56:24] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
     "[08:56:24] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
@@ -266,7 +262,11 @@
     "[09:36:34] [Course 4] R1 Pass 1: 94 note(s) (x8)...",
     "[09:36:46] [Course 4] Quiz: M1-Session1 Self Check 1 Quiz",
     "[09:37:06] Submitted quiz: M1-Session1 Self Check 1 Quiz",
-    "[09:37:06] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz"
+    "[09:37:06] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz",
+    "[09:37:55] Submitted quiz: Module 1 Knowledge Assessment Question Quiz",
+    "[09:37:55] [Course 4] Quiz: Module 2 Knowledge Assesment Quiz",
+    "[09:38:44] Submitted quiz: Module 2 Knowledge Assesment Quiz",
+    "[09:38:44] [Course 4] Quiz: Module 3 Knowldge Assesment Quiz"
   ],
   "results": [
     {
