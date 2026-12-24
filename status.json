@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T12:26:28.056Z",
-  "updatedAt": "2026-12-24T14:21:29.744Z",
+  "updatedAt": "2026-12-24T14:22:29.744Z",
   "running": true,
   "currentStudent": "motta_sec587_@gmail.com",
   "currentStep": "Course 4 (GEMINI)...",
@@ -17,10 +17,6 @@
   "cacheSize": 1699,
   "gitWarnings": [],
   "logs": [
-    "[12:55:57] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[12:55:57] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[12:55:57] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[12:55:57] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[12:55:57] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[12:55:57] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
     "[12:55:57] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
@@ -266,7 +262,11 @@
     "[14:20:24] Submitted quiz: M3-Session 5 Self Check 1 Quiz",
     "[14:20:24] [Course 4] Quiz: M5-Session 1 Self Check 1 Quiz",
     "[14:21:01] Submitted quiz: M5-Session 1 Self Check 1 Quiz",
-    "[14:21:04] [Course 4] Quiz: M3-Session 6 Self Check 1 Quiz"
+    "[14:21:04] [Course 4] Quiz: M3-Session 6 Self Check 1 Quiz",
+    "[14:21:38] Submitted quiz: M3-Session 6 Self Check 1 Quiz",
+    "[14:21:38] [Course 4] Quiz: M5-Session 2 Self Check 1 Quiz",
+    "[14:22:09] Submitted quiz: M5-Session 2 Self Check 1 Quiz",
+    "[14:22:12] [Course 4] Quiz: M3-Session 7 Self Check 1 Quiz"
   ],
   "results": []
 }
