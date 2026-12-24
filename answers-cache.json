@@ -5142,5 +5142,8 @@
   },
   "mcq2|which example describes embedded software?|a mobile game||a text editor||a website||software for washing machines": {
     "ans": "Software for washing machines"
+  },
+  "mcq2|programming is:|browsing websites||formatting files||installing hardware||writing instructions for computers": {
+    "ans": "Writing instructions for computers"
   }
 }
