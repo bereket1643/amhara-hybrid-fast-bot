@@ -4955,5 +4955,14 @@
   },
   "mcq2|which type of developer creates the user interface?|back-end developer||database admin||front-end developer||network engineer": {
     "ans": "Front-end developer"
+  },
+  "mcq2|scrum uses short development cycles called:|rounds||slides||sprints||steps": {
+    "ans": "Sprints"
+  },
+  "mcq2|what is the main purpose of version control systems?|to block network attacks||to design hardware components||to increase computer speed||to track and manage changes in code": {
+    "ans": "To track and manage changes in code"
+  },
+  "mcq2|which type of developer manages server logic and databases?|data entry clerk||front-end developer||full-stack developer||game designer": {
+    "ans": "Full-stack developer"
   }
 }
