@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T10:22:27.839Z",
-  "updatedAt": "2026-12-24T10:28:29.613Z",
+  "updatedAt": "2026-12-24T10:29:29.613Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -12,7 +12,7 @@
   ],
   "totalStudents": 2,
   "completedStudents": 0,
-  "cacheSize": 1681,
+  "cacheSize": 1682,
   "gitWarnings": [],
   "logs": [
     "[10:22:27] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2 | Students: 2",
@@ -69,7 +69,19 @@
     "[10:27:51] Submitted quiz: M2 Session 2 Self-check Quiz",
     "[10:27:51] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
     "[10:28:20] Submitted quiz: M2 Session 3 Self-check Quiz",
-    "[10:28:20] [Course 2] Quiz: M2 Session 4 Self-check Quiz"
+    "[10:28:20] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
+    "[10:28:32] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[10:28:32] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[10:28:32] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[10:28:32] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[10:28:32] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[10:28:33] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
+    "[10:28:33] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[10:28:33] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[10:28:40] Submitted quiz: M2 Session 4 Self-check Quiz",
+    "[10:28:40] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
+    "[10:29:00] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1659 -> UND_ERR_CONNECT_TIMEOUT",
+    "[10:29:17] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1659 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
