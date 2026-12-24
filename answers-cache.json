@@ -5127,5 +5127,14 @@
   },
   "mcq2|using mfa makes it easier for hackers to access accounts.|false||true": {
     "ans": "False"
+  },
+  "mcq2|vpn support in firewalls helps to:|block remote access||disable users||enable secure encrypted connections||share passwords": {
+    "ans": "Enable secure encrypted connections"
+  },
+  "mcq2|a document’s metadata may contain:|author name and editing history||file encryption keys||images and fonts||passwords": {
+    "ans": "Author name and editing history"
+  },
+  "mcq2|multi-factor authentication uses only one factor — a password.|false||true": {
+    "ans": "False"
   }
 }
