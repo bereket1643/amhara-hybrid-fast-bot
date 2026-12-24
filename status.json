@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T12:26:28.056Z",
-  "updatedAt": "2026-12-24T14:05:29.738Z",
+  "updatedAt": "2026-12-24T14:06:29.738Z",
   "running": true,
   "currentStudent": "motta_sec587_@gmail.com",
   "currentStep": "Course 3 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,8 +17,6 @@
   "cacheSize": 1699,
   "gitWarnings": [],
   "logs": [
-    "[12:26:27] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
-    "[12:26:27] AI Engine Pool -> APIs: [groq:2, gemini:6, openrouter:1] | Fallback: Ollama (qwen2.5:1.5b)",
     "[12:26:27] [ERR] (node:2353) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification. (Use `node --trace-warnings ...` to show where the warning was created)",
     "[12:26:27] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[12:26:27] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
@@ -266,7 +264,9 @@
     "[14:04:41] Submitted quiz: Module 5 - Session 4 Self-check Quiz",
     "[14:04:41] [Course 3] Quiz: Module 7 - Session 2 Self-check Quiz",
     "[14:05:22] Submitted quiz: Module 7 - Session 2 Self-check Quiz",
-    "[14:05:25] [Course 3] Quiz: Module2 - Session 2 Self-check Quiz"
+    "[14:05:25] [Course 3] Quiz: Module2 - Session 2 Self-check Quiz",
+    "[14:06:10] Submitted quiz: Module2 - Session 2 Self-check Quiz",
+    "[14:06:10] [Course 3] Quiz: Module 7 - Session 3 Self-check Quiz"
   ],
   "results": []
 }
