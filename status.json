@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T04:04:42.698Z",
-  "updatedAt": "2026-12-24T04:04:42.698Z",
+  "updatedAt": "2026-12-24T04:05:44.155Z",
   "running": true,
-  "currentStudent": "",
-  "currentStep": "Starting...",
+  "currentStudent": "motta_sec800_@gmail.com",
+  "currentStep": "Course 2 (AI)...",
   "aiPreflightSec": 0.7,
   "courses": [
     "2"
@@ -20,7 +20,13 @@
     "[04:04:42] [ERR] (node:2690) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification. (Use `node --trace-warnings ...` to show where the warning was created)",
     "[04:04:42] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[04:04:42] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[04:04:42] AI preflight OK (0.7s): { \"a\": [ 4 ] }"
+    "[04:04:42] AI preflight OK (0.7s): { \"a\": [ 4 ] }",
+    "[04:04:44] === S1/1 (motta_sec800_@gmail.com) ===",
+    "[04:04:48] Login OK (sesskey: found)",
+    "[04:04:52] [Course 2] R1 Pass 1: 121 note(s) (x8)...",
+    "[04:05:05] [Course 2] Quiz: M1 Session 2 Self Check Quiz",
+    "[04:05:33] Submitted quiz: M1 Session 2 Self Check Quiz",
+    "[04:05:36] [Course 2] Quiz: M1 Session 3 Self Check Quiz"
   ],
   "results": []
 }
