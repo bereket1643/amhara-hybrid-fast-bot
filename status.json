@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T07:27:50.395Z",
-  "updatedAt": "2026-12-24T08:00:02.118Z",
+  "updatedAt": "2026-12-24T08:00:52.149Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
-  "currentStep": "Course 2 (AI)...",
+  "currentStep": "Course 3 (GEMINI)...",
   "aiPreflightSec": 2.5,
   "courses": [
     "2",
@@ -175,7 +175,9 @@
     "[07:59:08] [Course 2] Quiz: M6 Session 1 Self Check Quiz",
     "[07:59:32] Submitted quiz: M6 Session 1 Self Check Quiz",
     "[07:59:37] [Course 2] Quiz: M6 Session 2 Self Check Quiz",
-    "[08:00:02] Submitted quiz: M6 Session 2 Self Check Quiz"
+    "[08:00:02] Submitted quiz: M6 Session 2 Self Check Quiz",
+    "[08:00:03] [OK] Pushed progress to main (motta_sec500_@gmail.com-c2)",
+    "[08:00:06] [Course 3] R1 Pass 1: 133 note(s) (x8)..."
   ],
   "results": []
 }
