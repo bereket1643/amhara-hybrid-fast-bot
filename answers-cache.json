@@ -5049,5 +5049,8 @@
   },
   "mcq2|logging and monitoring in firewalls help detect suspicious activity.|false||true": {
     "ans": "True"
+  },
+  "mcq2|wi-fi signal strength can be affected by physical obstacles.|false||true": {
+    "ans": "True"
   }
 }
