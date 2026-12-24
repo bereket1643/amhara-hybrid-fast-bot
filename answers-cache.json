@@ -4916,5 +4916,17 @@
   },
   "mcq2|ddos attacks aim to overload systems and make them unavailable.|false||true": {
     "ans": "True"
+  },
+  "mcq2|the risk of ignoring privacy settings includes:|automatic updates||data breaches and identity theft||faster system performance||increased storage": {
+    "ans": "Data breaches and identity theft"
+  },
+  "mcq2|which tool detects suspicious network activities?|ids/ips||paint||presentation software||word processor": {
+    "ans": "IDS/IPS"
+  },
+  "mcq2|which of the following is a personal account example?|domain admin account||erp system||gmail||shared team folder": {
+    "ans": "Gmail"
+  },
+  "mcq2|account recovery usually involves:|creating a new computer account||formatting the hard drive||reinstalling software||resetting passwords or using recovery email/phone": {
+    "ans": "Resetting passwords or using recovery email/phone"
   }
 }
