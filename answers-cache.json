@@ -4964,5 +4964,8 @@
   },
   "mcq2|which type of developer manages server logic and databases?|data entry clerk||front-end developer||full-stack developer||game designer": {
     "ans": "Full-stack developer"
+  },
+  "mcq2|you are trying to email a large video file but gets an error saying “file size too large.” what should you do first?|compress the file into a zip folder||convert it to pdf||delete the file||rename the file": {
+    "ans": "Compress the file into a ZIP folder"
   }
 }
