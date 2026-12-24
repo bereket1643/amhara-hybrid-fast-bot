@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T07:27:50.395Z",
-  "updatedAt": "2026-12-24T09:39:52.200Z",
+  "updatedAt": "2026-12-24T09:40:52.201Z",
   "running": true,
   "currentStudent": "motta_sec775_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,8 +17,6 @@
   "cacheSize": 1674,
   "gitWarnings": [],
   "logs": [
-    "[08:56:24] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[08:56:24] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[08:56:24] [WARN] [API] gemini rate-limited (HTTP 503), rotating to next...",
     "[08:56:24] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[08:56:35] Submitted quiz: M2 Session 4 Self-check Quiz",
@@ -266,7 +264,9 @@
     "[09:38:44] Submitted quiz: Module 2 Knowledge Assesment Quiz",
     "[09:38:44] [Course 4] Quiz: Module 3 Knowldge Assesment Quiz",
     "[09:39:37] Submitted quiz: Module 3 Knowldge Assesment Quiz",
-    "[09:39:37] [Course 4] Quiz: Module 4 Knowledge Assessment Questions Quiz"
+    "[09:39:37] [Course 4] Quiz: Module 4 Knowledge Assessment Questions Quiz",
+    "[09:40:26] Submitted quiz: Module 4 Knowledge Assessment Questions Quiz",
+    "[09:40:26] [Course 4] Quiz: Module 5 Knowledge Assessment Quiz"
   ],
   "results": [
     {
