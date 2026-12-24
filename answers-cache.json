@@ -4982,5 +4982,14 @@
   },
   "mcq2|what is the primary purpose of load balancing in systems?|distribute workloads across multiple resources||encrypt communication||increase storage capacity||reduce software bugs": {
     "ans": "Distribute workloads across multiple resources"
+  },
+  "mcq2|which type of software helps users perform specific tasks?|application software||embedded software||programming software||system software": {
+    "ans": "Application software"
+  },
+  "mcq2|a developer writes a program that runs correctly but is very slow when processing large data sets. what should the developer focus on improving?|algorithm efficiency||code readability only||file naming conventions||user interface design": {
+    "ans": "Algorithm efficiency"
+  },
+  "mcq2|a programmer creates a flowchart to represent the logic of a program before implementation. why a programmer is forced to use a flowchart?|to compile the code||to execute the program||to store data permanently||to visualize and plan the solution": {
+    "ans": "To visualize and plan the solution"
   }
 }
