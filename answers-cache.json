@@ -5172,5 +5172,8 @@
   },
   "mcq2|a user notices repeated small unauthorized transactions. what is the best action?|delete transaction history||ignore them||immediately report to the bank and block the account if necessary||share account details online": {
     "ans": "Share account details online"
+  },
+  "mcq2|using strategic thinking, determine which digital gig would be most suitable for someone with strong communication and organizational skills. explain your reasoning.|data entry & virtual assistance||logo & graphic design||voiceovers & audio editing||website & app development": {
+    "ans": "Website & App Development"
   }
 }
