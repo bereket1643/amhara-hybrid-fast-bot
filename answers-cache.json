@@ -5124,5 +5124,8 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|using mfa makes it easier for hackers to access accounts.|false||true": {
+    "ans": "False"
   }
 }
