@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T10:22:27.839Z",
-  "updatedAt": "2026-12-24T11:29:29.639Z",
+  "updatedAt": "2026-12-24T11:30:29.640Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -15,10 +15,6 @@
   "cacheSize": 1682,
   "gitWarnings": [],
   "logs": [
-    "[10:23:08] [Course 2] Quiz: M5 Session 3 Self Checck Quiz",
-    "[10:23:08] [Course 2] Quiz: Module 5: Knowledge Assessment Quiz",
-    "[10:23:09] [Course 2] Quiz: M6 Session 1 Self Check Quiz",
-    "[10:23:09] [Course 2] Quiz: M6 Session 2 Self Check Quiz",
     "[10:23:09] [Course 2] Quiz: M6 Session 3 Self Check Quiz",
     "[10:23:10] [Course 2] Quiz: Module 6 Knowledge Assessment Quiz",
     "[10:23:10] [Course 2] Quiz: M7 Session 1 Self-check Quiz",
@@ -264,7 +260,11 @@
     "[11:28:46] Submitted quiz: M1 Session 4 Self Check Quiz",
     "[11:28:46] [Course 2] Quiz: Module 1 Knowledge Assessment Quiz",
     "[11:29:01] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3414310&cmid=1658 -> UND_ERR_CONNECT_TIMEOUT",
-    "[11:29:18] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3414310&cmid=1658&page=1 -> UND_ERR_CONNECT_TIMEOUT"
+    "[11:29:18] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3414310&cmid=1658&page=1 -> UND_ERR_CONNECT_TIMEOUT",
+    "[11:29:35] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3414310&cmid=1658&page=2 -> UND_ERR_CONNECT_TIMEOUT",
+    "[11:29:51] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3414310&cmid=1658&page=3 -> UND_ERR_CONNECT_TIMEOUT",
+    "[11:30:07] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3414310&cmid=1658&page=4 -> UND_ERR_CONNECT_TIMEOUT",
+    "[11:30:25] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3414310&cmid=1658&page=5 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
