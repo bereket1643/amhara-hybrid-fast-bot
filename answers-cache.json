@@ -5091,5 +5091,11 @@
   },
   "mcq2|you set margin: 20px; padding: 10px; border: 2px solid black; on a <div>. the content inside has a width of 200px. what is the total width of the <div> (including everything) according to the standard box model?|200px||200px + (10px 2) + (2px 2) = 224px (margins are outside, not counted in width)||200px + 20px (margin) + 10px (padding) + 2px (border) = 232px||200px + 20px + 10px + 2px = 232px (margins included in width)": {
     "ans": "200px + (10px 2) + (2px 2) = 224px (margins are outside, not counted in width)"
+  },
+  "mcq2|to identify your target audience for a digital service, what is the best approach?|ask yourself who your customers are, define their age, location, needs, and interests.||choose customers randomly without considering their characteristics.||only focus on the product and ignore the audience.||select the audience based on the popularity of your service alone.": {
+    "ans": "Ask yourself who your customers are, define their age, location, needs, and interests."
+  },
+  "mcq2|imagine you are creating a portfolio to showcase your skills and services. based on the information provided, how would you strategically organize the \"skills / services\" section to ensure it is clear, easy to scan, and effectively communicates your abilities to potential employers? provide reasoning for your choices.|highlight skills using icons or bullet points, categorizing them into technical, creative, and soft skills.||include random skills without categorization or structure.||list only technical skills and ignore creative and soft skills.||use lengthy paragraphs to describe each skill in detail.": {
+    "ans": "Highlight skills using icons or bullet points, categorizing them into technical, creative, and soft skills."
   }
 }
