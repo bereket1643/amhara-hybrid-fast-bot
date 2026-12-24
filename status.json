@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T07:27:50.395Z",
-  "updatedAt": "2026-12-24T09:43:52.201Z",
+  "updatedAt": "2026-12-24T09:44:52.199Z",
   "running": true,
   "currentStudent": "motta_sec775_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,14 +17,6 @@
   "cacheSize": 1674,
   "gitWarnings": [],
   "logs": [
-    "[08:59:54] Submitted quiz: M2 Session 2 Self-check Quiz",
-    "[08:59:54] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
-    "[09:00:14] Submitted quiz: M2 Session 3 Self-check Quiz",
-    "[09:00:14] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
-    "[09:00:18] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[09:00:18] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[09:00:18] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[09:00:18] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[09:00:18] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[09:00:20] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
     "[09:00:20] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
@@ -266,7 +258,15 @@
     "[09:43:15] Submitted quiz: M2-Session 2 Self check 1 Quiz",
     "[09:43:15] [Course 4] Quiz: M3-Session 2 Self Check 1 Quiz",
     "[09:43:33] Submitted quiz: M3-Session 2 Self Check 1 Quiz",
-    "[09:43:33] [Course 4] Quiz: M4-Session 2 Self check 1 Quiz"
+    "[09:43:33] [Course 4] Quiz: M4-Session 2 Self check 1 Quiz",
+    "[09:43:53] Submitted quiz: M4-Session 2 Self check 1 Quiz",
+    "[09:43:55] [Course 4] Quiz: M2-Session 3 Self Check 1 Quiz",
+    "[09:44:13] Submitted quiz: M2-Session 3 Self Check 1 Quiz",
+    "[09:44:13] [Course 4] Quiz: M3-Session 3 Self Check 1 Quiz",
+    "[09:44:31] Submitted quiz: M3-Session 3 Self Check 1 Quiz",
+    "[09:44:31] [Course 4] Quiz: M3-Session 4 Self Check 1 Quiz",
+    "[09:44:50] Submitted quiz: M3-Session 4 Self Check 1 Quiz",
+    "[09:44:50] [Course 4] Quiz: M4-Session 3 Self check 1 Quiz"
   ],
   "results": [
     {
