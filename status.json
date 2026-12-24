@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T06:26:27.599Z",
-  "updatedAt": "2026-12-24T06:37:28.942Z",
+  "updatedAt": "2026-12-24T06:38:28.944Z",
   "running": true,
   "currentStudent": "motta_sec800_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -92,7 +92,10 @@
     "[06:36:34] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[06:36:34] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[06:36:48] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2093 -> UND_ERR_CONNECT_TIMEOUT",
-    "[06:37:24] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3358923&cmid=2093&page=26 -> UND_ERR_CONNECT_TIMEOUT"
+    "[06:37:24] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3358923&cmid=2093&page=26 -> UND_ERR_CONNECT_TIMEOUT",
+    "[06:37:41] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2093 -> UND_ERR_CONNECT_TIMEOUT",
+    "[06:38:07] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3358923&cmid=2093&page=33 -> UND_ERR_CONNECT_TIMEOUT",
+    "[06:38:27] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/view.php?id=2093 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
