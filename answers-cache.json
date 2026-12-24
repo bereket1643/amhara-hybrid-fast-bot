@@ -4991,5 +4991,14 @@
   },
   "mcq2|a programmer creates a flowchart to represent the logic of a program before implementation. why a programmer is forced to use a flowchart?|to compile the code||to execute the program||to store data permanently||to visualize and plan the solution": {
     "ans": "To visualize and plan the solution"
+  },
+  "mcq2|when customizing a resume template, what is the strategic reason for replacing all template placeholders with your own details, and what could be the consequence of not doing so?|it allows you to use more icons; otherwise, it will be less visual.||it ensures the resume is personalized and relevant; failing to do so may make your application appear generic and careless.||it increases the word count; otherwise, the resume will be too short.||it makes the resume look more colorful; otherwise, it will be boring.": {
+    "ans": "It ensures the resume is personalized and relevant; failing to do so may make your application appear generic and careless."
+  },
+  "mcq2|a student writes a registration form with a password field and a \"confirm password\" field. the form uses method=\"get\". during testing, the password appears in the browser s address bar. why does this happen, and how should it be fixed?|get sends form data in the url; change to method=\"post\".||the form needs enctype=\"multipart/form-data\".||the input type should be type=\"hidden\" instead of type=\"password\".||use method=\"request\" instead.": {
+    "ans": "GET sends form data in the URL; change to method=\"POST\"."
+  },
+  "mcq2|a teacher uses google forms to automatically grade quizzes and send feedback. what concept is being applied?|data deletion||digital creativity and automation||hardware repair||manual grading": {
+    "ans": "Digital creativity and automation"
   }
 }
