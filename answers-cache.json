@@ -5037,5 +5037,11 @@
   },
   "mcq2|which tool can be used to combine multiple media types?|audacity||canva||google docs||microsoft word": {
     "ans": "Canva"
+  },
+  "mcq2|which is not a distribution channel?|email newsletter||facebook||whatsapp||word document saved locally": {
+    "ans": "Word document saved locally"
+  },
+  "mcq2|which is a proper way to credit a creative commons image?|link only||name of creator, source, license||name only||no credit needed": {
+    "ans": "Name of creator, source, license"
   }
 }
