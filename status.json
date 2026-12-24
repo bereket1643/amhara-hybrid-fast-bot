@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T06:26:27.599Z",
-  "updatedAt": "2026-12-24T06:38:28.944Z",
+  "updatedAt": "2026-12-24T06:38:47.968Z",
   "running": true,
   "currentStudent": "motta_sec800_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -95,7 +95,10 @@
     "[06:37:24] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3358923&cmid=2093&page=26 -> UND_ERR_CONNECT_TIMEOUT",
     "[06:37:41] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2093 -> UND_ERR_CONNECT_TIMEOUT",
     "[06:38:07] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3358923&cmid=2093&page=33 -> UND_ERR_CONNECT_TIMEOUT",
-    "[06:38:27] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/view.php?id=2093 -> UND_ERR_CONNECT_TIMEOUT"
+    "[06:38:27] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/view.php?id=2093 -> UND_ERR_CONNECT_TIMEOUT",
+    "[06:38:34] Submitted quiz: Final Assessment Quiz",
+    "[06:38:41] [Course 2] R1 Pass 6: 1 note(s) (x8)...",
+    "[06:38:47] [Course 2] Certificate is OPEN!"
   ],
   "results": []
 }
