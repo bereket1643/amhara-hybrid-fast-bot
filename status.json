@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T07:27:50.395Z",
-  "updatedAt": "2026-12-24T08:29:52.159Z",
+  "updatedAt": "2026-12-24T08:30:52.160Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
   "currentStep": "Course 4 (GEMINI)...",
@@ -17,10 +17,6 @@
   "cacheSize": 1643,
   "gitWarnings": [],
   "logs": [
-    "[07:50:25] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
-    "[07:50:25] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[07:50:25] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[07:50:31] Submitted quiz: M2 Session 4 Self-check Quiz",
     "[07:50:31] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
     "[07:50:55] Submitted quiz: M2 Session 5 Self-check Quiz",
     "[07:50:55] [Course 2] Quiz: Module Two Knowledge Assesment Quiz",
@@ -266,7 +262,11 @@
     "[08:28:58] Submitted quiz: M4-Session 2 Self check 1 Quiz",
     "[08:29:00] [Course 4] Quiz: M2-Session 3 Self Check 1 Quiz",
     "[08:29:28] Submitted quiz: M2-Session 3 Self Check 1 Quiz",
-    "[08:29:28] [Course 4] Quiz: M3-Session 3 Self Check 1 Quiz"
+    "[08:29:28] [Course 4] Quiz: M3-Session 3 Self Check 1 Quiz",
+    "[08:29:59] Submitted quiz: M3-Session 3 Self Check 1 Quiz",
+    "[08:29:59] [Course 4] Quiz: M3-Session 4 Self Check 1 Quiz",
+    "[08:30:32] Submitted quiz: M3-Session 4 Self Check 1 Quiz",
+    "[08:30:32] [Course 4] Quiz: M4-Session 3 Self check 1 Quiz"
   ],
   "results": []
 }
