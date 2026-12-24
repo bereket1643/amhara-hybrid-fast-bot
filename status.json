@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T10:22:27.839Z",
-  "updatedAt": "2026-12-24T10:45:29.621Z",
+  "updatedAt": "2026-12-24T10:46:29.621Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -148,7 +148,10 @@
     "[10:44:27] Submitted quiz: M4 Session 3 Self-check Quiz",
     "[10:44:27] [Course 2] Quiz: Module 4 Knowledge Assessment Quiz",
     "[10:45:01] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3404485&cmid=1656&page=8 -> UND_ERR_CONNECT_TIMEOUT",
-    "[10:45:20] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3404485&cmid=1656&page=11 -> UND_ERR_CONNECT_TIMEOUT"
+    "[10:45:20] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3404485&cmid=1656&page=11 -> UND_ERR_CONNECT_TIMEOUT",
+    "[10:45:40] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3404485&cmid=1656&page=14 -> UND_ERR_CONNECT_TIMEOUT",
+    "[10:45:59] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3404485&cmid=1656&page=17 -> UND_ERR_CONNECT_TIMEOUT",
+    "[10:46:19] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1656 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
