@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T10:22:27.839Z",
-  "updatedAt": "2026-12-24T11:19:29.637Z",
+  "updatedAt": "2026-12-24T11:20:29.638Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -15,7 +15,6 @@
   "cacheSize": 1682,
   "gitWarnings": [],
   "logs": [
-    "[10:22:27] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[10:22:27] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[10:22:27] AI preflight OK (0.7s): { \"a\": [ 4 ] }",
     "[10:22:29] === S1/2 (motta_sec500_@gmail.com) ===",
@@ -264,7 +263,8 @@
     "[11:15:29] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3411002&cmid=1668&page=10 -> UND_ERR_CONNECT_TIMEOUT",
     "[11:17:11] Submitted quiz: Module 7 Knowledge Assessment Quiz",
     "[11:17:11] [Course 2] Quiz: Final Assessment Quiz",
-    "[11:18:51] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2093 -> UND_ERR_CONNECT_TIMEOUT"
+    "[11:18:51] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2093 -> UND_ERR_CONNECT_TIMEOUT",
+    "[11:20:25] Submitted quiz: Final Assessment Quiz"
   ],
   "results": []
 }
