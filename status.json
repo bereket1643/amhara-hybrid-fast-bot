@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T12:26:28.056Z",
-  "updatedAt": "2026-12-24T13:19:29.722Z",
+  "updatedAt": "2026-12-24T13:21:29.722Z",
   "running": true,
   "currentStudent": "motta_sec587_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -122,7 +122,9 @@
     "[13:18:54] [WARN] [API] gemini rate-limited (HTTP 503), rotating to next...",
     "[13:18:54] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[13:19:16] Submitted quiz: M2 Session 4 Self-check Quiz",
-    "[13:19:16] [Course 2] Quiz: M2 Session 5 Self-check Quiz"
+    "[13:19:16] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
+    "[13:20:32] Submitted quiz: M2 Session 5 Self-check Quiz",
+    "[13:20:32] [Course 2] Quiz: Module Two Knowledge Assesment Quiz"
   ],
   "results": []
 }
