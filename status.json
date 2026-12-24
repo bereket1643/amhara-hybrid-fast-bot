@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T07:27:50.395Z",
-  "updatedAt": "2026-12-24T09:30:52.198Z",
+  "updatedAt": "2026-12-24T09:32:52.199Z",
   "running": true,
   "currentStudent": "motta_sec775_@gmail.com",
   "currentStep": "Course 3 (GEMINI)...",
@@ -17,10 +17,6 @@
   "cacheSize": 1674,
   "gitWarnings": [],
   "logs": [
-    "[08:50:18] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[08:50:18] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[08:51:40] Submitted quiz: Final Assessment Quiz",
-    "[08:51:42] [Course 4] Certificate is OPEN!",
     "[08:51:43] [OK] Pushed progress to main (motta_sec500_@gmail.com-c4)",
     "[08:51:45] [OK] Pushed progress to main (motta_sec500_@gmail.com)",
     "[08:51:45] === S2/2 (motta_sec775_@gmail.com) ===",
@@ -266,7 +262,11 @@
     "[09:30:12] Submitted quiz: Module 5 - Session 2 Self-check Quiz",
     "[09:30:12] [Course 3] Quiz: Module 6 - Session 2 Self-check Quiz",
     "[09:30:41] Submitted quiz: Module 6 - Session 2 Self-check Quiz",
-    "[09:30:43] [Course 3] Quiz: Module 1 Knowledge Assessment Quiz"
+    "[09:30:43] [Course 3] Quiz: Module 1 Knowledge Assessment Quiz",
+    "[09:31:59] Submitted quiz: Module 1 Knowledge Assessment Quiz",
+    "[09:31:59] [Course 3] Quiz: Module 5 - Session 3 Self-check Quiz",
+    "[09:32:28] Submitted quiz: Module 5 - Session 3 Self-check Quiz",
+    "[09:32:28] [Course 3] Quiz: Module 7 - Session 1 Self-check Quiz"
   ],
   "results": [
     {
