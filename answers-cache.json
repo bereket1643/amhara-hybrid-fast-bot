@@ -5097,5 +5097,14 @@
   },
   "mcq2|imagine you are creating a portfolio to showcase your skills and services. based on the information provided, how would you strategically organize the \"skills / services\" section to ensure it is clear, easy to scan, and effectively communicates your abilities to potential employers? provide reasoning for your choices.|highlight skills using icons or bullet points, categorizing them into technical, creative, and soft skills.||include random skills without categorization or structure.||list only technical skills and ignore creative and soft skills.||use lengthy paragraphs to describe each skill in detail.": {
     "ans": "Highlight skills using icons or bullet points, categorizing them into technical, creative, and soft skills."
+  },
+  "mcq2|a function calculate($a, $b) returns the sum. you call echo calculate(5); but get an error. what is the problem?|php does not allow functions to return values.||the function expects two arguments, but only one is provided.||the function returns a string instead of a number.||you must use print instead of echo.": {
+    "ans": "The function expects two arguments, but only one is provided."
+  },
+  "mcq2|a team misses updates because communication is scattered across emails and chats. what is the best solution?|print all messages||stop communication||use collaboration platforms like teams or slack||use only phone calls": {
+    "ans": "Use collaboration platforms like Teams or Slack"
+  },
+  "mcq2|x = [1,2,3]; x.append(4); print(x)|[1,2,3,4]||[1,2,3]||[4,1,2,3]||error": {
+    "ans": "[1,2,3,4]"
   }
 }
