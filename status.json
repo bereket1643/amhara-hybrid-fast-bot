@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T10:22:27.839Z",
-  "updatedAt": "2026-12-24T11:42:29.644Z",
+  "updatedAt": "2026-12-24T11:43:29.645Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -15,11 +15,6 @@
   "cacheSize": 1683,
   "gitWarnings": [],
   "logs": [
-    "[10:29:49] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1659 -> UND_ERR_CONNECT_TIMEOUT",
-    "[10:30:05] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/summary.php?attempt=3401001&cmid=1659 -> UND_ERR_CONNECT_TIMEOUT",
-    "[10:30:10] Submitted quiz: M2 Session 5 Self-check Quiz",
-    "[10:30:10] [Course 2] Quiz: Module Two Knowledge Assesment Quiz",
-    "[10:30:23] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3401309&cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
     "[10:30:40] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
     "[10:30:53] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3401309&cmid=2109&page=2 -> UND_ERR_CONNECT_TIMEOUT",
     "[10:31:07] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3401309&cmid=2109&page=3 -> UND_ERR_CONNECT_TIMEOUT",
@@ -264,7 +259,12 @@
     "[11:41:18] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
     "[11:41:37] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
     "[11:41:53] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
-    "[11:42:12] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3401309&cmid=2109&page=17 -> UND_ERR_CONNECT_TIMEOUT"
+    "[11:42:12] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3401309&cmid=2109&page=17 -> UND_ERR_CONNECT_TIMEOUT",
+    "[11:42:37] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3401309&cmid=2109&page=19 -> UND_ERR_CONNECT_TIMEOUT",
+    "[11:42:51] Submitted quiz: Module Two Knowledge Assesment Quiz",
+    "[11:42:51] [Course 2] Quiz: M3 Session 1 Self-check Quiz",
+    "[11:43:26] Submitted quiz: M3 Session 1 Self-check Quiz",
+    "[11:43:26] [Course 2] Quiz: M3 Session 2 Self-check Quiz"
   ],
   "results": []
 }
