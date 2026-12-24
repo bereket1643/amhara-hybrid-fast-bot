@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T07:27:50.395Z",
-  "updatedAt": "2026-12-24T07:27:50.395Z",
+  "updatedAt": "2026-12-24T07:28:52.119Z",
   "running": true,
-  "currentStudent": "",
-  "currentStep": "Starting...",
+  "currentStudent": "motta_sec500_@gmail.com",
+  "currentStep": "Course 2 (AI)...",
   "aiPreflightSec": 2.5,
   "courses": [
     "2",
@@ -22,7 +22,10 @@
     "[07:27:47] [ERR] (node:2785) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification. (Use `node --trace-warnings ...` to show where the warning was created)",
     "[07:27:48] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[07:27:48] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[07:27:50] AI preflight OK (2.5s): {\"a\": [4]}"
+    "[07:27:50] AI preflight OK (2.5s): {\"a\": [4]}",
+    "[07:27:52] === S1/2 (motta_sec500_@gmail.com) ===",
+    "[07:27:57] Login OK (sesskey: found)",
+    "[07:28:03] [Course 2] R1 Pass 1: 125 note(s) (x8)..."
   ],
   "results": []
 }
