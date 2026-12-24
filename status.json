@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T10:22:27.839Z",
-  "updatedAt": "2026-12-24T11:15:29.635Z",
+  "updatedAt": "2026-12-24T11:17:29.636Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -15,8 +15,6 @@
   "cacheSize": 1682,
   "gitWarnings": [],
   "logs": [
-    "[10:22:27] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2 | Students: 2",
-    "[10:22:27] AI Engine Pool -> APIs: [groq:2, gemini:6, openrouter:1] | Fallback: Ollama (qwen2.5:1.5b)",
     "[10:22:27] [ERR] (node:2542) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification. (Use `node --trace-warnings ...` to show where the warning was created)",
     "[10:22:27] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[10:22:27] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
@@ -264,7 +262,9 @@
     "[11:14:34] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1668 -> UND_ERR_CONNECT_TIMEOUT",
     "[11:14:51] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3411002&cmid=1668&page=6 -> UND_ERR_CONNECT_TIMEOUT",
     "[11:15:10] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3411002&cmid=1668&page=8 -> UND_ERR_CONNECT_TIMEOUT",
-    "[11:15:29] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3411002&cmid=1668&page=10 -> UND_ERR_CONNECT_TIMEOUT"
+    "[11:15:29] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3411002&cmid=1668&page=10 -> UND_ERR_CONNECT_TIMEOUT",
+    "[11:17:11] Submitted quiz: Module 7 Knowledge Assessment Quiz",
+    "[11:17:11] [Course 2] Quiz: Final Assessment Quiz"
   ],
   "results": []
 }
