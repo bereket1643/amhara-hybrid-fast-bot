@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T07:27:50.395Z",
-  "updatedAt": "2026-12-24T10:06:07.293Z",
-  "running": true,
-  "currentStudent": "motta_sec775_@gmail.com",
-  "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
+  "updatedAt": "2026-12-24T10:06:08.931Z",
+  "running": false,
+  "currentStudent": "",
+  "currentStep": "Completed",
   "aiPreflightSec": 2.5,
   "courses": [
     "2",
@@ -17,7 +17,6 @@
   "cacheSize": 1681,
   "gitWarnings": [],
   "logs": [
-    "[09:22:29] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[09:22:29] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[09:22:30] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[09:22:30] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
@@ -266,7 +265,8 @@
     "[10:05:49] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[10:06:03] Submitted quiz: Final Assessment Quiz",
     "[10:06:05] [Course 4] Certificate is OPEN!",
-    "[10:06:07] [OK] Pushed progress to main (motta_sec775_@gmail.com-c4)"
+    "[10:06:07] [OK] Pushed progress to main (motta_sec775_@gmail.com-c4)",
+    "[10:06:08] [OK] Pushed progress to main (motta_sec775_@gmail.com)"
   ],
   "results": [
     {
@@ -311,5 +311,6 @@
       },
       "error": ""
     }
-  ]
+  ],
+  "finishedAt": "2026-12-24T10:06:08.931Z"
 }
