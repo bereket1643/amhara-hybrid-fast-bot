@@ -5139,5 +5139,8 @@
   },
   "mcq2|using official sources for software updates reduces malware risk.|false||true": {
     "ans": "True"
+  },
+  "mcq2|which example describes embedded software?|a mobile game||a text editor||a website||software for washing machines": {
+    "ans": "Software for washing machines"
   }
 }
