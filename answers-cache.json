@@ -5145,5 +5145,11 @@
   },
   "mcq2|programming is:|browsing websites||formatting files||installing hardware||writing instructions for computers": {
     "ans": "Writing instructions for computers"
+  },
+  "mcq2|while pairing two devices via bluetooth, a code appears on both devices. what should the user do?|confirm the code matches||enter a new code||ignore the code||turn off bluetooth": {
+    "ans": "Confirm the code matches"
+  },
+  "mcq2|a user shares a google drive file and allows “commenter” access. what can the receiver do?|change ownership||delete file||edit file content||only view and add comments": {
+    "ans": "Only view and add comments"
   }
 }
