@@ -5157,5 +5157,17 @@
   },
   "mcq2|you want to remove unwanted parts of a video clip. what should you do?|add text||change font||drag the edges of the clip||export video": {
     "ans": "Drag the edges of the clip"
+  },
+  "mcq2|a company regularly backs up its data, but stores backups on the same system as the original files. during a ransomware attack, both the original data and backups are encrypted. what should have been done to prevent this situation?|increase internet speed||reduce file size||rename backup files||use cloud-based secure backups": {
+    "ans": "Use cloud-based secure backups"
+  },
+  "mcq2|an employee receives a message that appears to be from their bank asking them to “verify their account” by clicking a link and entering credentials. the website looks identical to the real bank site. what type of attack is this?|denial-of-service attack||firewall breach||malware infection||phishing attack": {
+    "ans": "Phishing attack"
+  },
+  "mcq2|who designs the user interface of an application?|back-end developer||front-end developer||network engineer||system analyst": {
+    "ans": "Front-End Developer"
+  },
+  "mcq2|a team is working on a large software project. different developers accidentally overwrite each other's code changes, causing conflicts. which tool would best solve this problem?|file compression tool||image editing software||version control system||word processor": {
+    "ans": "Version control system"
   }
 }
