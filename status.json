@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T07:27:50.395Z",
-  "updatedAt": "2026-12-24T09:51:52.205Z",
+  "updatedAt": "2026-12-24T09:52:52.205Z",
   "running": true,
   "currentStudent": "motta_sec775_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,8 +17,6 @@
   "cacheSize": 1675,
   "gitWarnings": [],
   "logs": [
-    "[09:09:27] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[09:09:27] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[09:09:27] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[09:09:27] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
     "[09:09:28] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
@@ -266,7 +264,9 @@
     "[09:51:19] Submitted quiz: M2-Session 1 Self Check1 Quiz",
     "[09:51:19] [Course 4] Quiz: M2-Session 2 Self check 1 Quiz",
     "[09:51:47] Submitted quiz: M2-Session 2 Self check 1 Quiz",
-    "[09:51:47] [Course 4] Quiz: M2-Session 3 Self Check 1 Quiz"
+    "[09:51:47] [Course 4] Quiz: M2-Session 3 Self Check 1 Quiz",
+    "[09:52:17] Submitted quiz: M2-Session 3 Self Check 1 Quiz",
+    "[09:52:17] [Course 4] Quiz: Module 2 Knowledge Assesment Quiz"
   ],
   "results": [
     {
