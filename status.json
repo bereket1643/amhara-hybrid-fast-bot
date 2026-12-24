@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T07:27:50.395Z",
-  "updatedAt": "2026-12-24T08:51:52.167Z",
+  "updatedAt": "2026-12-24T08:52:52.167Z",
   "running": true,
   "currentStudent": "motta_sec775_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -17,10 +17,6 @@
   "cacheSize": 1653,
   "gitWarnings": [],
   "logs": [
-    "[08:06:48] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[08:06:48] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[08:07:01] Submitted quiz: Module 6 Knowledge Assessment Quiz",
-    "[08:07:01] [Course 3] Quiz: Module 7 Knowledge Assessment Quiz",
     "[08:07:27] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[08:07:27] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[08:07:27] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
@@ -266,7 +262,11 @@
     "[08:51:43] [OK] Pushed progress to main (motta_sec500_@gmail.com-c4)",
     "[08:51:45] [OK] Pushed progress to main (motta_sec500_@gmail.com)",
     "[08:51:45] === S2/2 (motta_sec775_@gmail.com) ===",
-    "[08:51:48] Login OK (sesskey: found)"
+    "[08:51:48] Login OK (sesskey: found)",
+    "[08:51:53] [Course 2] R1 Pass 1: 125 note(s) (x8)...",
+    "[08:52:11] [Course 2] Quiz: M1 Session 1 Self Check Quiz",
+    "[08:52:32] Submitted quiz: M1 Session 1 Self Check Quiz",
+    "[08:52:35] [Course 2] Quiz: M1 Session 2 Self Check Quiz"
   ],
   "results": [
     {
