@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T12:26:28.056Z",
-  "updatedAt": "2026-12-24T14:39:29.751Z",
+  "updatedAt": "2026-12-24T14:40:29.753Z",
   "running": true,
   "currentStudent": "motta_sec587_@gmail.com",
   "currentStep": "Course 4 (GEMINI)...",
@@ -17,8 +17,6 @@
   "cacheSize": 1701,
   "gitWarnings": [],
   "logs": [
-    "[13:31:11] [Course 2] Quiz: Module 4 Knowledge Assessment Quiz",
-    "[13:33:08] Submitted quiz: Module 4 Knowledge Assessment Quiz",
     "[13:33:15] [Course 2] Quiz: M5 Session 1 Self Check Quiz",
     "[13:34:09] Submitted quiz: M5 Session 1 Self Check Quiz",
     "[13:34:14] [Course 2] Quiz: M5 Session 2 Self Check Quiz",
@@ -266,7 +264,9 @@
     "[14:38:11] Submitted quiz: M4-Session 2 Self check 1 Quiz",
     "[14:38:11] [Course 4] Quiz: M4-Session 3 Self check 1 Quiz",
     "[14:38:43] Submitted quiz: M4-Session 3 Self check 1 Quiz",
-    "[14:38:43] [Course 4] Quiz: Module 4 Knowledge Assessment Questions Quiz"
+    "[14:38:43] [Course 4] Quiz: Module 4 Knowledge Assessment Questions Quiz",
+    "[14:40:13] Submitted quiz: Module 4 Knowledge Assessment Questions Quiz",
+    "[14:40:13] [Course 4] Quiz: M5-Session 1 Self Check 1 Quiz"
   ],
   "results": []
 }
