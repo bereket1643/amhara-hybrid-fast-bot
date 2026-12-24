@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T06:26:27.599Z",
-  "updatedAt": "2026-12-24T06:40:33.899Z",
+  "updatedAt": "2026-12-24T06:40:35.239Z",
   "running": true,
   "currentStudent": "motta_sec800_@gmail.com",
   "currentStep": "Course 4 (GEMINI)...",
@@ -13,7 +13,7 @@
     "4"
   ],
   "totalStudents": 1,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 1592,
   "gitWarnings": [],
   "logs": [
@@ -160,7 +160,30 @@
     "[06:40:30] [Course 4] Quiz: M5-Session 4 Self Check 1 Quiz",
     "[06:40:31] [Course 4] Quiz: Module 5 Knowledge Assessment Quiz",
     "[06:40:32] [Course 4] Quiz: Final Assessment Quiz",
-    "[06:40:33] [Course 4] Certificate is OPEN!"
+    "[06:40:33] [Course 4] Certificate is OPEN!",
+    "[06:40:35] [OK] Pushed progress to main (motta_sec800_@gmail.com-c4)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec800_@gmail.com",
+      "ok": true,
+      "durationSec": 846,
+      "notesDone": 351,
+      "quizzesDone": 5,
+      "questionsAnswered": 115,
+      "cacheHits": 114,
+      "apiCalls": 1,
+      "ollamaCalls": 0,
+      "lastEngine": "GEMINI",
+      "fallbackGuesses": 1,
+      "unsupported": 2,
+      "skipped": 0,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "error": ""
+    }
+  ]
 }
