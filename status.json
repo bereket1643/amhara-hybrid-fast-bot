@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T06:26:27.599Z",
-  "updatedAt": "2026-12-24T06:36:28.941Z",
+  "updatedAt": "2026-12-24T06:37:28.942Z",
   "running": true,
   "currentStudent": "motta_sec800_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -81,7 +81,18 @@
     "[06:35:17] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2093 -> UND_ERR_CONNECT_TIMEOUT",
     "[06:35:35] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2093 -> UND_ERR_CONNECT_TIMEOUT",
     "[06:35:57] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2093 -> UND_ERR_CONNECT_TIMEOUT",
-    "[06:36:11] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3358923&cmid=2093&page=14 -> UND_ERR_CONNECT_TIMEOUT"
+    "[06:36:11] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3358923&cmid=2093&page=14 -> UND_ERR_CONNECT_TIMEOUT",
+    "[06:36:30] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3358923&cmid=2093&page=16 -> UND_ERR_CONNECT_TIMEOUT",
+    "[06:36:33] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[06:36:34] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[06:36:34] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[06:36:34] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[06:36:34] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[06:36:34] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
+    "[06:36:34] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[06:36:34] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[06:36:48] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2093 -> UND_ERR_CONNECT_TIMEOUT",
+    "[06:37:24] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3358923&cmid=2093&page=26 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
