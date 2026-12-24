@@ -5052,5 +5052,20 @@
   },
   "mcq2|wi-fi signal strength can be affected by physical obstacles.|false||true": {
     "ans": "True"
+  },
+  "mcq2|safe mode can help diagnose mobile software issues.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|why is it important to update device firmware and applications regularly?|to delete old files automatically||to improve compatibility and fix bugs||to make the device look new||to slow down performance": {
+    "ans": "To improve compatibility and fix bugs"
+  },
+  "mcq2|router firmware updates can improve connectivity.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|slow internet speeds can be caused by router or network issues.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which flowchart symbol is used for input/output?|diamond||oval||parallelogram||triangle": {
+    "ans": "Diamond"
   }
 }
