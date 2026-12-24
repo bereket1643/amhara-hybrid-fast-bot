@@ -4967,5 +4967,20 @@
   },
   "mcq2|you are trying to email a large video file but gets an error saying “file size too large.” what should you do first?|compress the file into a zip folder||convert it to pdf||delete the file||rename the file": {
     "ans": "Compress the file into a ZIP folder"
+  },
+  "mcq2|during a meeting, others cannot hear you. what should you check first?|camera brightness||chat messages||internet password||microphone mute and correct device selection": {
+    "ans": "Microphone mute and correct device selection"
+  },
+  "mcq2|you opened google docs, created a document, and wrote your content, but you did not click the “share” button before asking your team to edit it. what is the problem in this situation?|document is empty||document is not shared||document is offline||file is corrupted": {
+    "ans": "Document is not shared"
+  },
+  "mcq2|you open google docs and want to create a new assignment. what should you click?|blank document||settings||share||upload file": {
+    "ans": "Blank document"
+  },
+  "mcq2|a developer stores sensitive user passwords in plain text within a database. a data breach exposes all user credentials. which security practice should have been implemented?|code commenting||data compression||file renaming||password hashing and encryption": {
+    "ans": "Password hashing and encryption"
+  },
+  "mcq2|what is the primary purpose of load balancing in systems?|distribute workloads across multiple resources||encrypt communication||increase storage capacity||reduce software bugs": {
+    "ans": "Distribute workloads across multiple resources"
   }
 }
