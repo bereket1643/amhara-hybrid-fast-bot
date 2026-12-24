@@ -5151,5 +5151,11 @@
   },
   "mcq2|a user shares a google drive file and allows “commenter” access. what can the receiver do?|change ownership||delete file||edit file content||only view and add comments": {
     "ans": "Only view and add comments"
+  },
+  "mcq2|a team member cannot join a meeting using the provided link. what is the best first action?|close the app||delete the meeting||re-share the correct meeting link||turn off camera": {
+    "ans": "Re-share the correct meeting link"
+  },
+  "mcq2|you want to remove unwanted parts of a video clip. what should you do?|add text||change font||drag the edges of the clip||export video": {
+    "ans": "Drag the edges of the clip"
   }
 }
