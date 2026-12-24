@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T10:22:27.839Z",
-  "updatedAt": "2026-12-24T10:35:29.615Z",
+  "updatedAt": "2026-12-24T10:36:29.615Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -108,7 +108,12 @@
     "[10:34:35] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3402013&cmid=1280&page=5 -> UND_ERR_CONNECT_TIMEOUT",
     "[10:34:51] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1280 -> UND_ERR_CONNECT_TIMEOUT",
     "[10:35:03] [WARN] [Retry 2/5 in 3s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1280 -> UND_ERR_CONNECT_TIMEOUT",
-    "[10:35:16] [WARN] [Retry 3/5 in 4.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1280 -> UND_ERR_CONNECT_TIMEOUT"
+    "[10:35:16] [WARN] [Retry 3/5 in 4.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1280 -> UND_ERR_CONNECT_TIMEOUT",
+    "[10:35:33] [WARN] [Retry 4/5 in 6s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1280 -> UND_ERR_CONNECT_TIMEOUT",
+    "[10:35:49] [WARN] Quiz error (M3 Session 1 Self-check Quiz): fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1280",
+    "[10:35:49] [Course 2] Quiz: M3 Session 2 Self-check Quiz",
+    "[10:36:03] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1281 -> UND_ERR_CONNECT_TIMEOUT",
+    "[10:36:16] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3402580&cmid=1281&page=1 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
