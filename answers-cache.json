@@ -5136,5 +5136,8 @@
   },
   "mcq2|multi-factor authentication uses only one factor — a password.|false||true": {
     "ans": "False"
+  },
+  "mcq2|using official sources for software updates reduces malware risk.|false||true": {
+    "ans": "True"
   }
 }
