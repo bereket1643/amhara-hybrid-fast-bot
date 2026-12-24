@@ -5043,5 +5043,11 @@
   },
   "mcq2|which is a proper way to credit a creative commons image?|link only||name of creator, source, license||name only||no credit needed": {
     "ans": "Name of creator, source, license"
+  },
+  "mcq2|sql injection attacks occur in databases and web apps.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|logging and monitoring in firewalls help detect suspicious activity.|false||true": {
+    "ans": "True"
   }
 }
