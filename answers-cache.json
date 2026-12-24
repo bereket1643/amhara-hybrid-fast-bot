@@ -5088,5 +5088,8 @@
   },
   "mcq2|what does a dns configuration error prevent?|connecting to wi-fi signal||running applications||translating domain names into ip addresses||updating drivers": {
     "ans": "Translating domain names into IP addresses"
+  },
+  "mcq2|you set margin: 20px; padding: 10px; border: 2px solid black; on a <div>. the content inside has a width of 200px. what is the total width of the <div> (including everything) according to the standard box model?|200px||200px + (10px 2) + (2px 2) = 224px (margins are outside, not counted in width)||200px + 20px (margin) + 10px (padding) + 2px (border) = 232px||200px + 20px + 10px + 2px = 232px (margins included in width)": {
+    "ans": "200px + (10px 2) + (2px 2) = 224px (margins are outside, not counted in width)"
   }
 }
