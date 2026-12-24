@@ -5067,5 +5067,11 @@
   },
   "mcq2|which flowchart symbol is used for input/output?|diamond||oval||parallelogram||triangle": {
     "ans": "Diamond"
+  },
+  "mcq2|a user wants to access a shared printer on a network using the run dialog (win + r). the host computer ip address is 192.168.1.10. which is the correct format to enter to access the shared printer?|//192.168.1.10||\\192.168.1.10||\\\\192.168.1.10||http://192.168.1.10": {
+    "ans": "\\\\192.168.1.10"
+  },
+  "mcq2|multiple authors are collaborating on a shared microsoft word document. they need to monitor every change made by each contributor, give feedback without directly changing the original content, compare different versions of the document, and decide whether to accept or reject specific edits. which set of microsoft word tools best supports these requirements?|design tab options like themes and document formatting||insert tab features such as text box, object, and header/footer||mail merge with preview results and finish & merge||review tab tools including track changes, comments, compare, and accept/reject changes": {
+    "ans": "Review tab tools including Track Changes, Comments, Compare, and Accept/Reject Changes"
   }
 }
