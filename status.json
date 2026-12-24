@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T10:22:27.839Z",
-  "updatedAt": "2026-12-24T11:40:29.644Z",
+  "updatedAt": "2026-12-24T11:41:29.644Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -15,8 +15,6 @@
   "cacheSize": 1683,
   "gitWarnings": [],
   "logs": [
-    "[10:28:40] Submitted quiz: M2 Session 4 Self-check Quiz",
-    "[10:28:40] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
     "[10:29:00] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1659 -> UND_ERR_CONNECT_TIMEOUT",
     "[10:29:17] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1659 -> UND_ERR_CONNECT_TIMEOUT",
     "[10:29:34] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3401001&cmid=1659&page=7 -> UND_ERR_CONNECT_TIMEOUT",
@@ -264,7 +262,9 @@
     "[11:39:09] Submitted quiz: M2 Session 4 Self-check Quiz",
     "[11:39:09] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
     "[11:40:15] Submitted quiz: M2 Session 5 Self-check Quiz",
-    "[11:40:15] [Course 2] Quiz: Module Two Knowledge Assesment Quiz"
+    "[11:40:15] [Course 2] Quiz: Module Two Knowledge Assesment Quiz",
+    "[11:40:59] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
+    "[11:41:18] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
