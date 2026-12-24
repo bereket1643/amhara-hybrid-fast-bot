@@ -5106,5 +5106,8 @@
   },
   "mcq2|x = [1,2,3]; x.append(4); print(x)|[1,2,3,4]||[1,2,3]||[4,1,2,3]||error": {
     "ans": "[1,2,3,4]"
+  },
+  "mcq2|which data type stores text?|boolean||integer||string||tuple": {
+    "ans": "String"
   }
 }
