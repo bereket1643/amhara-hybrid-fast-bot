@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T07:27:50.395Z",
-  "updatedAt": "2026-12-24T09:50:52.204Z",
+  "updatedAt": "2026-12-24T09:51:52.205Z",
   "running": true,
   "currentStudent": "motta_sec775_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,10 +17,6 @@
   "cacheSize": 1675,
   "gitWarnings": [],
   "logs": [
-    "[09:09:21] Submitted quiz: M2 Session 3 Self-check Quiz",
-    "[09:09:21] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
-    "[09:09:27] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[09:09:27] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[09:09:27] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[09:09:27] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[09:09:27] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
@@ -266,7 +262,11 @@
     "[09:49:41] Submitted quiz: M1-Session 3 Self Check 1 Quiz",
     "[09:49:41] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz",
     "[09:50:45] Submitted quiz: Module 1 Knowledge Assessment Question Quiz",
-    "[09:50:45] [Course 4] Quiz: M2-Session 1 Self Check1 Quiz"
+    "[09:50:45] [Course 4] Quiz: M2-Session 1 Self Check1 Quiz",
+    "[09:51:19] Submitted quiz: M2-Session 1 Self Check1 Quiz",
+    "[09:51:19] [Course 4] Quiz: M2-Session 2 Self check 1 Quiz",
+    "[09:51:47] Submitted quiz: M2-Session 2 Self check 1 Quiz",
+    "[09:51:47] [Course 4] Quiz: M2-Session 3 Self Check 1 Quiz"
   ],
   "results": [
     {
