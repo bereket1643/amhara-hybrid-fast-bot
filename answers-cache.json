@@ -4928,5 +4928,17 @@
   },
   "mcq2|account recovery usually involves:|creating a new computer account||formatting the hard drive||reinstalling software||resetting passwords or using recovery email/phone": {
     "ans": "Resetting passwords or using recovery email/phone"
+  },
+  "mcq2|which action helps resolve ip address conflicts on a computer?|block the device from wi-fi||clear the application cache||restart the router||uninstall the operating system": {
+    "ans": "Restart the router"
+  },
+  "mcq2|frequent disconnections are always due to isp outages.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|updating apps from unofficial sources is safe and recommended.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|corrupted files may prevent apps from opening.|false||true": {
+    "ans": "True"
   }
 }
