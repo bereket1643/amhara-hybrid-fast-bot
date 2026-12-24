@@ -4877,5 +4877,14 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|which of the following is not a key step in creating digital content?|editing||planning||researching||sleeping": {
+    "ans": "Sleeping"
+  },
+  "mcq2|why should you adapt content for different platforms before distribution?|to avoid copyright||to hide watermarks||to increase file size||to match platform size and style": {
+    "ans": "To match platform size and style"
+  },
+  "mcq2|what is the main purpose of using headings, bullet points, and formatting?|to decorate the page||to enhance readability and structure||to increase file size||to make text colorful": {
+    "ans": "To enhance readability and structure"
   }
 }
