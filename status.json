@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-24T07:27:50.395Z",
-  "updatedAt": "2026-12-24T07:34:52.123Z",
+  "updatedAt": "2026-12-24T07:35:52.122Z",
   "running": true,
   "currentStudent": "motta_sec500_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -64,7 +64,20 @@
     "[07:33:50] Submitted quiz: M2 Session 1 Self-check Quiz",
     "[07:33:58] [Course 2] Quiz: M2 Session 2 Self-check Quiz",
     "[07:34:25] Submitted quiz: M2 Session 2 Self-check Quiz",
-    "[07:34:31] [Course 2] Quiz: M2 Session 3 Self-check Quiz"
+    "[07:34:31] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
+    "[07:34:57] Submitted quiz: M2 Session 3 Self-check Quiz",
+    "[07:35:03] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
+    "[07:35:07] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[07:35:07] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[07:35:07] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[07:35:07] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[07:35:07] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[07:35:07] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
+    "[07:35:07] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[07:35:07] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[07:35:14] Submitted quiz: M2 Session 4 Self-check Quiz",
+    "[07:35:14] [Course 2] Certificate still locked — recovery round 2/3...",
+    "[07:35:19] [Course 2] R2 Pass 1: 121 note(s) (x8)..."
   ],
   "results": []
 }
