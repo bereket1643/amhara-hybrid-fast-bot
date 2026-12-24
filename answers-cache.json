@@ -5000,5 +5000,17 @@
   },
   "mcq2|a teacher uses google forms to automatically grade quizzes and send feedback. what concept is being applied?|data deletion||digital creativity and automation||hardware repair||manual grading": {
     "ans": "Digital creativity and automation"
+  },
+  "mcq2|a company wants real-time alerts when server performance is low. which system should be used?|calculator||notepad||paint||zabbix or nagios": {
+    "ans": "Zabbix or Nagios"
+  },
+  "mcq2|import pandas as pd; df = pd.dataframe({\"a\":[1,2]}); print(df.shape)|(1,2)||(2,1)||(2,2)||error": {
+    "ans": "(2,1)"
+  },
+  "mcq2|what is the main purpose of an ide?|design graphics||store files||translate languages||write, run, and debug code": {
+    "ans": "Write, run, and debug code"
+  },
+  "mcq2|which operator checks equality?|!=||=||==||>": {
+    "ans": "=="
   }
 }
