@@ -5243,5 +5243,8 @@
   },
   "mcq2|which video tool supports mobile and desktop platforms with advanced features?|audacity||capcut||clipchamp||google docs": {
     "ans": "Clipchamp"
+  },
+  "mcq2|which factor is most important when choosing a distribution channel?|amount of free storage||color of the platform||number of fonts available||size of your audience on that platform": {
+    "ans": "Number of fonts available"
   }
 }
