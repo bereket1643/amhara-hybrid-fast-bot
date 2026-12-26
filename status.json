@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-26T11:50:14.061Z",
-  "updatedAt": "2026-12-26T11:51:16.475Z",
+  "updatedAt": "2026-12-26T11:52:16.476Z",
   "running": true,
   "currentStudent": "motta_sec817_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -34,7 +34,10 @@
     "[11:50:16] === S1/1 (motta_sec817_@gmail.com) ===",
     "[11:50:27] Login OK (sesskey: found)",
     "[11:50:33] [Course 2] R1 Pass 1: 122 note(s) (x8)...",
-    "[11:50:53] [Course 2] Quiz: M1 Session 2 Self Check Quiz"
+    "[11:50:53] [Course 2] Quiz: M1 Session 2 Self Check Quiz",
+    "[11:52:00] Submitted quiz: M1 Session 2 Self Check Quiz",
+    "[11:52:00] [Course 2] Quiz: M1 Session 3 Self Check Quiz",
+    "[11:52:03] [Course 2] Quiz: M1 Session 4 Self Check Quiz"
   ],
   "results": []
 }
