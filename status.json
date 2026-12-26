@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-26T09:13:46.701Z",
-  "updatedAt": "2026-12-26T09:22:48.367Z",
+  "updatedAt": "2026-12-26T09:23:06.751Z",
   "running": true,
   "currentStudent": "motta_sec848_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -13,7 +13,7 @@
     "4"
   ],
   "totalStudents": 1,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 1711,
   "gitWarnings": [],
   "logs": [
@@ -91,7 +91,27 @@
     "[09:21:58] [WARN] Quiz error (Module 5: Knowledge Assessment Quiz): fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3827931&cmid=2053&page=10",
     "[09:22:08] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/course/view.php?id=2 -> UND_ERR_CONNECT_TIMEOUT",
     "[09:22:20] [WARN] [Retry 2/5 in 3s] https://digitalamhara.et/dl/course/view.php?id=2 -> UND_ERR_CONNECT_TIMEOUT",
-    "[09:22:34] [WARN] [Retry 3/5 in 4.5s] https://digitalamhara.et/dl/course/view.php?id=2 -> UND_ERR_CONNECT_TIMEOUT"
+    "[09:22:34] [WARN] [Retry 3/5 in 4.5s] https://digitalamhara.et/dl/course/view.php?id=2 -> UND_ERR_CONNECT_TIMEOUT",
+    "[09:22:50] [WARN] [Retry 4/5 in 6s] https://digitalamhara.et/dl/course/view.php?id=2 -> UND_ERR_CONNECT_TIMEOUT",
+    "[09:23:06] [ERR] S1/1 (motta_sec848_@gmail.com) failed: fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/course/view.php?id=2"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec848_@gmail.com",
+      "ok": false,
+      "durationSec": 558,
+      "notesDone": 121,
+      "quizzesDone": 1,
+      "questionsAnswered": 23,
+      "cacheHits": 23,
+      "apiCalls": 0,
+      "ollamaCalls": 0,
+      "lastEngine": "",
+      "fallbackGuesses": 0,
+      "unsupported": 0,
+      "skipped": 0,
+      "certs": {},
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/course/view.php?id=2"
+    }
+  ]
 }
