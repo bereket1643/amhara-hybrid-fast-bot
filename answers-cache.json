@@ -5261,5 +5261,8 @@
   },
   "mcq2|during a meeting, your environment becomes noisy. what should you do?|ignore noise||increase volume||leave meeting permanently||mute microphone": {
     "ans": "Mute microphone"
+  },
+  "mcq2|which one is the most likely cause of a boot loop problem?|corrupted system files or failed update||external devices connection||updated applications||weak internet connection": {
+    "ans": "Weak internet connection"
   }
 }
