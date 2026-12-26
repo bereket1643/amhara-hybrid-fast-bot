@@ -5255,5 +5255,8 @@
   },
   "mcq2|who writes instructions (code) for a computer?|electrician||nurse||pilot||programmer": {
     "ans": "Programmer"
+  },
+  "mcq2|a user wants to display only students who scored above 85 using filter. what should they do first?|add header row and enable filter||insert chart||sort data||use sum function": {
+    "ans": "Add header row and enable Filter"
   }
 }
