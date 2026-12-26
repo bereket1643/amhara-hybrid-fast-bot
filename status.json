@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-26T11:50:14.061Z",
-  "updatedAt": "2026-12-26T11:56:16.481Z",
+  "updatedAt": "2026-12-26T11:57:16.481Z",
   "running": true,
   "currentStudent": "motta_sec817_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -56,7 +56,9 @@
     "[11:55:54] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
     "[11:55:54] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[11:56:06] Submitted quiz: M2 Session 4 Self-check Quiz",
-    "[11:56:11] [Course 2] Quiz: M2 Session 5 Self-check Quiz"
+    "[11:56:11] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
+    "[11:56:38] Submitted quiz: M2 Session 5 Self-check Quiz",
+    "[11:56:42] [Course 2] Quiz: Module Two Knowledge Assesment Quiz"
   ],
   "results": []
 }
