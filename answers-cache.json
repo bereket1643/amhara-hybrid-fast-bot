@@ -5246,5 +5246,11 @@
   },
   "mcq2|which factor is most important when choosing a distribution channel?|amount of free storage||color of the platform||number of fonts available||size of your audience on that platform": {
     "ans": "Number of fonts available"
+  },
+  "mcq2|the best practice for sharing a sensitive report is:|sending via unencrypted email||uploading on social media||using onedrive “view only” access||using public wi-fi": {
+    "ans": "Uploading on social media"
+  },
+  "mcq2|the “wf.msc” command opens:|device manager||file explorer||firewall advanced settings||network adapter settings": {
+    "ans": "Device manager"
   }
 }
