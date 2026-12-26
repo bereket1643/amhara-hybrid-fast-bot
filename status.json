@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-26T11:50:14.061Z",
-  "updatedAt": "2026-12-26T13:15:16.522Z",
+  "updatedAt": "2026-12-26T13:17:16.522Z",
   "running": true,
   "currentStudent": "motta_sec817_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,8 +17,6 @@
   "cacheSize": 1724,
   "gitWarnings": [],
   "logs": [
-    "[12:08:57] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[12:08:57] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[12:08:57] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[12:08:57] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[12:08:57] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
@@ -266,7 +264,9 @@
     "[13:13:07] Submitted quiz: Module 1 Knowledge Assessment Question Quiz",
     "[13:13:07] [Course 4] Quiz: Module 2 Knowledge Assesment Quiz",
     "[13:14:54] Submitted quiz: Module 2 Knowledge Assesment Quiz",
-    "[13:14:54] [Course 4] Quiz: Module 3 Knowldge Assesment Quiz"
+    "[13:14:54] [Course 4] Quiz: Module 3 Knowldge Assesment Quiz",
+    "[13:16:34] Submitted quiz: Module 3 Knowldge Assesment Quiz",
+    "[13:16:34] [Course 4] Quiz: Module 4 Knowledge Assessment Questions Quiz"
   ],
   "results": []
 }
