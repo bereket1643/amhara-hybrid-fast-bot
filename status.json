@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-26T06:25:13.909Z",
-  "updatedAt": "2026-12-26T07:10:01.637Z",
+  "updatedAt": "2026-12-26T07:10:15.461Z",
   "running": true,
   "currentStudent": "motta_sec1104_@gmail.com",
-  "currentStep": "Course 2 (AI)...",
+  "currentStep": "Course 3 (OLLAMA (qwen2.5:1.5b))...",
   "aiPreflightSec": 3.3,
   "courses": [
     "2",
@@ -229,7 +229,9 @@
     "[07:08:41] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[07:09:54] Submitted quiz: Final Assessment Quiz",
     "[07:09:59] [Course 2] R3 Pass 2: 1 note(s) (x8)...",
-    "[07:10:01] [Course 2] Certificate is OPEN!"
+    "[07:10:01] [Course 2] Certificate is OPEN!",
+    "[07:10:03] [OK] Pushed progress to main (motta_sec1104_@gmail.com-c2)",
+    "[07:10:04] [Course 3] R1 Pass 1: 134 note(s) (x8)..."
   ],
   "results": []
 }
