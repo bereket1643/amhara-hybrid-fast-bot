@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-26T06:25:13.909Z",
-  "updatedAt": "2026-12-26T06:47:15.448Z",
+  "updatedAt": "2026-12-26T06:48:15.449Z",
   "running": true,
   "currentStudent": "motta_sec1104_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -14,7 +14,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 1708,
+  "cacheSize": 1709,
   "gitWarnings": [],
   "logs": [
     "[06:25:10] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
@@ -147,7 +147,10 @@
     "[06:47:14] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[06:47:14] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[06:47:14] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
-    "[06:47:14] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)"
+    "[06:47:14] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[06:47:56] Submitted quiz: Final Assessment Quiz",
+    "[06:48:00] [Course 2] Certificate still locked — recovery round 3/3...",
+    "[06:48:02] [Course 2] R3 Pass 1: 121 note(s) (x8)..."
   ],
   "results": []
 }
