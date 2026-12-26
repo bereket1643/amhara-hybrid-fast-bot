@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-26T06:25:13.909Z",
-  "updatedAt": "2026-12-26T07:08:15.461Z",
+  "updatedAt": "2026-12-26T07:09:15.461Z",
   "running": true,
   "currentStudent": "motta_sec1104_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -14,7 +14,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 1710,
+  "cacheSize": 1711,
   "gitWarnings": [],
   "logs": [
     "[06:25:10] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
@@ -217,7 +217,16 @@
     "[07:06:48] Submitted quiz: M7 Session 2 Self-Check Quiz",
     "[07:06:48] [Course 2] Quiz: Module 7 Knowledge Assessment Quiz",
     "[07:08:04] Submitted quiz: Module 7 Knowledge Assessment Quiz",
-    "[07:08:04] [Course 2] Quiz: Final Assessment Quiz"
+    "[07:08:04] [Course 2] Quiz: Final Assessment Quiz",
+    "[07:08:40] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[07:08:40] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[07:08:40] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[07:08:40] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[07:08:41] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[07:08:41] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[07:08:41] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[07:08:41] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
+    "[07:08:41] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)"
   ],
   "results": []
 }
