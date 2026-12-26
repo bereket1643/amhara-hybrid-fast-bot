@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-26T11:50:14.061Z",
-  "updatedAt": "2026-12-26T13:11:16.521Z",
+  "updatedAt": "2026-12-26T13:12:16.521Z",
   "running": true,
   "currentStudent": "motta_sec817_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,8 +17,6 @@
   "cacheSize": 1724,
   "gitWarnings": [],
   "logs": [
-    "[12:07:21] Submitted quiz: M2 Session 1 Self-check Quiz",
-    "[12:07:21] [Course 2] Quiz: M2 Session 2 Self-check Quiz",
     "[12:08:04] Submitted quiz: M2 Session 2 Self-check Quiz",
     "[12:08:04] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
     "[12:08:46] Submitted quiz: M2 Session 3 Self-check Quiz",
@@ -266,7 +264,9 @@
     "[13:10:37] [Course 3] Certificate is OPEN!",
     "[13:10:38] [OK] Pushed progress to main (motta_sec817_@gmail.com-c3)",
     "[13:10:41] [Course 4] R1 Pass 1: 94 note(s) (x8)...",
-    "[13:10:54] [Course 4] Quiz: M1-Session1 Self Check 1 Quiz"
+    "[13:10:54] [Course 4] Quiz: M1-Session1 Self Check 1 Quiz",
+    "[13:11:21] Submitted quiz: M1-Session1 Self Check 1 Quiz",
+    "[13:11:21] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz"
   ],
   "results": []
 }
