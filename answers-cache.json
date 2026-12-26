@@ -5258,5 +5258,8 @@
   },
   "mcq2|a user wants to display only students who scored above 85 using filter. what should they do first?|add header row and enable filter||insert chart||sort data||use sum function": {
     "ans": "Add header row and enable Filter"
+  },
+  "mcq2|during a meeting, your environment becomes noisy. what should you do?|ignore noise||increase volume||leave meeting permanently||mute microphone": {
+    "ans": "Mute microphone"
   }
 }
