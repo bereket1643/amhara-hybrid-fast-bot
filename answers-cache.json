@@ -5252,5 +5252,8 @@
   },
   "mcq2|the “wf.msc” command opens:|device manager||file explorer||firewall advanced settings||network adapter settings": {
     "ans": "Device manager"
+  },
+  "mcq2|who writes instructions (code) for a computer?|electrician||nurse||pilot||programmer": {
+    "ans": "Programmer"
   }
 }
