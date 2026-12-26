@@ -1,47 +1,36 @@
 {
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
-  "startedAt": "2026-12-24T12:26:28.056Z",
-  "updatedAt": "2026-12-26T06:21:19.736Z",
-  "running": false,
+  "startedAt": "2026-12-26T06:25:13.909Z",
+  "updatedAt": "2026-12-26T06:25:13.909Z",
+  "running": true,
   "currentStudent": "",
-  "currentStep": "Completed",
-  "aiPreflightSec": 0.8,
+  "currentStep": "Starting...",
+  "aiPreflightSec": 3.3,
   "courses": [
     "2",
     "3",
     "4"
   ],
   "totalStudents": 1,
-  "completedStudents": 1,
+  "completedStudents": 0,
   "cacheSize": 1706,
   "gitWarnings": [],
   "logs": [
-    "[06:21:19] [ERR] Fatal: No valid students provided. Format: username:password (one per line)"
+    "[06:25:10] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
+    "[06:25:10] AI Engine Pool -> APIs: [groq:2, gemini:6, openrouter:1] | Fallback: Ollama (qwen2.5:1.5b)",
+    "[06:25:10] [ERR] (node:2825) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification. (Use `node --trace-warnings ...` to show where the warning was created)",
+    "[06:25:10] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[06:25:10] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[06:25:10] [WARN] [API] gemini key disabled (HTTP 401), switching...",
+    "[06:25:10] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[06:25:11] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[06:25:11] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[06:25:11] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[06:25:11] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[06:25:11] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
+    "[06:25:11] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[06:25:13] AI preflight OK (3.3s): { \"a\": [4] }"
   ],
-  "results": [
-    {
-      "student": "motta_sec587_@gmail.com",
-      "ok": true,
-      "durationSec": 8370,
-      "notesDone": 690,
-      "quizzesDone": 124,
-      "questionsAnswered": 1874,
-      "cacheHits": 1849,
-      "apiCalls": 22,
-      "ollamaCalls": 3,
-      "lastEngine": "GEMINI",
-      "fallbackGuesses": 2,
-      "unsupported": 6,
-      "skipped": 0,
-      "certs": {
-        "2": "LOCKED",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "error": ""
-    }
-  ],
-  "finishedAt": "2026-12-24T14:46:01.258Z",
-  "error": "No valid students provided. Format: username:password (one per line)"
+  "results": []
 }
