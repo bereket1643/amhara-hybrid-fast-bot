@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-26T11:50:14.061Z",
-  "updatedAt": "2026-12-26T14:00:43.537Z",
+  "updatedAt": "2026-12-26T14:00:45.269Z",
   "running": true,
   "currentStudent": "motta_sec817_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -13,11 +13,10 @@
     "4"
   ],
   "totalStudents": 1,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 1724,
   "gitWarnings": [],
   "logs": [
-    "[12:44:21] Submitted quiz: Module 6 Knowledge Assessment Quiz",
     "[12:44:28] [Course 2] Quiz: M7 Session 1 Self-check Quiz",
     "[12:44:57] Submitted quiz: M7 Session 1 Self-check Quiz",
     "[12:45:01] [Course 2] Quiz: M7 Session 2 Self-Check Quiz",
@@ -266,7 +265,30 @@
     "[13:58:21] Submitted quiz: Module 5 Knowledge Assessment Quiz",
     "[13:58:21] [Course 4] Quiz: Final Assessment Quiz",
     "[14:00:41] Submitted quiz: Final Assessment Quiz",
-    "[14:00:43] [Course 4] Certificate is OPEN!"
+    "[14:00:43] [Course 4] Certificate is OPEN!",
+    "[14:00:45] [OK] Pushed progress to main (motta_sec817_@gmail.com-c4)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec817_@gmail.com",
+      "ok": true,
+      "durationSec": 7829,
+      "notesDone": 687,
+      "quizzesDone": 138,
+      "questionsAnswered": 2140,
+      "cacheHits": 2127,
+      "apiCalls": 0,
+      "ollamaCalls": 13,
+      "lastEngine": "OLLAMA (qwen2.5:1.5b)",
+      "fallbackGuesses": 0,
+      "unsupported": 7,
+      "skipped": 0,
+      "certs": {
+        "2": "LOCKED",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "error": ""
+    }
+  ]
 }
