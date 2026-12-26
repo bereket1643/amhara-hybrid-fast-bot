@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-26T11:50:14.061Z",
-  "updatedAt": "2026-12-26T13:28:16.528Z",
+  "updatedAt": "2026-12-26T13:29:16.527Z",
   "running": true,
   "currentStudent": "motta_sec817_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -17,10 +17,6 @@
   "cacheSize": 1724,
   "gitWarnings": [],
   "logs": [
-    "[12:15:56] [Course 2] Quiz: M4 Session 3 Self-check Quiz",
-    "[12:16:19] Submitted quiz: M4 Session 3 Self-check Quiz",
-    "[12:16:25] [Course 2] Quiz: Module 4 Knowledge Assessment Quiz",
-    "[12:17:29] Submitted quiz: Module 4 Knowledge Assessment Quiz",
     "[12:17:36] [Course 2] Quiz: M5 Session 1 Self Check Quiz",
     "[12:17:59] Submitted quiz: M5 Session 1 Self Check Quiz",
     "[12:18:04] [Course 2] Quiz: M5 Session 2 Self Check Quiz",
@@ -266,7 +262,11 @@
     "[13:27:01] Submitted quiz: M2-Session 3 Self Check 1 Quiz",
     "[13:27:01] [Course 4] Quiz: M3-Session 3 Self Check 1 Quiz",
     "[13:27:45] Submitted quiz: M3-Session 3 Self Check 1 Quiz",
-    "[13:27:45] [Course 4] Quiz: M3-Session 4 Self Check 1 Quiz"
+    "[13:27:45] [Course 4] Quiz: M3-Session 4 Self Check 1 Quiz",
+    "[13:28:32] Submitted quiz: M3-Session 4 Self Check 1 Quiz",
+    "[13:28:32] [Course 4] Quiz: M4-Session 3 Self check 1 Quiz",
+    "[13:29:12] Submitted quiz: M4-Session 3 Self check 1 Quiz",
+    "[13:29:14] [Course 4] Quiz: M3-Session 5 Self Check 1 Quiz"
   ],
   "results": []
 }
