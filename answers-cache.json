@@ -5269,5 +5269,10 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "chk2|arrange the steps in order to create a gmail account go to gmail sign-up page agree to terms enter personal details add recovery information click “create account”|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }

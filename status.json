@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-27T19:51:32.506Z",
-  "updatedAt": "2026-12-27T20:18:35.086Z",
+  "updatedAt": "2026-12-27T20:19:35.085Z",
   "running": true,
   "currentStudent": "motta_sec770_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -14,7 +14,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 1725,
+  "cacheSize": 1726,
   "gitWarnings": [],
   "logs": [
     "[19:51:26] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
@@ -129,7 +129,20 @@
     "[20:16:27] Submitted quiz: M7 Session 2 Self-Check Quiz",
     "[20:16:31] [Course 2] Quiz: Module 7 Knowledge Assessment Quiz",
     "[20:17:37] Submitted quiz: Module 7 Knowledge Assessment Quiz",
-    "[20:17:41] [Course 2] Quiz: Final Assessment Quiz"
+    "[20:17:41] [Course 2] Quiz: Final Assessment Quiz",
+    "[20:18:45] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[20:18:45] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[20:18:45] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[20:18:45] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[20:18:46] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[20:18:46] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[20:18:46] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[20:18:46] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
+    "[20:18:46] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[20:19:08] Submitted quiz: Final Assessment Quiz",
+    "[20:19:12] [Course 2] Certificate still locked — recovery round 3/3...",
+    "[20:19:14] [Course 2] R3 Pass 1: 121 note(s) (x8)...",
+    "[20:19:27] [Course 2] Quiz: M1 Session 2 Self Check Quiz"
   ],
   "results": []
 }
