@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-27T19:51:32.506Z",
-  "updatedAt": "2026-12-27T20:46:03.469Z",
+  "updatedAt": "2026-12-27T20:46:05.782Z",
   "running": true,
   "currentStudent": "motta_sec770_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -13,11 +13,10 @@
     "4"
   ],
   "totalStudents": 1,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 1727,
   "gitWarnings": [],
   "logs": [
-    "[19:51:27] [WARN] [API] gemini key disabled (HTTP 401), switching...",
     "[19:51:28] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[19:51:28] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[19:51:28] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
@@ -266,7 +265,30 @@
     "[20:46:00] [Course 4] Quiz: M5-Session 4 Self Check 1 Quiz",
     "[20:46:01] [Course 4] Quiz: Module 5 Knowledge Assessment Quiz",
     "[20:46:01] [Course 4] Quiz: Final Assessment Quiz",
-    "[20:46:03] [Course 4] Certificate is OPEN!"
+    "[20:46:03] [Course 4] Certificate is OPEN!",
+    "[20:46:05] [OK] Pushed progress to main (motta_sec770_@gmail.com-c4)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec770_@gmail.com",
+      "ok": true,
+      "durationSec": 3271,
+      "notesDone": 592,
+      "quizzesDone": 61,
+      "questionsAnswered": 976,
+      "cacheHits": 973,
+      "apiCalls": 0,
+      "ollamaCalls": 3,
+      "lastEngine": "OLLAMA (qwen2.5:1.5b)",
+      "fallbackGuesses": 0,
+      "unsupported": 9,
+      "skipped": 0,
+      "certs": {
+        "2": "LOCKED",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "error": ""
+    }
+  ]
 }
