@@ -5264,5 +5264,10 @@
   },
   "mcq2|which one is the most likely cause of a boot loop problem?|corrupted system files or failed update||external devices connection||updated applications||weak internet connection": {
     "ans": "Weak internet connection"
+  },
+  "chk2|arrange the following steps in the correct order for securely connecting to a wi-fi network. drag and drop the steps into the correct sequence. select the correct network name (ssid). confirm the connection. open your device’s wi-fi settings. enter the password. check for the lock icon (security). turn on wi-fi. scan for available networks.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
