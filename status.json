@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T07:51:40.808Z",
-  "updatedAt": "2026-12-30T08:53:42.752Z",
+  "updatedAt": "2026-12-30T08:54:42.751Z",
   "running": true,
   "currentStudent": "motta_sec495_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -17,11 +17,6 @@
   "cacheSize": 1730,
   "gitWarnings": [],
   "logs": [
-    "[07:58:29] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[07:58:29] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[07:58:29] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[07:58:29] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
-    "[07:58:29] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
     "[07:58:29] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
     "[07:58:47] Submitted quiz: M2 Session 4 Self-check Quiz",
     "[07:59:00] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/course/view.php?id=2&section=40 -> UND_ERR_CONNECT_TIMEOUT",
@@ -266,7 +261,12 @@
     "[08:53:40] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[08:53:40] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[08:53:41] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
-    "[08:53:41] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)"
+    "[08:53:41] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[08:53:51] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
+    "[08:53:55] [Course 2] Quiz: Module Two Knowledge Assesment Quiz",
+    "[08:54:16] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4475663&cmid=2109&page=2 -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:54:35] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4475663&cmid=2109&page=5 -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:54:42] [Course 2] Quiz: M3 Session 1 Self-check Quiz"
   ],
   "results": []
 }
