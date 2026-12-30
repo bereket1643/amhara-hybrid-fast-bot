@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T07:51:40.808Z",
-  "updatedAt": "2026-12-30T09:14:42.762Z",
+  "updatedAt": "2026-12-30T09:14:59.318Z",
   "running": true,
   "currentStudent": "motta_sec495_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -17,7 +17,6 @@
   "cacheSize": 1730,
   "gitWarnings": [],
   "logs": [
-    "[08:18:56] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4470320&cmid=2109&page=11 -> UND_ERR_CONNECT_TIMEOUT",
     "[08:19:15] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4470320&cmid=2109&page=14 -> UND_ERR_CONNECT_TIMEOUT",
     "[08:19:34] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
     "[08:19:55] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
@@ -266,7 +265,8 @@
     "[09:13:52] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4477866&cmid=1662&page=23 -> UND_ERR_CONNECT_TIMEOUT",
     "[09:14:26] Submitted quiz: Module 6 Knowledge Assessment Quiz",
     "[09:14:26] [Course 2] Quiz: M7 Session 1 Self-check Quiz",
-    "[09:14:36] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/view.php?id=896 -> UND_ERR_CONNECT_TIMEOUT"
+    "[09:14:36] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/view.php?id=896 -> UND_ERR_CONNECT_TIMEOUT",
+    "[09:14:55] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/course/view.php?id=2&section=22 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
