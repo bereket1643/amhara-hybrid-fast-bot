@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T10:41:43.614Z",
-  "updatedAt": "2026-12-30T11:09:11.400Z",
+  "updatedAt": "2026-12-30T11:09:45.136Z",
   "running": true,
   "currentStudent": "motta_sec669_@gmail.com",
-  "currentStep": "Course 2 (AI)...",
+  "currentStep": "Course 3 (OLLAMA (qwen2.5:1.5b))...",
   "aiPreflightSec": 2.7,
   "courses": [
     "2",
@@ -159,7 +159,21 @@
     "[11:07:52] [Course 2] Quiz: M7 Session 2 Self-Check Quiz",
     "[11:08:13] Submitted quiz: M7 Session 2 Self-Check Quiz",
     "[11:08:16] [Course 2] Quiz: Module 7 Knowledge Assessment Quiz",
-    "[11:09:11] Submitted quiz: Module 7 Knowledge Assessment Quiz"
+    "[11:09:11] Submitted quiz: Module 7 Knowledge Assessment Quiz",
+    "[11:09:13] [OK] Pushed progress to main (motta_sec669_@gmail.com-c2)",
+    "[11:09:15] [Course 3] R1 Pass 1: 134 note(s) (x8)...",
+    "[11:09:37] [Course 3] Quiz: Module1 Session 1 Self-check Quiz",
+    "[11:09:37] [Course 3] Quiz: Module1 Session 2 Self-check Quiz",
+    "[11:09:38] [Course 3] Quiz: Module One Session 3 Self check Quiz",
+    "[11:09:38] [Course 3] Quiz: Module 1 Knowledge Assessment Quiz",
+    "[11:09:39] [Course 3] Quiz: Module 2 - Session 1 Self-check Quiz",
+    "[11:09:39] [Course 3] Quiz: Module2 - Session 2 Self-check Quiz",
+    "[11:09:40] [Course 3] Quiz: Module 2 - Session 3 Self-check Quiz",
+    "[11:09:40] [Course 3] Quiz: Module 2 Knowledge Assessment Quiz",
+    "[11:09:40] [Course 3] Quiz: Module 3 -Session 1 Self-check Quiz",
+    "[11:09:42] [Course 3] Quiz: Module 3 - Session 2 Self-check Quiz",
+    "[11:09:43] [Course 3] Quiz: Module 3 - Session 3 Self-check Quiz",
+    "[11:09:44] [Course 3] Quiz: Module 3 - Session 4 Self-check Quiz"
   ],
   "results": []
 }
