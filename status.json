@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T10:41:43.614Z",
-  "updatedAt": "2026-12-30T11:10:45.136Z",
+  "updatedAt": "2026-12-30T11:10:53.466Z",
   "running": true,
   "currentStudent": "motta_sec669_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -215,7 +215,13 @@
     "[11:10:41] [Course 4] Quiz: M4-Session 2 Self check 1 Quiz",
     "[11:10:42] [Course 4] Quiz: M4-Session 3 Self check 1 Quiz",
     "[11:10:44] [Course 4] Quiz: Module 4 Knowledge Assessment Questions Quiz",
-    "[11:10:44] [Course 4] Quiz: M5-Session 1 Self Check 1 Quiz"
+    "[11:10:44] [Course 4] Quiz: M5-Session 1 Self Check 1 Quiz",
+    "[11:10:46] [Course 4] Quiz: M5-Session 2 Self Check 1 Quiz",
+    "[11:10:47] [Course 4] Quiz: M5-Session 3 Self Check 1 Quiz",
+    "[11:10:48] [Course 4] Quiz: M5-Session 4 Self Check 1 Quiz",
+    "[11:10:49] [Course 4] Quiz: Module 5 Knowledge Assessment Quiz",
+    "[11:10:50] [Course 4] Quiz: Final Assessment Quiz",
+    "[11:10:53] [Course 4] Certificate is OPEN!"
   ],
   "results": []
 }
