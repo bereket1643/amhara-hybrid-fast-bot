@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T07:51:40.808Z",
-  "updatedAt": "2026-12-30T09:32:26.090Z",
+  "updatedAt": "2026-12-30T09:32:27.763Z",
   "running": true,
   "currentStudent": "motta_sec495_@gmail.com",
   "currentStep": "Course 4 (OLLAMA (qwen2.5:1.5b))...",
@@ -13,11 +13,10 @@
     "4"
   ],
   "totalStudents": 1,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 1730,
   "gitWarnings": [],
   "logs": [
-    "[08:42:31] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=683 -> UND_ERR_CONNECT_TIMEOUT",
     "[08:42:46] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4473901&cmid=683&page=5 -> UND_ERR_CONNECT_TIMEOUT",
     "[08:43:02] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=683 -> UND_ERR_CONNECT_TIMEOUT",
     "[08:43:15] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4473901&cmid=683&page=7 -> UND_ERR_CONNECT_TIMEOUT",
@@ -266,7 +265,30 @@
     "[09:32:13] Submitted quiz: M5-Session 4 Self Check 1 Quiz",
     "[09:32:13] [Course 4] Quiz: Final Assessment Quiz",
     "[09:32:24] [Course 4] R1 Pass 3: 1 note(s) (x8)...",
-    "[09:32:26] [Course 4] Certificate is OPEN!"
+    "[09:32:26] [Course 4] Certificate is OPEN!",
+    "[09:32:27] [OK] Pushed progress to main (motta_sec495_@gmail.com-c4)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec495_@gmail.com",
+      "ok": true,
+      "durationSec": 6045,
+      "notesDone": 596,
+      "quizzesDone": 54,
+      "questionsAnswered": 776,
+      "cacheHits": 773,
+      "apiCalls": 0,
+      "ollamaCalls": 3,
+      "lastEngine": "OLLAMA (qwen2.5:1.5b)",
+      "fallbackGuesses": 0,
+      "unsupported": 6,
+      "skipped": 0,
+      "certs": {
+        "2": "LOCKED",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "error": ""
+    }
+  ]
 }
