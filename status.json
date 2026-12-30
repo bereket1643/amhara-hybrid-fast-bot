@@ -2,10 +2,10 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T07:51:40.808Z",
-  "updatedAt": "2026-12-30T07:51:40.808Z",
+  "updatedAt": "2026-12-30T07:52:42.719Z",
   "running": true,
-  "currentStudent": "",
-  "currentStep": "Starting...",
+  "currentStudent": "motta_sec495_@gmail.com",
+  "currentStep": "Course 2 (AI)...",
   "aiPreflightSec": 3.1,
   "courses": [
     "2",
@@ -30,7 +30,11 @@
     "[07:51:38] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[07:51:38] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
     "[07:51:38] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[07:51:40] AI preflight OK (3.1s): { \"a\": [4] }"
+    "[07:51:40] AI preflight OK (3.1s): { \"a\": [4] }",
+    "[07:51:42] === S1/1 (motta_sec495_@gmail.com) ===",
+    "[07:51:51] Login OK (sesskey: found)",
+    "[07:52:04] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/course/view.php?id=2&section=34 -> UND_ERR_CONNECT_TIMEOUT",
+    "[07:52:08] [Course 2] R1 Pass 1: 125 note(s) (x8)..."
   ],
   "results": []
 }
