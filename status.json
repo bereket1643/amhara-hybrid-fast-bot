@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T01:27:00.451Z",
-  "updatedAt": "2026-12-30T01:27:57.064Z",
+  "updatedAt": "2026-12-30T01:27:58.765Z",
   "running": true,
   "currentStudent": "motta_sec1121_@gmail.com",
   "currentStep": "Course 4 (AI)...",
@@ -11,7 +11,7 @@
     "4"
   ],
   "totalStudents": 1,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 1727,
   "gitWarnings": [],
   "logs": [
@@ -60,7 +60,28 @@
     "[01:27:52] [Course 4] Quiz: Module 5 Knowledge Assessment Quiz",
     "[01:27:54] [Course 4] Quiz: Final Assessment Quiz",
     "[01:27:55] [Course 4] R1 Pass 2: 1 note(s) (x8)...",
-    "[01:27:57] [Course 4] Certificate is OPEN!"
+    "[01:27:57] [Course 4] Certificate is OPEN!",
+    "[01:27:58] [OK] Pushed progress to main (motta_sec1121_@gmail.com-c4)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec1121_@gmail.com",
+      "ok": true,
+      "durationSec": 57,
+      "notesDone": 95,
+      "quizzesDone": 1,
+      "questionsAnswered": 5,
+      "cacheHits": 5,
+      "apiCalls": 0,
+      "ollamaCalls": 0,
+      "lastEngine": "",
+      "fallbackGuesses": 0,
+      "unsupported": 0,
+      "skipped": 0,
+      "certs": {
+        "4": "OPEN"
+      },
+      "error": ""
+    }
+  ]
 }
