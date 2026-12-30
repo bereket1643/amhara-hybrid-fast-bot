@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T10:41:43.614Z",
-  "updatedAt": "2026-12-30T10:46:45.129Z",
+  "updatedAt": "2026-12-30T10:47:45.129Z",
   "running": true,
   "currentStudent": "motta_sec669_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -14,7 +14,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 1730,
+  "cacheSize": 1731,
   "gitWarnings": [],
   "logs": [
     "[10:41:40] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
@@ -57,7 +57,21 @@
     "[10:45:03] [Course 2] Quiz: M1 Session 4 Self Check Quiz",
     "[10:45:12] [Course 2] Quiz: Module 1 Knowledge Assessment Quiz",
     "[10:46:19] [Course 2] Quiz: M2 Session 1 Self-check Quiz",
-    "[10:46:21] [Course 2] Quiz: M2 Session 2 Self-check Quiz"
+    "[10:46:21] [Course 2] Quiz: M2 Session 2 Self-check Quiz",
+    "[10:46:55] Submitted quiz: M2 Session 2 Self-check Quiz",
+    "[10:46:55] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
+    "[10:47:15] Submitted quiz: M2 Session 3 Self-check Quiz",
+    "[10:47:15] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
+    "[10:47:19] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[10:47:19] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[10:47:19] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[10:47:19] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[10:47:19] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[10:47:19] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[10:47:19] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[10:47:19] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
+    "[10:47:19] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[10:47:24] [Course 2] Quiz: M2 Session 5 Self-check Quiz"
   ],
   "results": []
 }
