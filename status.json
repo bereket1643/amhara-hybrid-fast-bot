@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T07:51:40.808Z",
-  "updatedAt": "2026-12-30T08:46:42.749Z",
+  "updatedAt": "2026-12-30T08:47:42.750Z",
   "running": true,
   "currentStudent": "motta_sec495_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -17,9 +17,6 @@
   "cacheSize": 1729,
   "gitWarnings": [],
   "logs": [
-    "[07:51:37] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
-    "[07:51:37] AI Engine Pool -> APIs: [groq:2, gemini:6, openrouter:1] | Fallback: Ollama (qwen2.5:1.5b)",
-    "[07:51:37] [ERR] (node:2580) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification. (Use `node --trace-warnings ...` to show where the warning was created)",
     "[07:51:37] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[07:51:37] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
     "[07:51:37] [WARN] [API] gemini key disabled (HTTP 401), switching...",
@@ -262,7 +259,14 @@
     "[08:45:48] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4474311&cmid=682&page=5 -> UND_ERR_CONNECT_TIMEOUT",
     "[08:46:04] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=682 -> UND_ERR_CONNECT_TIMEOUT",
     "[08:46:22] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=682 -> UND_ERR_CONNECT_TIMEOUT",
-    "[08:46:40] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php -> UND_ERR_CONNECT_TIMEOUT"
+    "[08:46:40] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:46:46] Submitted quiz: M5 Session 3 Self Checck Quiz",
+    "[08:46:46] [Course 2] Certificate still locked — recovery round 3/3...",
+    "[08:46:59] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/course/view.php?id=2&section=16 -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:47:02] [Course 2] R3 Pass 1: 121 note(s) (x8)...",
+    "[08:47:12] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/page/view.php?id=4 -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:47:24] [WARN] [Retry 2/5 in 3s] https://digitalamhara.et/dl/mod/page/view.php?id=4 -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:47:37] [WARN] [Retry 3/5 in 4.5s] https://digitalamhara.et/dl/mod/page/view.php?id=4 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
