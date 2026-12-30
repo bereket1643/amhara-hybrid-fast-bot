@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T10:41:43.614Z",
-  "updatedAt": "2026-12-30T10:47:45.129Z",
+  "updatedAt": "2026-12-30T10:48:45.129Z",
   "running": true,
   "currentStudent": "motta_sec669_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -71,7 +71,11 @@
     "[10:47:19] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[10:47:19] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
     "[10:47:19] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
-    "[10:47:24] [Course 2] Quiz: M2 Session 5 Self-check Quiz"
+    "[10:47:24] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
+    "[10:47:56] Submitted quiz: M2 Session 5 Self-check Quiz",
+    "[10:47:56] [Course 2] Quiz: Module Two Knowledge Assesment Quiz",
+    "[10:48:30] Submitted quiz: Module Two Knowledge Assesment Quiz",
+    "[10:48:30] [Course 2] Quiz: M3 Session 1 Self-check Quiz"
   ],
   "results": []
 }
