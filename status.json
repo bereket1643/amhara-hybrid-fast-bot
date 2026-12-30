@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T07:51:40.808Z",
-  "updatedAt": "2026-12-30T08:15:42.730Z",
+  "updatedAt": "2026-12-30T08:16:42.730Z",
   "running": true,
   "currentStudent": "motta_sec495_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -123,7 +123,12 @@
     "[08:15:38] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[08:15:38] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[08:15:39] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
-    "[08:15:39] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)"
+    "[08:15:39] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)",
+    "[08:15:54] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4469976&cmid=1277&page=2 -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:16:02] Submitted quiz: M2 Session 4 Self-check Quiz",
+    "[08:16:02] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
+    "[08:16:17] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4470102&cmid=1659&page=1 -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:16:39] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4470102&cmid=1659&page=5 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
