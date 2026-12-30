@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T07:51:40.808Z",
-  "updatedAt": "2026-12-30T08:47:42.750Z",
+  "updatedAt": "2026-12-30T08:48:42.749Z",
   "running": true,
   "currentStudent": "motta_sec495_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -17,10 +17,6 @@
   "cacheSize": 1729,
   "gitWarnings": [],
   "logs": [
-    "[07:51:37] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[07:51:37] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
-    "[07:51:37] [WARN] [API] gemini key disabled (HTTP 401), switching...",
-    "[07:51:37] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[07:51:38] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[07:51:38] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
     "[07:51:38] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
@@ -266,7 +262,11 @@
     "[08:47:02] [Course 2] R3 Pass 1: 121 note(s) (x8)...",
     "[08:47:12] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/page/view.php?id=4 -> UND_ERR_CONNECT_TIMEOUT",
     "[08:47:24] [WARN] [Retry 2/5 in 3s] https://digitalamhara.et/dl/mod/page/view.php?id=4 -> UND_ERR_CONNECT_TIMEOUT",
-    "[08:47:37] [WARN] [Retry 3/5 in 4.5s] https://digitalamhara.et/dl/mod/page/view.php?id=4 -> UND_ERR_CONNECT_TIMEOUT"
+    "[08:47:37] [WARN] [Retry 3/5 in 4.5s] https://digitalamhara.et/dl/mod/page/view.php?id=4 -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:47:45] [Course 2] Quiz: M1 Session 2 Self Check Quiz",
+    "[08:48:01] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=66 -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:48:21] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4474779&cmid=66&page=4 -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:48:40] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=66 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
