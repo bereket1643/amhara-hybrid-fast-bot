@@ -2,7 +2,7 @@
   "mode": "LIVE",
   "engine": "HYBRID (API + Ollama Fallback)",
   "startedAt": "2026-12-30T07:51:40.808Z",
-  "updatedAt": "2026-12-30T08:14:42.729Z",
+  "updatedAt": "2026-12-30T08:15:42.730Z",
   "running": true,
   "currentStudent": "motta_sec495_@gmail.com",
   "currentStep": "Course 2 (AI)...",
@@ -14,7 +14,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 1728,
+  "cacheSize": 1729,
   "gitWarnings": [],
   "logs": [
     "[07:51:37] HYBRID FAST BOT | Mode: LIVE | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
@@ -109,7 +109,21 @@
     "[08:13:52] Submitted quiz: M2 Session 2 Self-check Quiz",
     "[08:13:52] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
     "[08:14:04] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4469714&cmid=910 -> UND_ERR_CONNECT_TIMEOUT",
-    "[08:14:29] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4469714&cmid=910&page=4 -> UND_ERR_CONNECT_TIMEOUT"
+    "[08:14:29] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4469714&cmid=910&page=4 -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:14:56] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4469714&cmid=910&page=8 -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:15:15] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:15:19] Submitted quiz: M2 Session 3 Self-check Quiz",
+    "[08:15:19] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
+    "[08:15:34] [WARN] [Retry 1/5 in 1.5s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=1277 -> UND_ERR_CONNECT_TIMEOUT",
+    "[08:15:38] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[08:15:38] [WARN] [API] groq error: groq HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or",
+    "[08:15:38] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[08:15:38] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[08:15:38] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[08:15:38] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[08:15:38] [WARN] [API] gemini error: Gemini HTTP 404: { \"error\": { \"code\": 404, \"message\": \"This model models/gemini-",
+    "[08:15:39] [WARN] [API] openrouter error: openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid ver",
+    "[08:15:39] [FALLBACK] APIs busy/exhausted -> using local Ollama (qwen2.5:1.5b)"
   ],
   "results": []
 }
